@@ -1,0 +1,87 @@
+# 09. The kinds of مُرَكَّب
+
+**Objective:** Classify a compound expression as complete or incomplete, a statement or a creative utterance, a bound or an unbound compound.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| مُرَكَّب تَامّ | murakkab tāmm | complete compound: the listener gets complete information, or it is a demand (one may fall silent after it) |
+| مُرَكَّب نَاقِص | murakkab nāqiṣ | incomplete compound: not complete in this way |
+| خَبَر / قَضِيَّة | khabar / qaḍiyyah | statement (proposition): a complete compound its speaker can be called truthful or lying |
+| إِنْشَاء | inshāʾ | creative utterance: a complete compound that admits neither truth nor falsehood |
+| أَمْر / نَهْي | amr / nahy | command / prohibition |
+| تَمَنِّي / تَرَجِّي | tamannī / tarajjī | wish / hope |
+| اِسْتِفْهَام / نِدَاء | istifhām / nidāʾ | question / vocative |
+| مُرَكَّب تَقْيِيدِيّ | murakkab taqyīdī | bound compound: the second part restricts the first |
+| مُرَكَّب غَيْر تَقْيِيدِيّ | murakkab ghayr taqyīdī | unbound compound: the second part does not restrict the first |
+| مُرَكَّب إِضَافِيّ / تَوْصِيفِيّ | murakkab iḍāfī / tawṣīfī | construct compound / descriptive compound (two kinds of bound compound) |
+
+## Explanation
+[Taysir 06](../taysir/06-mufrad-and-murakkab.md) defined the مُرَكَّب as an expression whose parts are intended to signify parts of its meaning. Al-Mirqāt now divides it.
+
+**Complete or incomplete.** A مُرَكَّب تَامّ is one after which silence is correct: the listener has received complete information, or a demand (زَيْد قَائِم، اِضْرِبْ). A مُرَكَّب نَاقِص is the rest (غُلَام زَيْد).
+
+**Two kinds of complete compound.**
+1. خَبَر or قَضِيَّة: it is meant to report, and its speaker can be called truthful or lying (السَّمَاءُ فَوْقَنَا). This is the unit on which the second half of the course is built.
+2. إِنْشَاء: it admits neither truth nor falsehood. Its kinds, with the definitions of the ḥāshiyah, are أَمْر (demand an act from a position of superiority), نَهْي (demand abstention in the same way), تَمَنِّي (demand for something loved, whether or not it is possible), تَرَجِّي (demand for something loved and possible), اِسْتِفْهَام (demand for understanding) and نِدَاء (demand for attention).
+
+An objection is raised in the matn: لَا إِلَهَ إِلَّا اللَّه is a statement, yet it cannot be false. The answer: the wording alone admits truth and falsehood, even if the particular matter does not. The ḥāshiyah makes this a general rule: a statement admits both by its concept, and fixing one side by reality does not change that.
+
+**Two kinds of incomplete compound.**
+1. مُرَكَّب تَقْيِيدِيّ: the second part restricts the first. "Servant" is general; adding "of Zayd" tells us whose servant. This covers the إِضَافِيّ (غُلَام زَيْد) and the تَوْصِيفِيّ (الرَّجُلُ الْعَالِم).
+2. مُرَكَّب غَيْر تَقْيِيدِيّ: the second part is not a restriction of the first, as فِي الدَّار, a particle with a noun.
+
+**A quick test.** Ask three questions in order. Can the listener fall silent after it? If not, it is نَاقِص, and then ask whether the second part narrows the first (تَقْيِيدِيّ) or not. If silence is possible, it is تَامّ, and you ask whether it reports something, so that its speaker could be called truthful or lying: then it is a خَبَر; otherwise it is an إِنْشَاء. The Notes list the same six creative forms (Amr, Nahī, Tamannī, Tarajjī, Istifhām, Nidā) and insist that a خَبَر is the only kind that can be true or false.
+
+With this the study of words ends, and the book turns to meanings, because words matter only as pointers to meanings.
+
+## Worked examples
+- "Zayd is standing": complete, خَبَر.
+- "Hit!": complete, إِنْشَاء (أَمْر).
+- "Would that youth returned": complete, إِنْشَاء (تَمَنِّي).
+- "Servant of Zayd": incomplete, تَقْيِيدِيّ (إِضَافِيّ).
+- "The learned man": incomplete, تَقْيِيدِيّ (تَوْصِيفِيّ).
+- "In the house": incomplete, غَيْر تَقْيِيدِيّ.
+
+## Diagram
+```mermaid
+flowchart TD
+L["murakkab — مُرَكَّب"]
+L --> T["tāmm — تَامّ"]
+L --> N["nāqiṣ — نَاقِص"]
+T --> K["khabar / qaḍiyyah — خَبَر"]
+T --> I["inshāʾ — إِنْشَاء"]
+I --> I1["amr, nahy, tamannī, tarajjī, istifhām, nidāʾ"]
+N --> Q["taqyīdī — تَقْيِيدِيّ"]
+N --> G["ghayr taqyīdī — غَيْر تَقْيِيدِيّ"]
+Q --> Q1["iḍāfī — إِضَافِيّ"]
+Q --> Q2["tawṣīfī — تَوْصِيفِيّ"]
+```
+
+## Common confusions
+- "Complete" is about information, not length: "hit!" is complete, "servant of Zayd" (two words) is not.
+- Khabar versus inshā': ask whether the speaker can be called truthful or lying.
+- A restriction is a part that narrows the other (servant to Zayd's servant). A particle plus a noun narrows nothing, so it is غَيْر تَقْيِيدِيّ.
+- The matn prints فِي الدَّار as its example of the تَقْيِيدِيّ (Mir p.29); the ḥāshiyah says this is a slip (see below).
+
+## From the ḥāshiyah
+- Truth and falsehood belong to a khabar by its concept; if it is actually true, it still counts as admitting both (Mir p.28, ḥāshiyah 1-2).
+- The inshā' is defined as what is not meant as a report and has no reported object at all. Its six kinds are known by induction, not by reasoning (Mir p.28, ḥāshiyah 3).
+- A nāqiṣ is bound if both parts are complete in signification and one is taken as a restriction of the other; it is unbound if a part is incomplete in signification, such as a particle with a noun or a verb (Mir p.29, ḥāshiyah 1).
+- The matn's example فِي الدَّار under the bound compound is a copyist's slip: the word "ghayr" dropped out, as the contrast with the iḍāfī and tawṣīfī shows (Mir p.29, ḥāshiyah 2). The Notes have it correctly under the unbound compound.
+
+## Check yourself
+:::question
+Is "Zayd's book" a murakkab tāmm or nāqiṣ? If nāqiṣ, which kind?
+
+Nāqiṣ: no complete information is given. It is taqyīdī (iḍāfī), since "of Zayd" restricts "book".
+:::
+
+:::question
+Why can "There is no god but God" be called a khabar although it cannot be false?
+
+A khabar is defined by its concept: the wording alone admits truth and falsehood. Fixing one side by the matter reported does not change this.
+:::
+
+## Sources
+Notes p46-48 (ch. 13); Mir scan p28-29 (matn and ḥāshiyah), p21 (compound definition). Builds on: Taysir 06.

@@ -1,0 +1,63 @@
+# 04. عَوَارِض and their kinds
+
+**Objective:** Define عَرَض and مَعْرُوض, divide the عَوَارِض into ذَاتِيَّة and غَرِيبَة with their sub-kinds, and see why a science studies only the ذَاتِيَّة of its subject.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| عَرَض | ʿaraḍ | accident: that which requires something else to stand and exist (the Notes' example: fever) |
+| مَعْرُوض | maʿrūḍ | the bearer: that which stands and exists on its own (the person who has the fever) |
+| عَوَارِض ذَاتِيَّة | ʿawāriḍ dhātiyyah | essential (intrinsic) accidents: those that reach a thing through itself, through its part, or through an equal external thing |
+| عَوَارِض غَرِيبَة | ʿawāriḍ gharībah | extraneous accidents: those that reach a thing through a more general, more specific or disjoint external thing |
+| بِالذَّات | bi-dh-dhāt | through the thing itself |
+| بِالْجُزْء | bi-l-juzʾ | through a part of the thing |
+| أَمْر خَارِجِيّ | amr khārijī | an external thing |
+| مَوْضُوع الْعِلْم | mawḍūʿ al-ʿilm | subject of a science: that whose essential accidents are investigated in it |
+
+## Explanation
+[Taysir 08](../taysir/08-haqiqah-mahiyyah-awarid.md) used عَوَارِض for whatever lies outside the reality (حَقِيقَة) of a thing, such as being fair or learned. Here Mirqāt uses the idea in a second, technical way that decides what a science may discuss.
+
+The Notes define the pair: عَرَض is what needs something else to stand and exist; مَعْرُوض is what stands on its own. A fever (عَرَض) needs a person (مَعْرُوض) to exist. The عَوَارِض then divide into two (Notes p.33).
+
+**عَوَارِض ذَاتِيَّة (essential accidents)** have three kinds:
+1. بِالذَّات: reaching the thing directly. The Notes' example is surprise (تَعَجُّب) in a human being.
+2. بِالْجُزْء: reaching it through a part of it. The Notes' example is movement, which comes to a person through the animal in him (the Notes say "by means of an animal or transport").
+3. أَمْر خَارِجِيّ: reaching it through an external thing. The Notes' example is laughter, which comes when something outside affects him. Mir p.15, ḥāshiyah 3 adds that this external thing is one that is equal to the subject.
+
+**عَوَارِض غَرِيبَة (extraneous accidents)** are the cases where the thing reaches the subject through an external thing that is not equal to it. The Notes list three, with their examples: an external thing more general (أَعَمّ), as with movement affecting a white ox; one more specific (أَخَصّ), as with laughter coming to a human; one disjoint (مُبَايِن), as with heat reaching water through fire. The Notes add that logicians do not generally discuss the غَرِيبَة.
+
+The ḥāshiyah states the principle behind this: something can befall a thing intrinsically, to itself or to its part, or through an external thing; the external thing may be equal, more general, more specific or disjoint. The first three routes (itself, part, equal external) give essential accidents; the last three give extraneous ones. A science investigates the essential accidents of its subject (Mir p.15, ḥāshiyah 3).
+
+## Worked examples
+- A fever and its bearer: the fever is the عَرَض, the person the مَعْرُوض.
+- Surprise in a human: ذَاتِيَّة, بِالذَّات.
+- Movement reaching a human through his animal part: ذَاتِيَّة, بِالْجُزْء.
+- Heat in water, through fire (a disjoint thing): غَرِيبَة, through an external مُبَايِن.
+- The subject of medicine is the human body; it studies the body's essential accidents (Mir p.15 matn).
+
+## Common confusions
+- The Notes use "laughter" both for the essential accident through an external thing and, under the extraneous kinds, for the more specific external thing. The Notes do not explain the route in each case, so do not memorise the example alone; test the route (equal, more general, more specific or disjoint) as Mir states it.
+- This is not the same question as Taysir 08's "inside or outside the reality". There the question is whether something is part of a thing's ḥaqīqah; here it is about the route by which an accident reaches the thing, and about what a science may study.
+- ʿAraḍ here is a bearer-dependent quality, not "unimportant".
+
+## From the ḥāshiyah
+- **Why a science studies only the essential accidents.** The subject of a science is that whose essential accidents are investigated: the body for medicine, the word and the sentence for grammar (Mir p.15 matn; ḥāshiyah 3).
+- **Why a science does not prove its own subject.** The existence of the subject and the subject's essence are not investigated in the science whose subject it is, since proving the accidents depends on the subject's existence; if the existence were itself a question there, the thing would depend on itself (Mir p.112 matn; ḥāshiyah 1).
+- **The objection about matter and form.** Matter and form are parts of body, yet are treated in natural science whose subject is body. The excuse given is that these topics are digressive (Mir p.112 matn, item 2).
+
+## Check yourself
+:::question
+Name the three kinds of essential accident (ʿawāriḍ dhātiyyah) in the Notes, with an example of each.
+
+Through the thing itself (surprise in a human); through a part (movement, through the animal in him); through an external thing (laughter) (Notes p.33).
+:::
+
+:::question
+Why does a science not investigate the existence of its own subject?
+
+The science investigates the subject's essential accidents, and proving them depends on the subject already existing; if the existence were a question of the science, the thing would depend on itself (Mir p.112, ḥāshiyah 1).
+:::
+
+## Sources
+Notes pp. 32-34 (ch. 8); Mir scan pp. 15 and 112. The syllabus lists Mir 5 and 112, but scan 5 is the book's preface and has no material on ʿawāriḍ; the matching text is on scan 15 (ḥāshiyah 3) and 112 (matn and ḥāshiyah 1).
+Builds on: Taysir 08

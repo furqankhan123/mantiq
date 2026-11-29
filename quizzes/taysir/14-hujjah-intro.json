@@ -1,0 +1,20 @@
+{
+  "id": "14-hujjah-intro",
+  "title": "Ḥujjah (proof): introduction",
+  "items": [
+    {"type": "mcq", "q": "A ḥujjah is made of:", "choices": ["known conceptions", "known assents", "a single assent", "a single word"], "answer": 1, "explanation": "When two or more known assents are arranged so an unknown assent is learned, they are called ḥujjah or dalīl.", "ref": "Taiseer p. 26"},
+    {"type": "truefalse", "q": "Ḥujjah and dalīl are two names for the same thing.", "answer": true, "explanation": "The book says the known assents are called ḥujjah or dalīl.", "ref": "Taiseer p. 26; Tashil p. 32"},
+    {"type": "mcq", "q": "What is the natījah?", "choices": ["The unknown assent learned from the ḥujjah", "The first known assent", "A definition", "A kind of proposition"], "answer": 0, "explanation": "Tashil names the unknown assent that is learned the natījah (conclusion).", "ref": "Tashil p. 32"},
+    {"type": "truefalse", "q": "Taṣdīqāt takes its alif-tā plural ending because the singular refers to a rational being.", "answer": false, "explanation": "Taiseer's footnote says it takes alif-tā because it is non-rational.", "ref": "Taiseer p. 26"},
+    {"type": "classify", "q": "Is each case a muʿarrif (conceptions) or a ḥujjah (assents)?", "categories": ["muʿarrif", "ḥujjah"], "items": [
+      {"text": "ḥayawān + nāṭiq gives insān", "category": 0},
+      {"text": "Every human is living; every living thing has a body; so every human has a body", "category": 1},
+      {"text": "jism + ḍāḥik gives insān", "category": 0},
+      {"text": "Every man is a donkey; every donkey is a stone; so every man is a stone (premises accepted)", "category": 1}
+    ], "explanation": "A muʿarrif combines conceptions to reach a conception; a ḥujjah combines assents to reach an assent.", "ref": "Taiseer p. 24, p. 26"},
+    {"type": "mcq", "q": "In Taiseer's example, which is the natījah?", "choices": ["Man is a living thing", "Every living thing has a body", "Man has a body", "Man is rational"], "answer": 2, "explanation": "The two known assents lead to the unknown one: man has a body.", "ref": "Taiseer p. 26"},
+    {"type": "short", "q": "Review of lesson 13: what is the muʿarrif of insān in ḥadd tāmm form, and what is it made of?", "model_answer": "Ḥayawān nāṭiq, made of the proximate genus ḥayawān and the proximate differentia nāṭiq.", "explanation": "Ḥadd tāmm = proximate genus + proximate differentia.", "ref": "Taiseer p. 24"},
+    {"type": "short", "q": "Explain how the aim of lesson 13 and the aim of this lesson parallel each other.", "model_answer": "Lesson 13: known conceptions are combined to reach an unknown conception (muʿarrif). This lesson: known assents are combined to reach an unknown assent (ḥujjah).", "explanation": "Same pattern one level up: taṣawwur versus taṣdīq.", "ref": "Taiseer p. 24, p. 26"},
+    {"type": "truefalse", "q": "A single known assent by itself is enough to form a ḥujjah.", "answer": false, "explanation": "The definition speaks of two or more known assents arranged together.", "ref": "Taiseer p. 26"}
+  ]
+}

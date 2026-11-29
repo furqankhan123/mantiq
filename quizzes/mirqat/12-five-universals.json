@@ -1,0 +1,15 @@
+{
+  "id": "mirqat-12-five-universals",
+  "title": "The five universals",
+  "items": [
+    {"type": "mcq", "q": "The genus is a universal said of many that:", "choices": ["Agree in reality, in answer to 'what is it?'", "Differ in reality, in answer to 'what is it?'", "Differ in reality, in answer to 'what is it in its essence?'", "Share one reality, outside it"], "answer": 1, "explanation": "Genus: differing realities; species: agreeing realities; both answer 'what is it?'.", "ref": "Notes 55; Mir p.34"},
+    {"type": "classify", "q": "For insān, classify each.", "categories": ["jins", "faṣl", "khāṣṣah", "ʿaraḍ ʿāmm"], "items": [{"text": "ḥayawān", "category": 0}, {"text": "nāṭiq", "category": 1}, {"text": "ḍāḥik", "category": 2}, {"text": "māshī", "category": 3}], "explanation": "As in lesson 09 of Taysir.", "ref": "Notes 55-56; Mir p.34-40"},
+    {"type": "mcq", "q": "Which question does the faṣl answer?", "choices": ["What is it?", "What is it in its essence?", "How many?", "Where is it?"], "answer": 1, "explanation": "Ayyu shayʾ huwa fī dhātihi.", "ref": "Mir p.38 matn"},
+    {"type": "short", "q": "Give the three-way argument that there are exactly five universals.", "model_answer": "A universal is the reality of its individuals (nawʿ); or inside it, the whole shared part being jins and otherwise faṣl; or outside it, peculiar to one reality being khāṣṣah and otherwise ʿaraḍ ʿāmm.", "explanation": "Mir's argument by exhaustion.", "ref": "Mir p.34, ḥāshiyah 1"},
+    {"type": "truefalse", "q": "Kātib bil-quwwah (able to write) is a khāṣṣah ghayr shāmilah.", "answer": false, "explanation": "It is found in all humans, so it is shāmilah; kātib bil-fiʿl (actually writing) is the ghayr shāmilah.", "ref": "Notes 56; Mir p.40, ḥāshiyah 2"},
+    {"type": "mcq", "q": "In the definition of khāṣṣah, which phrase excludes the genus, species and differentia?", "choices": ["'Said of individuals under one reality only'", "'Outside the reality of the individuals'", "'A universal'", "'In answer to what is it'"], "answer": 1, "explanation": "'Said of individuals under one reality only' excludes the common accident.", "ref": "Mir p.40, ḥāshiyah 3"},
+    {"type": "truefalse", "q": "Ḥāshiyah: if 'dhātī' means 'inside the reality of its individuals', the species is not dhātī.", "answer": true, "explanation": "If it means 'not outside the essence', the species is included.", "ref": "Mir p.41, ḥāshiyah 2"},
+    {"type": "short", "q": "Review (Taysir 09): which of the five are essential and which accidental?", "model_answer": "Jins, nawʿ, faṣl are essential (dhātī); khāṣṣah and ʿaraḍ ʿāmm are accidental (ʿaraḍī).", "explanation": "Inside versus outside the reality.", "ref": "Taysir 09; Notes 55-57"},
+    {"type": "mcq", "q": "Review (Mirqat 11): the relation between ḥayawān and insān is:", "choices": ["Tasāwī", "Tabāyun", "Absolute generality and specificity", "Generality in one respect"], "answer": 2, "explanation": "Every human is an animal, not conversely.", "ref": "Notes 54"}
+  ]
+}

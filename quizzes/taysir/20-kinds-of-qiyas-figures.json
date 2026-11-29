@@ -1,0 +1,21 @@
+{
+  "id": "20-kinds-of-qiyas-figures",
+  "title": "Kinds of qiyās and the four figures",
+  "items": [
+    {"type": "mcq", "q": "What are the two kinds of qiyās?", "choices": ["Burhānī and jadalī", "Istithnāʾī and iqtirānī", "Lammī and innī", "Muttasila and munfasila"], "answer": 1, "explanation": "Qiyās is either istithnāʾī or iqtirānī.", "ref": "Tai 41; Tash 51; Tam 56"},
+    {"type": "truefalse", "q": "In a qiyās istithnāʾī the first premise is conditional and the second begins with 'but' (lākin).", "answer": true, "explanation": "Also, the conclusion or its contradictory is stated in the qiyās.", "ref": "Tai 42-44; Tash 51"},
+    {"type": "classify", "q": "Classify each qiyās. (0 = istithnāʾī, 1 = iqtirānī.)", "categories": ["Istithnāʾī", "Iqtirānī"], "items": [
+      {"text": "If it rains, the ground will be wet; but it rained; so the ground is wet", "category": 0},
+      {"text": "Every human is living; every living thing is a body; so every human is a body", "category": 1},
+      {"text": "If the sun has risen the day exists; but the day does not exist; so the sun has not risen", "category": 0},
+      {"text": "Every believer is Allah's beloved; every beloved of Allah is a paradise-dweller; so every believer is a paradise-dweller", "category": 1}
+    ], "explanation": "Istithnāʾī: conditional premise, 'but', conclusion or its contradictory stated. Iqtirānī: none of these.", "ref": "Tai 42-44; Tash 51; Tam 56-57"},
+    {"type": "mcq", "q": "A qiyās whose middle term is the predicate of the ṣughrā and the subject of the kubrā is in which figure?", "choices": ["First", "Second", "Third", "Fourth"], "answer": 0, "explanation": "That is the first figure.", "ref": "Tai 40; Tash 49"},
+    {"type": "mcq", "q": "The middle term is the predicate in both premises. Which figure?", "choices": ["First", "Second", "Third", "Fourth"], "answer": 1, "explanation": "Example: every human is living; no stone is living; so no human is a stone.", "ref": "Tai 40; Tash 50; Tam 54"},
+    {"type": "mcq", "q": "The middle term is the subject in both premises. Which figure?", "choices": ["First", "Second", "Third", "Fourth"], "answer": 2, "explanation": "Example: every human is living; some humans are writers; so some living things are writers.", "ref": "Tai 40; Tash 50; Tam 54"},
+    {"type": "mcq", "q": "'Every human is living; some writers are human.' The middle term 'human' is subject in the ṣughrā and predicate in the kubrā. Which figure?", "choices": ["First", "Second", "Third", "Fourth"], "answer": 3, "explanation": "Subject in the ṣughrā, predicate in the kubrā: the fourth figure.", "ref": "Tai 40-41; Tash 50; Tam 54"},
+    {"type": "short", "q": "State the rule on what the conclusion takes from the premises when one is negative or particular.", "model_answer": "The conclusion follows the weaker premise: if one premise is negative the conclusion is negative; if one is particular the conclusion is particular.", "explanation": "Taiseer footnote 3 and Tashil p50 footnote.", "ref": "Tai 40; Tash 50"},
+    {"type": "mcq", "q": "Review (lesson 19): which term in 'Every human is rational; every rational thing is a body' is the aṣghar?", "choices": ["Human", "Rational", "Body", "Every"], "answer": 0, "explanation": "The conclusion is 'every human is a body'; its subject (human) is the aṣghar.", "ref": "Tai 41; Tash 48"},
+    {"type": "short", "q": "Review (lesson 17): give the naqīḍ of the conclusion 'No human is a stone'.", "model_answer": "Some humans are stones (a mūjiba juzʾiyya).", "explanation": "A sāliba kulliyya has a mūjiba juzʾiyya as naqīḍ.", "ref": "Tash 45; Tam 50"}
+  ]
+}

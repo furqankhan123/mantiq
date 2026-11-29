@@ -1,0 +1,92 @@
+# 21. تَنَاقُض: contradiction, its conditions and the modal contradictories
+
+**Objective:** Define تَنَاقُض, apply the eight unities and the quantity rule, and give the contradictory of a modal and of a conditional proposition.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| تَنَاقُض | tanāquḍ | contradiction: two propositions such that if one is true the other must be false, and if one is false the other must be true |
+| نَقِيض | naqīḍ | contradictory: each of the two propositions in a tanāquḍ is the naqīḍ of the other |
+| وَحْدَات ثَمَانِيَة | waḥdāt thamāniya | the eight unities: eight points on which two propositions must agree for tanāquḍ |
+| كَمّ | kamm | quantity: whether a proposition is universal or particular |
+| كَيْف | kayf | quality: whether a proposition is affirmative or negative |
+| جِهَة | jihah | modality (see lesson 19) |
+| حِينِيَّة مُمْكِنَة | ḥīniyyah mumkinah | temporal possible: necessity of the opposite is lifted, at some times of the attribute |
+| حِينِيَّة مُطْلَقَة | ḥīniyyah muṭlaqah | temporal absolute: actual affirmation or negation at some times of the attribute |
+| تَضَادّ | taḍādd | contrariety: two universals of opposite quality |
+| دُخُول تَحْتَ التَّضَادّ | dukhūl taḥt al-taḍādd | subcontrariety: two particulars of opposite quality |
+| تَدَاخُل | tadākhul | subalternation: universal and particular of the same quality |
+
+## Explanation
+[Taysir 17](../taysir/17-tanaqud-eight-unities.md) taught the definition and the eight unities. The matn (Mir p.64) defines tanāquḍ as the difference of two propositions in affirmation and negation such that, by its own nature (لِذَاتِهِ), the truth of one entails the falsity of the other and the reverse. "زَيْد قَائِم" and "زَيْد لَيْسَ بِقَائِم" is the model pair.
+
+**The eight unities.** Between two specific propositions, tanāquḍ requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. The matn gives a Persian verse to memorise them and one example for each failure. For instance: "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject. "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation. Some scholars reduce the eight to two (subject and predicate, since the rest fall under them), and al-Fārābī to one: unity of the judged relation. If the relation is one, the negation falls on the same relation as the affirmation and tanāquḍ is certain.
+
+**Quantified propositions.** Beside the unities, the two must differ in kamm (one universal, one particular), because two universals may both be false ("كُلّ حَيَوَان إِنْسَان" and "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان") and two particulars may both be true ("بَعْض الْحَيَوَان إِنْسَان" and "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان"). The Notes (29) put it as: differ in kam, kayf and jihat.
+
+**Modal propositions.** They must also differ in modality. The matn gives these contradictories for the simple ones:
+- ضَرُورِيَّة مُطْلَقَة ↔ مُمْكِنَة عَامَّة
+- دَائِمَة مُطْلَقَة ↔ مُطْلَقَة عَامَّة
+- مَشْرُوطَة عَامَّة ↔ حِينِيَّة مُمْكِنَة
+- عُرْفِيَّة عَامَّة ↔ حِينِيَّة مُطْلَقَة
+
+For a compound, the contradictory is a disjunction between the contradictories of its two parts, and its detail belongs to the longer works.
+
+**Conditionals.** Two conditionals contradict when they agree in genus (connected or disjunctive) and species (luzūmiyyah, ʿinād, ittifāq) and differ in quality. The contradictory of an affirmative connected luzūmiyyah is a negative connected luzūmiyyah.
+
+## Diagram
+The four quantified propositions and their relations (the square is not in Mir p.64-67 itself; it summarises the quantity rule and the contrary and subcontrary examples the matn gives):
+<svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" font-family="Amiri, serif" style="max-width:420px;width:100%">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor" stroke="none"/></marker></defs>
+<rect x="30" y="30" width="120" height="50" rx="6"/><rect x="270" y="30" width="120" height="50" rx="6"/>
+<rect x="30" y="230" width="120" height="50" rx="6"/><rect x="270" y="230" width="120" height="50" rx="6"/>
+<path d="M150 55H270" marker-start="url(#ar)" marker-end="url(#ar)" stroke-dasharray="6 4"/>
+<path d="M150 255H270" marker-start="url(#ar)" marker-end="url(#ar)" stroke-dasharray="6 4"/>
+<path d="M90 80V230" marker-end="url(#ar)"/><path d="M330 80V230" marker-end="url(#ar)"/>
+<path d="M150 80L270 230" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M270 80L150 230" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g text-anchor="middle" fill="currentColor" stroke="none" font-size="14">
+<text x="90" y="52">موجبة كلية</text><text x="90" y="70" font-size="12">A: all S is P</text>
+<text x="330" y="52">سالبة كلية</text><text x="330" y="70" font-size="12">E: no S is P</text>
+<text x="90" y="252">موجبة جزئية</text><text x="90" y="270" font-size="12">I: some S is P</text>
+<text x="330" y="252">سالبة جزئية</text><text x="330" y="270" font-size="12">O: some S is not P</text>
+<text x="210" y="46" font-size="12">taḍādd (contrary)</text>
+<text x="210" y="246" font-size="12">dukhūl taḥt al-taḍādd (sub-contrary)</text>
+<text x="210" y="160" font-size="12" stroke="none">tanāquḍ (contradictory)</text>
+<text x="58" y="160" font-size="11" transform="rotate(-90 58 160)">tadākhul (subaltern)</text>
+<text x="362" y="160" font-size="11" transform="rotate(-90 362 160)">tadākhul (subaltern)</text>
+</g>
+</svg>
+
+## Worked examples
+1. "كُلّ إِنْسَان كَاتِب" ↔ "بَعْض الْإِنْسَان لَيْسَ بِكَاتِب": مُوجِبَة كُلِّيَّة and سَالِبَة جُزْئِيَّة, contradictories.
+2. "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان" and "كُلّ حَيَوَان إِنْسَان": contraries, both false, so not contradictories.
+3. "الْخَمْر فِي الدَّنّ مُسْكِر" (in potency) and "الْخَمْر فِي الدَّنّ لَيْسَ بِمُسْكِر" (in act): no tanāquḍ, unity of potency and act is missing.
+4. "كُلّ كَاتِب مُتَحَرِّك الْأَصَابِع بِالضَّرُورَة مَا دَامَ كَاتِبًا": its contradictory is a ḥīniyyah mumkinah of opposite quality.
+5. "الزَّنْجِيّ أَسْوَد" (all of him) and "الزَّنْجِيّ لَيْسَ بِأَسْوَد" (his teeth): unity of part and whole missing.
+
+## Common confusions
+- The contradictory of a universal is the particular of opposite quality, not the universal of opposite quality.
+- Contraries (A and E) can both be false but not both true. Subcontraries (I and O) can both be true but not both false. Contradictories do neither.
+- In a modal pair, adding a modality is not enough. The same modality in both would not contradict ("كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" and "لَيْسَ كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" are both true).
+
+## From the ḥāshiyah
+- **Why "naqḍ"?** The root sense is "undoing". Each contradictory undoes the other's judgement, so the word is given in the mutual form (تَنَاقُض) (Mir p.64, ḥāshiyah 7).
+- **Why "by its own nature"?** It excludes pairs where the link is through the matter. "زَيْد إِنْسَان" and "زَيْد لَيْسَ بِنَاطِق" look opposed, but only because "not rational" amounts to "not a man" (Mir p.64, ḥāshiyah 11).
+- **Why quantity rather than just non-identity?** Two particulars can be true together because the subject is more general. But the rulings depend on the concept of the proposition, and a particular judges an indeterminate part. So the difference in quantity is required as part of that concept (Mir p.66, ḥāshiyah 1).
+- **Is the contradictory of a compound a real contradictory?** The disjunction is not the true negation. A compound is a set of two opposed propositions, so its true negation is the removal of the set. The disjunction is only a necessary concomitant equal to it (Mir p.67, ḥāshiyah 5).
+
+## Check yourself
+:::question
+Give the contradictory of the مُوجِبَة كُلِّيَّة "كُلّ طَالِب مُجْتَهِد" and say why "لَا طَالِب مُجْتَهِد" is not it.
+
+"بَعْض الطَّالِب لَيْسَ بِمُجْتَهِد". "لَا طَالِب مُجْتَهِد" is its contrary, and both can be false.
+:::
+
+:::question
+What is the contradictory of the مُطْلَقَة عَامَّة?
+
+الدَّائِمَة الْمُطْلَقَة with opposite quality: negation at all times is opposed by affirmation at some times, and the reverse.
+:::
+
+## Sources
+Notes pp. 95-98 (ch. 29, including 29.9-29.10 on the ḥīniyyah propositions). Mir scan pp. 64-67. Builds on: [Taysir 17](../taysir/17-tanaqud-eight-unities.md).

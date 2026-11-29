@@ -1,0 +1,84 @@
+# 17. قَضَايَا: the proposition, its parts and the مَحْصُورَات
+
+**Objective:** Define the قَضِيَّة, tell the categorical from the conditional by how each resolves, name the three parts of the categorical, and list the four kinds by subject and the four quantified propositions with their quantifiers.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| قَضِيَّة | qaḍiyyah | proposition: a statement that admits truth or falsity |
+| قَضِيَّة حَمْلِيَّة | qaḍiyyah ḥamliyyah | categorical proposition |
+| قَضِيَّة شَرْطِيَّة | qaḍiyyah sharṭiyyah | conditional proposition |
+| مُوجِبَة / سَالِبَة | mūjibah / sālibah | affirmative / negative |
+| مَوْضُوع (مَحْكُوم عَلَيْهِ) | mawḍūʿ (maḥkūm ʿalayh) | subject (what is judged upon) |
+| مَحْمُول (مَحْكُوم بِهِ) | maḥmūl (maḥkūm bihi) | predicate (what is judged with) |
+| رَابِطَة | rābiṭah | copula (the word showing the relation between subject and predicate) |
+| مُقَدَّم / تَالِي | muqaddam / tālī | antecedent / consequent |
+| مَخْصُوصَة / شَخْصِيَّة | makhṣūṣah / shakhṣiyyah | specific (personal) proposition |
+| طَبْعِيَّة | ṭabʿiyyah | natural proposition |
+| مَحْصُورَة | maḥṣūrah | quantified proposition |
+| مُهْمَلَة | muhmalah | unquantified proposition |
+| سُور | sūr | quantifier: the word stating the quantity of the individuals |
+
+## Explanation
+[Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) introduced the proposition and its quantified forms. The matn here (Mir p.45) opens Part 2 on the ḥujjah: a ḥujjah is made of qaḍāyā, so their kinds shape the result. A قَضِيَّة is a statement that admits truth or falsity, or, in the second wording, one of which the speaker can be called truthful or lying. The first wording makes truth an attribute of the proposition, the second of the speaker.
+
+The two kinds are told apart by how they dissolve. A **حَمْلِيَّة** judges that something is affirmed of another or denied of it ("زَيْد قَائِم", "زَيْد لَيْسَ بِقَائِم"). It cannot be split into two propositions, only into two simple terms (Notes 23). A **شَرْطِيَّة** can be split into two propositions: "إِنْ كَانَتِ الشَّمْس طَالِعَة فَالنَّهَار مَوْجُود" yields "الشَّمْس طَالِعَة" and "النَّهَار مَوْجُود" once the particles are removed. The categorical has three parts: مَوْضُوع, مَحْمُول and رَابِطَة (the "هُوَ" in "زَيْد هُوَ قَائِم", which may be dropped in speech but not in meaning). The conditional has three too: the first part is the مُقَدَّم, the second the تَالِي, and the judgement between them is the رَابِطَة (Notes 24.2).
+
+By the state of the subject there are four kinds (Notes 24.3). If the subject is a specific individual, the proposition is مَخْصُوصَة or شَخْصِيَّة. If the subject is a universal and the judgement falls on the nature itself ("الْإِنْسَان نَوْع"), it is طَبْعِيَّة. If it falls on the individuals and states how many, it is مَحْصُورَة. If it falls on the individuals but states no quantity ("الْإِنْسَان فِي خُسْر"), it is مُهْمَلَة.
+
+The maḥṣūrāt are four: مُوجِبَة كُلِّيَّة, مُوجِبَة جُزْئِيَّة, سَالِبَة كُلِّيَّة, سَالِبَة جُزْئِيَّة. The word that gives the quantity is the سُور, from "سُور الْبَلَد" (the city wall), because it encloses the individuals. The Notes' table (24.4.5.1) lists the quantifiers:
+
+| Proposition | Quantifier |
+|---|---|
+| مُوجِبَة كُلِّيَّة | كُلّ; لَام الِاسْتِغْرَاق |
+| مُوجِبَة جُزْئِيَّة | بَعْض; وَاحِد |
+| سَالِبَة كُلِّيَّة | لَا شَيْء; لَا وَاحِد; a noun under negation |
+| سَالِبَة جُزْئِيَّة | لَيْسَ بَعْض; بَعْض لَيْسَ |
+
+## Diagram
+```mermaid
+flowchart TD
+Q["قَضِيَّة — qaḍiyyah"] --> H["حَمْلِيَّة — ḥamliyyah"]
+Q --> S["شَرْطِيَّة — sharṭiyyah"]
+H --> HP["مُوجِبَة / سَالِبَة"]
+H --> HS["by subject: 4 kinds"]
+HS --> K1["مَخْصُوصَة"]
+HS --> K2["طَبْعِيَّة"]
+HS --> K3["مَحْصُورَة (4)"]
+HS --> K4["مُهْمَلَة"]
+S --> SP["مُتَّصِلَة / مُنْفَصِلَة"]
+```
+
+## Worked examples
+1. "زَيْد هُوَ قَائِم": مَوْضُوع زَيْد, مَحْمُول قَائِم, رَابِطَة هُوَ.
+2. "الْحَيَوَان جِنْس": طَبْعِيَّة, since the judgement is on the nature.
+3. "كُلّ إِنْسَان حَيَوَان": مَحْصُورَة, مُوجِبَة كُلِّيَّة; "بَعْض الْحَيَوَان أَسْوَد": مُوجِبَة جُزْئِيَّة.
+4. "لَا شَيْء مِنَ الْغُرَاب بِأَبْيَض" (the matn's example): سَالِبَة كُلِّيَّة.
+5. "الْإِنْسَان فِي خُسْر": مُهْمَلَة, since no quantity is stated.
+
+## Common confusions
+- "زَيْد، أَبُوهُ قَائِم" is still a categorical: it dissolves into a simple term and a proposition, not into two propositions.
+- ṭabʿiyyah and maḥṣūrah both have a universal subject, but the judgement falls on the nature in the first and on the individuals in the second.
+- The sūr belongs to the proposition, not to the subject: "كُلّ" in "كُلّ إِنْسَان حَيَوَان" is not part of the concept إِنْسَان.
+
+## From the ḥāshiyah
+- **An objection to the definition of ḥamliyyah.** "الْحَيَوَان النَّاطِق يَنْتَقِل" and "زَيْد عَالِم" look like categoricals whose sides are not single words. Reply: "simple" means simple in act or in potency, expressible in one word at least as "هَذَا ذَاك" (Mir p.46, ḥāshiyah 1).
+- **Why "هُوَ" is the copula.** Arabic has no word for a non-temporal copula, unlike Persian "ast" or Greek "estin", so the logicians borrowed "هُوَ" metaphorically. A copula in the form of a verb, like "كَانَ", is temporal (Mir p.47, ḥāshiyah 1; Mir p.46, ḥāshiyah 5).
+- **Why the natural proposition is neither universal nor particular.** The judgement falls on the nature itself and not on individuals, so it cannot be true as a kulliyyah or a juzʾiyyah (Mir p.47, ḥāshiyah 6).
+- **What is the muhmalah?** For the later scholars it is tied to the particular. The ancients' muhmalah is a separate question (Mir p.48, ḥāshiyah 2).
+
+## Check yourself
+:::question
+Name the kind by subject: (a) "الْإِنْسَان نَوْع", (b) "كُلّ طَالِب مُجْتَهِد", (c) "الْإِنْسَان فِي خُسْر".
+
+(a) طَبْعِيَّة, (b) مَحْصُورَة (مُوجِبَة كُلِّيَّة), (c) مُهْمَلَة.
+:::
+
+:::question
+Why is "زَيْد، أَبُوهُ قَائِم" a حَمْلِيَّة?
+
+Because it resolves into a simple term (زَيْد) and a proposition (أَبُوهُ قَائِم), not into two propositions.
+:::
+
+## Sources
+Notes pp. 71-77 (ch. 23-24; sūr table p. 76-77). Mir scan pp. 45-48 (quantifiers continue on p. 49). Builds on: [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md).

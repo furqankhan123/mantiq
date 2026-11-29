@@ -1,0 +1,22 @@
+{
+  "id": "13-muarrif-qawl-sharih",
+  "title": "Muʿarrif and qawl shāriḥ (definition)",
+  "items": [
+    {"type": "mcq", "q": "What is a muʿarrif (qawl shāriḥ)?", "choices": ["Known conceptions arranged to learn an unknown conception", "Known assents arranged to learn an unknown assent", "A proposition that can be true or false", "A word with a single meaning"], "answer": 0, "explanation": "Two or more known conceptions arranged in order, from which an unknown conception is learned, are the muʿarrif or qawl shāriḥ.", "ref": "Taiseer p. 24; Tashil p. 30; Tamreen p. 34"},
+    {"type": "mcq", "q": "Ḥayawān nāṭiq as a definition of insān is a:", "choices": ["ḥadd tāmm", "ḥadd nāqiṣ", "rasm tāmm", "rasm nāqiṣ"], "answer": 0, "explanation": "It is made of the proximate genus (ḥayawān) and the proximate differentia (nāṭiq).", "ref": "Taiseer p. 24"},
+    {"type": "mcq", "q": "Ḥayawān ḍāḥik for insān is a:", "choices": ["ḥadd tāmm", "ḥadd nāqiṣ", "rasm tāmm", "rasm nāqiṣ"], "answer": 2, "explanation": "Proximate genus plus proprium (ḍāḥik) gives rasm tāmm.", "ref": "Taiseer p. 25; Tashil p. 31"},
+    {"type": "truefalse", "q": "Nāṭiq alone is a ḥadd nāqiṣ of insān.", "answer": true, "explanation": "A ḥadd nāqiṣ may be the proximate differentia alone.", "ref": "Taiseer p. 24"},
+    {"type": "truefalse", "q": "Ḍāḥik alone is a rasm tāmm of insān.", "answer": false, "explanation": "The proprium alone is a rasm nāqiṣ. A rasm tāmm needs the proximate genus as well.", "ref": "Taiseer p. 25; Tashil p. 31"},
+    {"type": "classify", "q": "Classify each definition of insān.", "categories": ["ḥadd tāmm", "ḥadd nāqiṣ", "rasm tāmm", "rasm nāqiṣ"], "items": [
+      {"text": "ḥayawān nāṭiq", "category": 0},
+      {"text": "jism nāṭiq", "category": 1},
+      {"text": "nāṭiq", "category": 1},
+      {"text": "ḥayawān ḍāḥik", "category": 2},
+      {"text": "jism ḍāḥik", "category": 3},
+      {"text": "ḍāḥik", "category": 3}
+    ], "explanation": "Differentia-based forms are ḥadd; proprium-based forms are rasm. Proximate genus with its partner is complete; remote genus or the partner alone is incomplete.", "ref": "Taiseer p. 24-25"},
+    {"type": "mcq", "q": "Which is the remote genus of insān used to make an incomplete definition?", "choices": ["ḥayawān", "jism nāmī", "nāṭiq", "ḍāḥik"], "answer": 1, "explanation": "Jism nāmī (growing body) is a jins baʿīd of insān. Ḥayawān is the proximate genus.", "ref": "Taiseer p. 21 (lesson 11 review)"},
+    {"type": "short", "q": "Review of lesson 11: why is nāṭiq the faṣl qarīb of insān?", "model_answer": "Among things sharing the proximate genus ḥayawān (insān, cow, sheep, donkey, horse), nāṭiq separates insān from the rest.", "explanation": "Taiseer defines faṣl qarīb as the differentia that separates a quiddity from the others sharing its proximate genus.", "ref": "Taiseer p. 22"},
+    {"type": "short", "q": "Explain in your own words the difference between a ḥadd and a rasm.", "model_answer": "A ḥadd uses the differentia (with a genus, or alone); a rasm uses the proprium (with a genus, or alone). Both come in complete (proximate genus) and incomplete (remote genus or no genus) forms.", "explanation": "From the four definitions: ḥadd tāmm and nāqiṣ use faṣl qarīb; rasm tāmm and nāqiṣ use khāṣṣah.", "ref": "Taiseer p. 24-25"}
+  ]
+}

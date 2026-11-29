@@ -1,0 +1,16 @@
+{
+  "id": "mirqat-14-differentia-kinds",
+  "title": "Differentia: kinds, muqawwim and muqassim",
+  "items": [
+    {"type": "mcq", "q": "Nāṭiq separates insān from faras, ghanam and baqar. It is a:", "choices": ["Faṣl qarīb", "Faṣl baʿīd", "Khāṣṣah", "Jins"], "answer": 0, "explanation": "They all share ḥayawān, the proximate genus.", "ref": "Notes 63; Mir p.39"},
+    {"type": "mcq", "q": "Ḥassās is a faṣl baʿīd of insān because it separates it from:", "choices": ["Horses", "Trees, which share only the remote genus jism nāmī", "Oxen", "Goats"], "answer": 1, "explanation": "Every animal is sensitive, so it does not separate from them.", "ref": "Notes 63; Mir p.39"},
+    {"type": "truefalse", "q": "Taken in relation to the species, the differentia is called muqawwim.", "answer": true, "explanation": "It enters the constitution of the species' reality.", "ref": "Notes 63; Mir p.39"},
+    {"type": "truefalse", "q": "Nāṭiq is muqawwim for ḥayawān.", "answer": false, "explanation": "It constitutes insān only; what constitutes the lower need not constitute the higher.", "ref": "Notes 64; Mir p.40 matn"},
+    {"type": "classify", "q": "Does ḥassās divide each genus?", "categories": ["Divides it", "Does not divide it"], "items": [{"text": "jism nāmī", "category": 0}, {"text": "ḥayawān", "category": 1}], "explanation": "It splits jism nāmī into sensitive and non-sensitive; every animal is already sensitive.", "ref": "Notes 64; Mir p.40 matn"},
+    {"type": "mcq", "q": "Qābil lil-abʿād is muqawwim for jism muṭlaq. It is therefore muqawwim for:", "choices": ["Only jism muṭlaq", "Jism nāmī, ḥayawān and insān too", "Only jawhar", "None of them"], "answer": 1, "explanation": "A constitutive of the higher constitutes everything below it.", "ref": "Notes 64; Mir p.39 matn"},
+    {"type": "short", "q": "Ḥāshiyah: why is 'ayy' used in the definition of faṣl?", "model_answer": "Logicians use it by convention for a distinguisher not given in answer to 'what is it?', so the faṣl is distinct from genus and species.", "explanation": "Ordinary 'ayy' asks for any distinguisher.", "ref": "Mir p.38, ḥāshiyah 3"},
+    {"type": "short", "q": "Ḥāshiyah: how do the number of answers to 'what is it?' and the degrees of remoteness of a genus relate?", "model_answer": "The number of different answers exceeds the degrees of remoteness by one.", "explanation": "The first answer is the proximate genus (no degree).", "ref": "Mir p.39, ḥāshiyah 1"},
+    {"type": "mcq", "q": "Review (Mirqat 13): which is the lowest genus on the ladder?", "choices": ["Jawhar", "Jism muṭlaq", "Jism nāmī", "Ḥayawān"], "answer": 3, "explanation": "It has no genus below it, only species.", "ref": "Notes 60; Mir p.35"},
+    {"type": "truefalse", "q": "Review (Taysir 11): Ṣāhil is the proximate differentia of faras.", "answer": true, "explanation": "Faras is ḥayawān ṣāhil.", "ref": "Taysir 11; Notes 53"}
+  ]
+}

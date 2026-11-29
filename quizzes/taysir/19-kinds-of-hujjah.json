@@ -1,0 +1,20 @@
+{
+  "id": "19-kinds-of-hujjah",
+  "title": "Kinds of ḥujjah: qiyās and its terms",
+  "items": [
+    {"type": "mcq", "q": "Which are the three kinds of ḥujjah?", "choices": ["Qiyās, istiqrāʾ, tamthīl", "Qiyās, tanāquḍ, ʿaks", "Istiqrāʾ, tamthīl, burhān", "Qiyās, muqaddama, natīja"], "answer": 0, "explanation": "Ḥujjah is qiyās (syllogism), istiqrāʾ (induction) or tamthīl (analogy).", "ref": "Tai 39; Tash 48; Tam 53"},
+    {"type": "mcq", "q": "In 'Every human is living; every living thing is a body', which term is the ḥadd awsaṭ?", "choices": ["Human", "Living", "Body", "Every"], "answer": 1, "explanation": "'Living' occurs in both premises and not in the conclusion.", "ref": "Tai 39-40; Tash 49"},
+    {"type": "mcq", "q": "The aṣghar is:", "choices": ["The predicate of the conclusion", "The subject of the conclusion", "The term repeated in both premises", "The first premise"], "answer": 1, "explanation": "The aṣghar is the subject of the conclusion and the akbar is its predicate.", "ref": "Tai 39; Tash 48; Tam 53"},
+    {"type": "mcq", "q": "In 'Every human is living; every living thing is a body', which premise is the kubrā?", "choices": ["Every human is living", "Every living thing is a body", "Every human is a body", "Neither"], "answer": 1, "explanation": "The kubrā contains the akbar (body).", "ref": "Tai 39; Tash 49"},
+    {"type": "truefalse", "q": "A qiyās needs both premises to be actually true for the conclusion to follow necessarily.", "answer": false, "explanation": "Taiseer notes that even false premises, if accepted, necessitate the conclusion (every man is a donkey; every donkey is a stone; so every man is a stone).", "ref": "Tai 39"},
+    {"type": "short", "q": "How do you derive the conclusion from the two premises of a qiyās?", "model_answer": "Delete the ḥadd awsaṭ from the two premises; what remains is the natīja.", "explanation": "From 'every human is living' and 'every living thing is a body', removing 'living' leaves 'every human is a body'.", "ref": "Tai 40; Tash 49"},
+    {"type": "classify", "q": "For 'Every denier of God is an infidel; every infidel is a hell-dweller', classify each term. (0 = aṣghar, 1 = akbar, 2 = ḥadd awsaṭ.)", "categories": ["Aṣghar", "Akbar", "Ḥadd awsaṭ"], "items": [
+      {"text": "denier of God", "category": 0},
+      {"text": "hell-dweller", "category": 1},
+      {"text": "infidel", "category": 2}
+    ], "explanation": "The conclusion is 'every denier of God is a hell-dweller'. Its subject is the aṣghar, its predicate the akbar, and 'infidel' is the repeated term.", "ref": "Tam 57; Tai 39"},
+    {"type": "mcq", "q": "Why is 'every' (kull) not the ḥadd awsaṭ even though it repeats in both premises?", "choices": ["It appears in the conclusion", "The middle term must be a subject or predicate and 'every' is a quantifier", "It is a verb", "It belongs to the aṣghar"], "answer": 1, "explanation": "Tashil's answer: 'every' is a sūr (quantifier), neither subject nor predicate.", "ref": "Tash 49"},
+    {"type": "short", "q": "Review (lesson 18): give the ʿaks mustawī of 'Every human is a body'.", "model_answer": "Some bodies are human (a mūjiba juzʾiyya).", "explanation": "A mūjiba kulliyya converts to a mūjiba juzʾiyya, not to a universal.", "ref": "Tash 46-47"},
+    {"type": "short", "q": "In your own words, state what a qiyās is and name its parts.", "model_answer": "A statement of two or more propositions (premises) that, once accepted, necessitate another proposition, the natīja. Its parts: two premises (ṣughrā and kubrā), the natīja, and the terms aṣghar, akbar and ḥadd awsaṭ.", "explanation": "Follows the definition in Taiseer and Tashil.", "ref": "Tai 39; Tash 48-49"}
+  ]
+}

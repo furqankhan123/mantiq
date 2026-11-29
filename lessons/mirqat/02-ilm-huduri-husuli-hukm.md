@@ -1,0 +1,81 @@
+# 02. عِلْم: its senses, حُضُورِيّ and حُصُولِيّ, and the حُكْم
+
+**Objective:** Define عِلْم in Al-Mirqāt's five senses, separate حُضُورِيّ from حُصُولِيّ knowledge, and explain what a حُكْم is and how a نِسْبَة can be positive or negative.
+
+## Key terms
+| Arabic | Transliteration | Meaning |
+|---|---|---|
+| عِلْم | ʿilm | knowledge: the form of a thing coming into the mind |
+| عِلْم حُضُورِيّ | ʿilm ḥuḍūrī | presential knowledge: knowledge already present (the eternal knowledge of Allāh is of this kind) |
+| عِلْم حُصُولِيّ | ʿilm ḥuṣūlī | acquired knowledge: knowledge that comes to be in the mind |
+| تَصَوُّر | taṣawwur | conception: knowledge without a judgement |
+| تَصْدِيق | taṣdīq | assent: knowledge with a judgement |
+| حُكْم | ḥukm | judgement ("is" or "is not"): attaching one thing to another, affirmatively or negatively |
+| نِسْبَة إِيجَابِيَّة | nisbah ījābiyyah | positive relation: establishing one thing for another |
+| نِسْبَة سَلْبِيَّة | nisbah salbiyyah | negative relation: negating one thing from another |
+| نِسْبَة حُكْمِيَّة | nisbah ḥukmiyyah | judgmental relation: another name for the ḥukm |
+
+## Explanation
+[Taysir 01](../taysir/01-ilm-and-its-divisions.md) taught that عِلْم is the form of a thing coming into the mind, and that it splits into تَصَوُّر (no judgement) and تَصْدِيق (with judgement). Al-Mirqāt opens its introduction by asking what عِلْم itself is, and answers with five senses (Mir p.6):
+
+1. حُصُولُ صُورَةِ الشَّيْءِ فِي الْعَقْل: the coming of a thing's form into the intellect.
+2. الصُّورَةُ الْحَاصِلَةُ مِنَ الشَّيْءِ عِنْدَ الْعَقْل: the form acquired from the thing, as it stands in the intellect.
+3. الْحَاضِرُ عِنْدَ الْمُدْرِك: what is present to the perceiver.
+4. قَبُولُ النَّفْسِ لِتِلْكَ الصُّورَة: the soul's acceptance of that form.
+5. الْإِضَافَةُ الْحَاصِلَةُ بَيْنَ الْعَالِمِ وَالْمَعْلُوم: the relation obtained between knower and known.
+
+The Notes add that all agree knowledge is something opening in the mind; the dispute is over what exactly opens it. The ḥāshiyah stresses this is a real disagreement, not a difference of wording (Mir p.6, ḥāshiyah 3).
+
+Next the Notes split عِلْم by how it is obtained. عِلْم حُضُورِيّ is knowledge already present; the Notes say the eternal (قَدِيم) kind belongs only to Allāh. عِلْم حُصُولِيّ is knowledge that is acquired. The ḥāshiyah makes a key point: the division into تَصَوُّر and تَصْدِيق, and then into بَدِيهِيّ and نَظَرِيّ, concerns acquired knowledge only. Allāh's knowledge is described neither as self-evident nor as acquired (Mir p.7, ḥāshiyah 1).
+
+On the base lesson's definitions: تَصَوُّر is الْإِدْرَاكُ الْخَالِي عَنِ الْحُكْم, apprehension free of judgement. Judgement (حُكْم) is نِسْبَةُ أَمْرٍ إِلَى أَمْرٍ آخَرَ إِيجَابًا أَوْ سَلْبًا, attributing one thing to another by affirming or denying. The matn adds that you may say "positing" (إِيقَاع) or "detaching" (اِنْتِزَاع), or explain it as the occurrence or non-occurrence of the relation.
+
+The Notes spell out the two relations. نِسْبَة إِيجَابِيَّة establishes: "Zayd is standing" establishes standing for Zayd. نِسْبَة سَلْبِيَّة negates: "Zayd is not standing" negates standing from him. The Notes' summary: knowing Zayd alone is تَصَوُّر. Once standing, or not standing, is attributed to him, it is تَصْدِيق, and the link between Zayd and standing is the حُكْم.
+
+## Worked examples
+- "Zayd" alone: تَصَوُّر. "Standing" alone: تَصَوُّر (Mir p.7 matn).
+- "Zayd is intelligent": positive relation, تَصْدِيق. "Zayd is not intelligent": negative relation, تَصْدِيق (Notes p.29).
+- Conceiving Zayd and then conceiving standing, with no claim joining them: both remain تَصَوُّر.
+- Allāh's eternal knowledge: حُضُورِيّ, so it is not placed under بَدِيهِيّ or نَظَرِيّ.
+
+## Diagram
+```mermaid
+flowchart TD
+    A["ʿilm — عِلْم"] --> B["ḥuḍūrī — حُضُورِيّ"]
+    A --> C["ḥuṣūlī — حُصُولِيّ"]
+    C --> D["taṣawwur — تَصَوُّر"]
+    C --> E["taṣdīq — تَصْدِيق"]
+    D --> F["badīhī — بَدِيهِيّ"]
+    D --> G["naẓarī — نَظَرِيّ"]
+    E --> H["badīhī — بَدِيهِيّ"]
+    E --> I["naẓarī — نَظَرِيّ"]
+```
+
+## Common confusions
+- A تَصْدِيق can be negative. "Assent" does not mean "saying yes"; it means a judgement, positive or negative.
+- حُضُورِيّ and حُصُولِيّ describe how knowledge is obtained; بَدِيهِيّ and نَظَرِيّ divide acquired (حُصُولِيّ) knowledge only. The ḥāshiyah calls presential knowledge self-evident in itself, yet leaves it outside the division, and Allāh's knowledge is described as neither self-evident nor acquired.
+- The five definitions of عِلْم are not five kinds of knowledge. They are five accounts of what knowledge is.
+- The حُكْم is the link, not the subject or the predicate.
+
+## From the ḥāshiyah
+- **Why start with عِلْم.** Logic's aim is protection from error in thought, and that requires knowing the divisions of knowledge: whether something is self-evident or acquired, and that acquiring needs thought, which can err (Mir p.6, ḥāshiyah 2).
+- **Why the division is of ḥuṣūlī only.** The split into بَدِيهِيّ and كَسْبِيّ applies only to acquired knowledge, so presential and eternal knowledge are left out of it (Mir p.7, ḥāshiyah 1).
+- **Is judgement an action?** Later scholars thought judgement is an act of the soul because of words like positing. The ḥāshiyah accepts the view that judgement, positing and attribution are only different expressions, and that the soul simply accepts the relation (Mir p.7, ḥāshiyah 2).
+- **Four senses of "judgement".** It can mean the predicate, the occurrence or non-occurrence of the relation, the relation as containing a link, or the perception of that occurrence (Mir p.7, ḥāshiyah 3).
+
+## Check yourself
+:::question
+Which kind of knowledge is divided into تَصَوُّر and تَصْدِيق, and which kind is left out?
+
+Acquired (حُصُولِيّ) knowledge is divided. Presential (حُضُورِيّ) knowledge, including Allāh's eternal knowledge, is left out (Mir p.7, ḥāshiyah 1).
+:::
+
+:::question
+In "Zayd is not standing", which parts are تَصَوُّر, which is the حُكْم, and is the relation positive or negative?
+
+"Zayd" and "standing" are each تَصَوُّر. The link between them is the حُكْم, and here it is a negative relation (نِسْبَة سَلْبِيَّة), because standing is negated from Zayd.
+:::
+
+## Sources
+Notes pp. 27-29 (chs. 6.1-6.6); Mir scan pp. 6-7 (p.6 matn and ḥāshiyah 2, 3; p.7 matn and ḥāshiyah 1, 2, 3).
+Builds on: Taysir 01

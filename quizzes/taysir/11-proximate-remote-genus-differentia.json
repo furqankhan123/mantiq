@@ -1,0 +1,16 @@
+{
+  "id": "11-proximate-remote-genus-differentia",
+  "title": "Proximate and remote genus and differentia",
+  "items": [
+    {"type": "mcq", "q": "Which is the jins qarīb of insān?", "choices": ["ḥayawān", "jism nāmī", "jism", "jawhar"], "answer": 0, "explanation": "Asking mā huwa about two or more animals always gives ḥayawān.", "ref": "Tai 21; Tash 27"},
+    {"type": "mcq", "q": "Mā huwa asked about insān, faras and a tree is answered by jism nāmī. Relative to insān it is:", "choices": ["jins qarīb", "jins baʿīd", "faṣl qarīb", "khāṣṣah"], "answer": 1, "explanation": "The answer is not always that genus: for insān and faras alone it is ḥayawān.", "ref": "Tai 21-22; Tash 27"},
+    {"type": "truefalse", "q": "A jins baʿīd is one for which asking mā huwa about two or more of its individuals always gives that same genus.", "answer": false, "explanation": "That describes the jins qarīb. For a jins baʿīd the answer is sometimes it and sometimes another genus.", "ref": "Tai 21; Tash 27"},
+    {"type": "mcq", "q": "Nāṭiq is the faṣl qarīb of insān because it:", "choices": ["separates insān from other individuals of ḥayawān", "separates insān from trees only", "is outside insān's reality", "is said of many realities"], "answer": 0, "explanation": "Insān, baqar, ghanam, ḥimār, faras share ḥayawān; nāṭiq separates insān from them.", "ref": "Tai 22; Tash 27"},
+    {"type": "mcq", "q": "Ḥassās is the faṣl baʿīd of insān because it:", "choices": ["separates insān from things sharing jism nāmī but not from other animals", "separates insān from horses", "is the proximate genus", "is a proprium"], "answer": 0, "explanation": "Among things sharing the remote genus jism nāmī it distinguishes humans, but not among animals sharing ḥayawān.", "ref": "Tai 22; Tash 27-28"},
+    {"type": "classify", "q": "Classify each for insān.", "categories": ["jins qarīb", "jins baʿīd", "faṣl qarīb", "faṣl baʿīd"], "items": [{"text": "ḥayawān", "category": 0}, {"text": "jism nāmī", "category": 1}, {"text": "nāṭiq", "category": 2}, {"text": "ḥassās", "category": 3}], "explanation": "Per the examples of Taiseer p21-22 and Tashil p27-28.", "ref": "Tai 21-22; Tash 27-28"},
+    {"type": "mcq", "q": "Which is the faṣl qarīb of ḥimār (donkey), whose reality is ḥayawān nāhiq?", "choices": ["nāhiq", "ṣāhil", "nāṭiq", "ḥassās"], "answer": 0, "explanation": "Nāhiq (braying) separates the donkey from the other animals; ṣāhil is the horse's.", "ref": "Tam 24, 30"},
+    {"type": "short", "q": "Using Tashil's chain, list the genera above insān in order and say which is proximate.", "model_answer": "ḥayawān, jism nāmī, jism muṭlaq (absolute body), jawhar; ḥayawān is proximate (directly above the species), the rest are remote.", "explanation": "The chain starts from the species and climbs upward.", "ref": "Tash 26"},
+    {"type": "short", "q": "Review (lesson 10): What does mā huwa ask about two or more things, and what is the answer for human, cow, goat?", "model_answer": "It asks for the complete common (tamām mushtarak); the answer is ḥayawān.", "explanation": "Lesson 10 supplies the test used here.", "ref": "Tai 20; Tash 25"},
+    {"type": "truefalse", "q": "Review (lesson 09): nāṭiq is a faṣl, so it is a kullī dhātī for insān.", "answer": true, "explanation": "A faṣl is an essential universal.", "ref": "Tai 19; Tash 23"}
+  ]
+}

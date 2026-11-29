@@ -1,0 +1,27 @@
+{
+  "id": "15-qadaya-hamliyyah-mahsurah",
+  "title": "Qaḍāyā: ḥamliyyah and maḥṣūrah",
+  "items": [
+    {"type": "mcq", "q": "Which of these is a qaḍiyyah?", "choices": ["Zaid is standing", "Write the lesson", "Zaid", "The standing Zaid"], "answer": 0, "explanation": "A qaḍiyyah is a compound expression whose speaker can be called truthful or false. A command (inshāʾ) is not one.", "ref": "Taiseer p. 26; Tashil p. 32; Tamreen p. 38"},
+    {"type": "mcq", "q": "In 'Zaid is standing', what is 'is'?", "choices": ["mawḍūʿ", "maḥmūl", "rābiṭah", "sūrah"], "answer": 2, "explanation": "The word that shows the relation between subject and predicate is the rābiṭah (copula).", "ref": "Taiseer p. 27; Tashil p. 33"},
+    {"type": "truefalse", "q": "A sālibah proposition must be false.", "answer": false, "explanation": "Sālibah means the predicate is denied of the subject. It can be true or false.", "ref": "Taiseer p. 26"},
+    {"type": "classify", "q": "Classify each ḥamliyyah by the state of its subject.", "categories": ["makhṣūṣah", "ṭabʿiyyah", "maḥṣūrah", "muhmalah"], "items": [
+      {"text": "Zaid is standing", "category": 0},
+      {"text": "Man is a species", "category": 1},
+      {"text": "Every human is living", "category": 2},
+      {"text": "Man is living", "category": 3},
+      {"text": "Amr is in the mosque", "category": 0}
+    ], "explanation": "Specific subject: makhṣūṣah. Judgment on the concept: ṭabʿiyyah. Quantity stated: maḥṣūrah. Quantity not stated: muhmalah.", "ref": "Taiseer p. 27-28; Tashil p. 33-35"},
+    {"type": "classify", "q": "Name the maḥṣūrah type of each proposition.", "categories": ["mūjibah kulliyyah", "mūjibah juzʾiyyah", "sālibah kulliyyah", "sālibah juzʾiyyah"], "items": [
+      {"text": "Every horse has a body", "category": 0},
+      {"text": "Some humans are writers", "category": 1},
+      {"text": "No stone is a human", "category": 2},
+      {"text": "Some living beings are not human", "category": 3}
+    ], "explanation": "Quantity (every/some/no) plus affirmation or denial fixes the type.", "ref": "Taiseer p. 27-28; Tashil p. 34"},
+    {"type": "mcq", "q": "'Man is not a stone' (with no stated quantity) is:", "choices": ["makhṣūṣah", "ṭabʿiyyah", "sālibah kulliyyah", "muhmalah"], "answer": 3, "explanation": "The judgment is on individuals but the quantity is not stated, so it is muhmalah (negative form).", "ref": "Tashil p. 34; Taiseer p. 28"},
+    {"type": "truefalse", "q": "In a ṭabʿiyyah proposition such as 'man is a species', the judgment holds of individuals like Zaid.", "answer": false, "explanation": "The judgment is on the concept of man, not on its individuals.", "ref": "Taiseer p. 27; Tashil p. 33"},
+    {"type": "mcq", "q": "Review of lesson 14: a ḥujjah is made of:", "choices": ["known conceptions", "known assents", "a single qaḍiyyah that is false", "a definition"], "answer": 1, "explanation": "Known assents (taṣdīqāt) arranged to reach an unknown assent; the qaḍāyā are these assents in expressed form.", "ref": "Taiseer p. 26"},
+    {"type": "short", "q": "Review of lesson 7: why is 'Zaid' a juzʾī while 'man' is a kullī, and how does this show up in the kinds of ḥamliyyah?", "model_answer": "A juzʾī cannot be shared by several things (Zaid), a kullī can (man). A ḥamliyyah with a juzʾī subject is makhṣūṣah; with a kullī subject it is ṭabʿiyyah, maḥṣūrah or muhmalah.", "explanation": "The division of ḥamliyyah is according to the state of the subject.", "ref": "Taiseer p. 16, p. 27"},
+    {"type": "short", "q": "Give your own example of a mūjibah juzʾiyyah and state what it affirms.", "model_answer": "e.g. Some living beings are human: the predicate 'human' is affirmed of some individuals of 'living being'.", "explanation": "Mūjibah juzʾiyyah: predicate affirmed of some individuals of the subject.", "ref": "Taiseer p. 27"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "16-qadiyyah-shartiyyah",
+  "title": "Qaḍiyyah sharṭiyyah: muttaṣilah, munfaṣilah",
+  "items": [
+    {"type": "mcq", "q": "A qaḍiyyah sharṭiyyah is:", "choices": ["Two simple terms joined", "Two propositions joined", "Two assents proving a third", "A word with a single meaning"], "answer": 1, "explanation": "A conditional proposition is made by joining two propositions, the muqaddam and the tālī.", "ref": "Taiseer p. 28; Tashil p. 35"},
+    {"type": "mcq", "q": "In 'If the sun rises, it will be day', the muqaddam is:", "choices": ["the sun rises", "it will be day", "the whole sentence", "if"], "answer": 0, "explanation": "The first proposition is the muqaddam; the second is the tālī.", "ref": "Taiseer p. 28"},
+    {"type": "truefalse", "q": "A munfaṣilah proposition judges the affirmation or negation of separation between its two parts.", "answer": true, "explanation": "Affirming separation gives munfaṣilah mūjibah; denying it gives munfaṣilah sālibah.", "ref": "Taiseer p. 29; Tashil p. 36"},
+    {"type": "classify", "q": "Classify each as muttaṣilah or munfaṣilah.", "categories": ["muttaṣilah", "munfaṣilah"], "items": [
+      {"text": "If the sun rises, it will be day", "category": 0},
+      {"text": "This thing is a tree or a stone", "category": 1},
+      {"text": "If Zaid is human, he is not a horse", "category": 0},
+      {"text": "Khalid is sick or healthy", "category": 1},
+      {"text": "If you perform wuḍūʾ, your prayer will be valid", "category": 0}
+    ], "explanation": "Muttaṣilah says 'if ... then'; munfaṣilah says 'either ... or'.", "ref": "Taiseer p. 29, p. 32; Tashil p. 40"},
+    {"type": "classify", "q": "Which kind of munfaṣilah is each?", "categories": ["ḥaqīqiyyah", "mānʿat al-jamʿ", "mānʿat al-khuluww"], "items": [
+      {"text": "This number is odd or even", "category": 0},
+      {"text": "This thing is a tree or a stone", "category": 1},
+      {"text": "Zaid is in the water or is not drowning", "category": 2}
+    ], "explanation": "Ḥaqīqiyyah: neither together nor both absent. Mānʿat al-jamʿ: not together, both may be absent. Mānʿat al-khuluww: not both absent, both may be together.", "ref": "Taiseer p. 30-31; Tashil p. 38-39"},
+    {"type": "mcq", "q": "'This number is either odd or even' is ʿinādiyyah because:", "choices": ["The two can be together", "The natures of odd and even demand separation", "It is a coincidence", "It has no antecedent"], "answer": 1, "explanation": "ʿInādiyyah: the natures of the antecedent and consequent themselves demand separation.", "ref": "Taiseer p. 30; Tashil p. 38"},
+    {"type": "truefalse", "q": "'Zaid is a poet or a writer' is a ʿinādiyyah munfaṣilah.", "answer": false, "explanation": "Poet and writer can coexist, so the separation is coincidental: ittifāqiyyah.", "ref": "Taiseer p. 30; Tashil p. 38"},
+    {"type": "mcq", "q": "Which is a muttaṣilah ittifāqiyyah?", "choices": ["If the sun rises, it will be day", "If Zaid is Amr's father, Amr is his son", "If the student is in the classroom, the servant is in the mosque", "This number is odd or even"], "answer": 2, "explanation": "The link is coincidental, not causal or correlative.", "ref": "Tashil p. 37"},
+    {"type": "short", "q": "Review of lesson 15: how does a qaḍiyyah ḥamliyyah differ from a qaḍiyyah sharṭiyyah?", "model_answer": "A ḥamliyyah joins two simple terms (subject and predicate) in an affirmation or denial; a sharṭiyyah joins two propositions (muqaddam and tālī).", "explanation": "These are the two kinds of qaḍiyyah.", "ref": "Taiseer p. 26, p. 28"},
+    {"type": "short", "q": "Why does a mānʿat al-khuluww disjunction allow both parts to be true together?", "model_answer": "Because it only forbids both being absent. In 'Zaid is in the water or is not drowning', both hold if he swims.", "explanation": "Mānʿat al-khuluww prevents absence of both, not their presence.", "ref": "Taiseer p. 31; Tamreen p. 43"}
+  ]
+}

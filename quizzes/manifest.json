@@ -1,0 +1,354 @@
+{
+ "lessons": [
+  {
+   "id": "mirqat-01-history-intro-teachers",
+   "book": "mirqat",
+   "title": "01. History, the book, and the introduction of مَنْطِق",
+   "lesson": "lessons/mirqat/01-history-intro-teachers.md",
+   "quiz": "quizzes/mirqat/01-history-intro-teachers.json"
+  },
+  {
+   "id": "mirqat-02-ilm-huduri-husuli-hukm",
+   "book": "mirqat",
+   "title": "02. عِلْم: its senses, حُضُورِيّ and حُصُولِيّ, and the حُكْم",
+   "lesson": "lessons/mirqat/02-ilm-huduri-husuli-hukm.md",
+   "quiz": "quizzes/mirqat/02-ilm-huduri-husuli-hukm.json"
+  },
+  {
+   "id": "mirqat-03-tasawwur-tasdiq-nazar-fikr",
+   "book": "mirqat",
+   "title": "03. تَصَوُّر and تَصْدِيق: بَدِيهِيّ and نَظَرِيّ, and نَظَر / فِكْر",
+   "lesson": "lessons/mirqat/03-tasawwur-tasdiq-nazar-fikr.md",
+   "quiz": "quizzes/mirqat/03-tasawwur-tasdiq-nazar-fikr.json"
+  },
+  {
+   "id": "mirqat-04-awarid-and-their-kinds",
+   "book": "mirqat",
+   "title": "04. عَوَارِض and their kinds",
+   "lesson": "lessons/mirqat/04-awarid-and-their-kinds.md",
+   "quiz": "quizzes/mirqat/04-awarid-and-their-kinds.json"
+  },
+  {
+   "id": "mirqat-05-dalalah-wad-six-kinds",
+   "book": "mirqat",
+   "title": "05. دَلَالَة, وَضْع and its six kinds",
+   "lesson": "lessons/mirqat/05-dalalah-wad-six-kinds.md",
+   "quiz": "quizzes/mirqat/05-dalalah-wad-six-kinds.json"
+  },
+  {
+   "id": "mirqat-06-mutabiqi-tadammuni-iltizami",
+   "book": "mirqat",
+   "title": "06. مُطَابَقِيّ, تَضَمُّنِيّ and الْتِزَامِيّ",
+   "lesson": "lessons/mirqat/06-mutabiqi-tadammuni-iltizami.md",
+   "quiz": "quizzes/mirqat/06-mutabiqi-tadammuni-iltizami.json"
+  },
+  {
+   "id": "mirqat-07-lafz-mufrad-murakkab",
+   "book": "mirqat",
+   "title": "07. لَفْظ: مُفْرَد and مُرَكَّب, and the four cases of the مُفْرَد",
+   "lesson": "lessons/mirqat/07-lafz-mufrad-murakkab.md",
+   "quiz": "quizzes/mirqat/07-lafz-mufrad-murakkab.json"
+  },
+  {
+   "id": "mirqat-08-divisions-of-mufrad",
+   "book": "mirqat",
+   "title": "08. Divisions of the مُفْرَد",
+   "lesson": "lessons/mirqat/08-divisions-of-mufrad.md",
+   "quiz": "quizzes/mirqat/08-divisions-of-mufrad.json"
+  },
+  {
+   "id": "mirqat-09-murakkab-kinds",
+   "book": "mirqat",
+   "title": "09. The kinds of مُرَكَّب",
+   "lesson": "lessons/mirqat/09-murakkab-kinds.md",
+   "quiz": "quizzes/mirqat/09-murakkab-kinds.json"
+  },
+  {
+   "id": "mirqat-10-mafhum-kulli-juzi",
+   "book": "mirqat",
+   "title": "10. مَفْهُوم, the six kinds of كُلِّيّ, and key terminology",
+   "lesson": "lessons/mirqat/10-mafhum-kulli-juzi.md",
+   "quiz": "quizzes/mirqat/10-mafhum-kulli-juzi.json"
+  },
+  {
+   "id": "mirqat-11-relations-between-universals",
+   "book": "mirqat",
+   "title": "11. The four relations between two كُلِّيّ",
+   "lesson": "lessons/mirqat/11-relations-between-universals.md",
+   "quiz": "quizzes/mirqat/11-relations-between-universals.json"
+  },
+  {
+   "id": "mirqat-12-five-universals",
+   "book": "mirqat",
+   "title": "12. The five كُلِّيَّات",
+   "lesson": "lessons/mirqat/12-five-universals.md",
+   "quiz": "quizzes/mirqat/12-five-universals.json"
+  },
+  {
+   "id": "mirqat-13-genus-species-ladders",
+   "book": "mirqat",
+   "title": "13. جِنْس and نَوْع: kinds and ladders",
+   "lesson": "lessons/mirqat/13-genus-species-ladders.md",
+   "quiz": "quizzes/mirqat/13-genus-species-ladders.json"
+  },
+  {
+   "id": "mirqat-14-differentia-kinds",
+   "book": "mirqat",
+   "title": "14. فَصْل: its kinds, muqawwim and muqassim",
+   "lesson": "lessons/mirqat/14-differentia-kinds.md",
+   "quiz": "quizzes/mirqat/14-differentia-kinds.json"
+  },
+  {
+   "id": "mirqat-15-accidents-lazim-mufariq",
+   "book": "mirqat",
+   "title": "15. كُلِّيّ عَرَضِيّ: لَازِم and مُفَارِق",
+   "lesson": "lessons/mirqat/15-accidents-lazim-mufariq.md",
+   "quiz": "quizzes/mirqat/15-accidents-lazim-mufariq.json"
+  },
+  {
+   "id": "mirqat-16-muarrif-kinds",
+   "book": "mirqat",
+   "title": "16. مُعَرِّف: its kinds, and \"أَيُّ شَيْء\" versus \"مَا هُوَ\"",
+   "lesson": "lessons/mirqat/16-muarrif-kinds.md",
+   "quiz": "quizzes/mirqat/16-muarrif-kinds.json"
+  },
+  {
+   "id": "mirqat-17-qadaya-and-hamliyyah",
+   "book": "mirqat",
+   "title": "17. قَضَايَا: the proposition, its parts and the مَحْصُورَات",
+   "lesson": "lessons/mirqat/17-qadaya-and-hamliyyah.md",
+   "quiz": "quizzes/mirqat/17-qadaya-and-hamliyyah.json"
+  },
+  {
+   "id": "mirqat-18-haml-and-maduulah",
+   "book": "mirqat",
+   "title": "18. حَمْل: predication, its kinds, and the مَعْدُولَة",
+   "lesson": "lessons/mirqat/18-haml-and-maduulah.md",
+   "quiz": "quizzes/mirqat/18-haml-and-maduulah.json"
+  },
+  {
+   "id": "mirqat-19-muwajjahat",
+   "book": "mirqat",
+   "title": "19. مُوَجَّهَات: the modal propositions",
+   "lesson": "lessons/mirqat/19-muwajjahat.md",
+   "quiz": "quizzes/mirqat/19-muwajjahat.json"
+  },
+  {
+   "id": "mirqat-20-qadiyyah-shartiyyah-taqadir",
+   "book": "mirqat",
+   "title": "20. قَضِيَّة شَرْطِيَّة: kinds, تَقَادِير and quantifiers",
+   "lesson": "lessons/mirqat/20-qadiyyah-shartiyyah-taqadir.md",
+   "quiz": "quizzes/mirqat/20-qadiyyah-shartiyyah-taqadir.json"
+  },
+  {
+   "id": "mirqat-21-tanaqud",
+   "book": "mirqat",
+   "title": "21. تَنَاقُض: contradiction, its conditions and the modal contradictories",
+   "lesson": "lessons/mirqat/21-tanaqud.md",
+   "quiz": "quizzes/mirqat/21-tanaqud.json"
+  },
+  {
+   "id": "mirqat-22-aks",
+   "book": "mirqat",
+   "title": "22. عَكْس: simple conversion and contrapositive conversion",
+   "lesson": "lessons/mirqat/22-aks.md",
+   "quiz": "quizzes/mirqat/22-aks.json"
+  },
+  {
+   "id": "mirqat-23-qiyas-istiqra-tamthil",
+   "book": "mirqat",
+   "title": "23. قِيَاس, اِسْتِقْرَاء and تَمْثِيل",
+   "lesson": "lessons/mirqat/23-qiyas-istiqra-tamthil.md",
+   "quiz": "quizzes/mirqat/23-qiyas-istiqra-tamthil.json"
+  },
+  {
+   "id": "mirqat-24-figures-1-2",
+   "book": "mirqat",
+   "title": "24. The four figures; productive moods of the first and second figures",
+   "lesson": "lessons/mirqat/24-figures-1-2.md",
+   "quiz": "quizzes/mirqat/24-figures-1-2.json"
+  },
+  {
+   "id": "mirqat-25-figures-3-4-conditional",
+   "book": "mirqat",
+   "title": "25. Moods of the third and fourth figures; conditional syllogisms",
+   "lesson": "lessons/mirqat/25-figures-3-4-conditional.md",
+   "quiz": "quizzes/mirqat/25-figures-3-4-conditional.json"
+  },
+  {
+   "id": "mirqat-26-burhan-five-arts",
+   "book": "mirqat",
+   "title": "26. بُرْهَان, the five arts and the premises of each",
+   "lesson": "lessons/mirqat/26-burhan-five-arts.md",
+   "quiz": "quizzes/mirqat/26-burhan-five-arts.json"
+  },
+  {
+   "id": "mirqat-27-aghalit-conclusion",
+   "book": "mirqat",
+   "title": "27. أَغَالِيط (errors), errors of form, and the conclusion",
+   "lesson": "lessons/mirqat/27-aghalit-conclusion.md",
+   "quiz": "quizzes/mirqat/27-aghalit-conclusion.json"
+  },
+  {
+   "id": "01-ilm-and-its-divisions",
+   "book": "taysir",
+   "title": "01. Definition of عِلْم and its divisions",
+   "lesson": "lessons/taysir/01-ilm-and-its-divisions.md",
+   "quiz": "quizzes/taysir/01-ilm-and-its-divisions.json"
+  },
+  {
+   "id": "02-tasawwur-tasdiq-divisions",
+   "book": "taysir",
+   "title": "02. Divisions of تَصَوُّر and تَصْدِيق",
+   "lesson": "lessons/taysir/02-tasawwur-tasdiq-divisions.md",
+   "quiz": "quizzes/taysir/02-tasawwur-tasdiq-divisions.json"
+  },
+  {
+   "id": "03-nazar-fikr-mantiq",
+   "book": "taysir",
+   "title": "03. نَظَر, فِكْر, and the definition of مَنْطِق",
+   "lesson": "lessons/taysir/03-nazar-fikr-mantiq.md",
+   "quiz": "quizzes/taysir/03-nazar-fikr-mantiq.json"
+  },
+  {
+   "id": "04-dalalah-wad-kinds",
+   "book": "taysir",
+   "title": "04. دَلَالَة, وَضْع and the kinds of دَلَالَة",
+   "lesson": "lessons/taysir/04-dalalah-wad-kinds.md",
+   "quiz": "quizzes/taysir/04-dalalah-wad-kinds.json"
+  },
+  {
+   "id": "05-three-kinds-of-verbal-dalalah",
+   "book": "taysir",
+   "title": "05. Kinds of verbal-conventional دَلَالَة",
+   "lesson": "lessons/taysir/05-three-kinds-of-verbal-dalalah.md",
+   "quiz": "quizzes/taysir/05-three-kinds-of-verbal-dalalah.json"
+  },
+  {
+   "id": "06-mufrad-and-murakkab",
+   "book": "taysir",
+   "title": "06. مُفْرَد and مُرَكَّب",
+   "lesson": "lessons/taysir/06-mufrad-and-murakkab.md",
+   "quiz": "quizzes/taysir/06-mufrad-and-murakkab.json"
+  },
+  {
+   "id": "07-kulli-and-juzi",
+   "book": "taysir",
+   "title": "07. كُلِّيّ and جُزْئِيّ",
+   "lesson": "lessons/taysir/07-kulli-and-juzi.md",
+   "quiz": "quizzes/taysir/07-kulli-and-juzi.json"
+  },
+  {
+   "id": "08-haqiqah-mahiyyah-awarid",
+   "book": "taysir",
+   "title": "08. حَقِيقَة, مَاهِيَّة and عَوَارِض",
+   "lesson": "lessons/taysir/08-haqiqah-mahiyyah-awarid.md",
+   "quiz": "quizzes/taysir/08-haqiqah-mahiyyah-awarid.json"
+  },
+  {
+   "id": "09-essential-accidental-universals",
+   "book": "taysir",
+   "title": "09. كُلِّيّ ذَاتِيّ and كُلِّيّ عَرَضِيّ",
+   "lesson": "lessons/taysir/09-essential-accidental-universals.md",
+   "quiz": "quizzes/taysir/09-essential-accidental-universals.json"
+  },
+  {
+   "id": "10-ma-huwa",
+   "book": "taysir",
+   "title": "10. The term \"مَا هُوَ\"",
+   "lesson": "lessons/taysir/10-ma-huwa.md",
+   "quiz": "quizzes/taysir/10-ma-huwa.json"
+  },
+  {
+   "id": "11-proximate-remote-genus-differentia",
+   "book": "taysir",
+   "title": "11. جِنْس and فَصْل, their kinds",
+   "lesson": "lessons/taysir/11-proximate-remote-genus-differentia.md",
+   "quiz": "quizzes/taysir/11-proximate-remote-genus-differentia.json"
+  },
+  {
+   "id": "12-universal-relations",
+   "book": "taysir",
+   "title": "12. Relations between two universals",
+   "lesson": "lessons/taysir/12-universal-relations.md",
+   "quiz": "quizzes/taysir/12-universal-relations.json"
+  },
+  {
+   "id": "13-muarrif-qawl-sharih",
+   "book": "taysir",
+   "title": "13. مُعَرِّف and قَوْل شَارِح (definition)",
+   "lesson": "lessons/taysir/13-muarrif-qawl-sharih.md",
+   "quiz": "quizzes/taysir/13-muarrif-qawl-sharih.json"
+  },
+  {
+   "id": "14-hujjah-intro",
+   "book": "taysir",
+   "title": "14. حُجَّة (proof): introduction",
+   "lesson": "lessons/taysir/14-hujjah-intro.md",
+   "quiz": "quizzes/taysir/14-hujjah-intro.json"
+  },
+  {
+   "id": "15-qadaya-hamliyyah-mahsurah",
+   "book": "taysir",
+   "title": "15. قَضَايَا: حَمْلِيَّة and مَحْصُورَة",
+   "lesson": "lessons/taysir/15-qadaya-hamliyyah-mahsurah.md",
+   "quiz": "quizzes/taysir/15-qadaya-hamliyyah-mahsurah.json"
+  },
+  {
+   "id": "16-qadiyyah-shartiyyah",
+   "book": "taysir",
+   "title": "16. قَضِيَّة شَرْطِيَّة: مُتَّصِلَة, مُنْفَصِلَة",
+   "lesson": "lessons/taysir/16-qadiyyah-shartiyyah.md",
+   "quiz": "quizzes/taysir/16-qadiyyah-shartiyyah.json"
+  },
+  {
+   "id": "17-tanaqud-eight-unities",
+   "book": "taysir",
+   "title": "17. تَنَاقُض and the eight unities",
+   "lesson": "lessons/taysir/17-tanaqud-eight-unities.md",
+   "quiz": "quizzes/taysir/17-tanaqud-eight-unities.json"
+  },
+  {
+   "id": "18-aks-mustawi",
+   "book": "taysir",
+   "title": "18. عَكْس مُسْتَوِي (simple conversion)",
+   "lesson": "lessons/taysir/18-aks-mustawi.md",
+   "quiz": "quizzes/taysir/18-aks-mustawi.json"
+  },
+  {
+   "id": "19-kinds-of-hujjah",
+   "book": "taysir",
+   "title": "19. Kinds of حُجَّت: قِیَاس and its terms",
+   "lesson": "lessons/taysir/19-kinds-of-hujjah.md",
+   "quiz": "quizzes/taysir/19-kinds-of-hujjah.json"
+  },
+  {
+   "id": "20-kinds-of-qiyas-figures",
+   "book": "taysir",
+   "title": "20. Kinds of قِیَاس (اِسْتِثْنَائِی, اِقْتِرَانِی) and the four figures",
+   "lesson": "lessons/taysir/20-kinds-of-qiyas-figures.md",
+   "quiz": "quizzes/taysir/20-kinds-of-qiyas-figures.json"
+  },
+  {
+   "id": "21-istiqra-and-tamthil",
+   "book": "taysir",
+   "title": "21. اِسْتِقْرَاء and تَمْثِيل",
+   "lesson": "lessons/taysir/21-istiqra-and-tamthil.md",
+   "quiz": "quizzes/taysir/21-istiqra-and-tamthil.json"
+  },
+  {
+   "id": "22-dalil-lammi-and-dalil-inni",
+   "book": "taysir",
+   "title": "22. دَلِيل لِمِّي and دَلِيل إِنِّي",
+   "lesson": "lessons/taysir/22-dalil-lammi-and-dalil-inni.md",
+   "quiz": "quizzes/taysir/22-dalil-lammi-and-dalil-inni.json"
+  },
+  {
+   "id": "23-maddah-of-qiyas",
+   "book": "taysir",
+   "title": "23. مَادَّة of قِيَاس: the five arts, six certain premises",
+   "lesson": "lessons/taysir/23-maddah-of-qiyas.md",
+   "quiz": "quizzes/taysir/23-maddah-of-qiyas.json"
+  }
+ ]
+}
