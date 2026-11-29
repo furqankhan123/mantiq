@@ -27,7 +27,7 @@
 1. Every constitutive of a higher species constitutes the lower ones. قَابِل لِلْأَبْعَاد constitutes جِسْم مُطْلَق, hence جِسْم نَامِي, حَيَوَان and إِنْسَان. But not conversely: نَاطِق constitutes إِنْسَان and not حَيَوَان.
 2. Every divider of a lower genus divides the higher ones. نَاطِق divides حَيَوَان, so it divides جِسْم نَامِي and جِسْم مُطْلَق as well. But not conversely: حَسَّاس divides جِسْم نَامِي into sensitive and non-sensitive, yet does not divide حَيَوَان, because every animal is sensitive.
 
-**How to use this.** To test a differentia on the ladder جِسْم مُطْلَق, جِسْم نَامِي, حَيَوَان, إِنْسَان, first find the lowest rung it constitutes: نَاطِق starts at إِنْسَان, حَسَّاس at حَيَوَان, نَامِي at جِسْم نَامِي. It then constitutes that rung and every rung below it, and it divides the rung directly above its own and every rung higher up. So نَاطِق divides حَيَوَان, جِسْم نَامِي and جِسْم مُطْلَق, while the Notes' نَامِي constitutes جِسْم نَامِي, حَيَوَان and إِنْسَان.
+**How to use this.** To test a differentia on the ladder جِسْم مُطْلَق, جِسْم نَامِي, حَيَوَان, إِنْسَان, first find the lowest rung it constitutes: نَاطِق starts at إِنْسَان, حَسَّاس at حَيَوَان, نَامِي at جِسْم نَامِي. It then constitutes that rung and every rung below it, and it divides the rung directly above its own and every rung higher up. So نَاطِق divides حَيَوَان, جِسْم نَامِي and جِسْم مُطْلَق, while the matn's نَامِي constitutes جِسْم نَامِي, حَيَوَان and إِنْسَان.
 
 In plain words: the constitutives accumulate as you go down (a human has all of them), and the dividers accumulate as you go up (a divider of animal also divides body).
 

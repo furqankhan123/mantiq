@@ -56,7 +56,7 @@ C --> C2["قَابِل لِلزَّوَال — ceasing (quick or slow)"]
 ## From the ḥāshiyah
 - **Why five?** The five come from exhausting the cases: the quiddity itself, inside it, outside it, with the inside and outside each split once more (Mir p.41, ḥāshiyah 1).
 - **Is the species dhātī?** "Dhātī" can mean what lies inside the reality of its particulars, which excludes the species, or what does not lie outside the essence, which includes it. Objection: dhātī means "attributed to the essence", and a species is the essence. Reply: a difference in consideration is enough, since the specific personal quiddity is a different consideration from the species (Mir p.41, ḥāshiyah 2).
-- **Blackness and the Abyssinian.** Someone may object that his blackness can be removed by an external illness. The note answers that "Abyssinian" here means one with the specific temperament of that group, and blackness by nature is meant (Mir p.42, ḥāshiyah 2; the last clause of the note is only partly legible, [unclear]).
+- **Blackness and the Abyssinian.** Someone may object that his blackness can be removed by an external illness such as vitiligo. The note answers that "Abyssinian" here means one with the specific temperament of that group, and blackness by nature is meant. Falling short through illness does not refute this, even though the sick person no longer keeps that temperament (Mir p.42, ḥāshiyah 2).
 - **Greying as a slow accident.** The matn's example of slow departure is greying, but the note objects that greying never leaves a living person. It answers that only non-natural greying, removable by medicine, is meant, and suggests love or chronic illness as better examples (Mir p.43, ḥāshiyah 1).
 
 ## Check yourself

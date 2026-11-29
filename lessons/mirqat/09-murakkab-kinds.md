@@ -23,7 +23,7 @@
 
 **Two kinds of complete compound.**
 1. خَبَر or قَضِيَّة: it is meant to report, and its speaker can be called truthful or lying (السَّمَاءُ فَوْقَنَا). This is the unit on which the second half of the course is built.
-2. إِنْشَاء: it admits neither truth nor falsehood. Its kinds, with the definitions of the ḥāshiyah, are أَمْر (demand an act from a position of superiority), نَهْي (demand abstention in the same way), تَمَنِّي (demand for something loved, whether or not it is possible), تَرَجِّي (demand for something loved and possible), اِسْتِفْهَام (demand for understanding) and نِدَاء (demand for attention).
+2. إِنْشَاء: it admits neither truth nor falsehood. Its kinds, with the definitions of the ḥāshiyah, are أَمْر (demand an act from a position of superiority), نَهْي (demand abstention in the same way), تَمَنِّي (demand for something loved, whether or not it is possible), تَرَجِّي (demand for something loved and possible), اِسْتِفْهَام (demand for understanding) and نِدَاء (demand for the addressee's approach, iqbāl).
 
 An objection is raised in the matn: لَا إِلَهَ إِلَّا اللَّه is a statement, yet it cannot be false. The answer: the wording alone admits truth and falsehood, even if the particular matter does not. The ḥāshiyah makes this a general rule: a statement admits both by its concept, and fixing one side by reality does not change that.
 

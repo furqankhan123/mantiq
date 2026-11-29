@@ -26,7 +26,7 @@
 - جِنْس مُتَوَسِّط: جِسْم مُطْلَق and جِسْم نَامِي, each with one above and one below.
 - جِنْس سَافِل: nothing below it but species: حَيَوَان, under which stands إِنْسَان.
 
-**Ten highest genera.** There are ten, called the ten categories: جَوْهَر and nine of عَرَض (quantity, quality, relation, where, having, action, passion, when, position; see the table below). Everything in the world falls under them. Al-Mirqāt says the detailed study is philosophy, not logic, and the logician mentions them so the student has the picture.
+**Ten highest genera.** There are ten, called the ten categories: جَوْهَر and nine of عَرَض (quantity, quality, relation, where, having, action, passion, when, position; see the table below). Everything in the world falls under them. The Notes say the detailed study is philosophy, not logic (the ḥāshiyah: not part of logic), and the logician mentions them so the student has the picture.
 
 **Two senses of نَوْع.** The real species is the نَوْع of lesson 12: said of individuals agreeing in reality (إِنْسَان). The relational species is a reality that, taken with another reality, is answered "genus" to "what are they?": ask about إِنْسَان and فَرَس, the answer is حَيَوَان, so both are relational species; ask about حَيَوَان and شَجَر, the answer is جِسْم نَامِي, so both are relational species too, yet حَيَوَان is not a real species. The matn states the relation between the two senses: general and specific in one respect. They meet in إِنْسَان; the real applies without the relational in the نُقْطَة (point); the relational applies without the real in حَيَوَان.
 
@@ -74,10 +74,12 @@ A --> B --> C --> D --> E --> Z
 - The ten categories are not a topic of the science; do not memorize them as logic.
 
 ## From the ḥāshiyah
-- The relational species is defined with "primary predication" (قَوْلًا أَوَّلِيًّا). This keeps out ranks like "Roman" or "Turk" (a species plus an accidental attribute): "animal" is said of Zayd and of a Turk only through "human", so the primary predication is of human (Mir p.34, ḥāshiyah 5; p.35, ḥāshiyah 1).
+- The relational species is defined with "primary predication" (قَوْلًا أَوَّلِيًّا). This keeps out ranks like "Roman" or "Turk" (a species plus an accidental attribute): "animal" is said of Zayd and of a Turk only through "human", so the primary predication is of human (Mir p.34, ḥāshiyah 6; p.35, ḥāshiyah 1).
 - Besides the three grades, the ḥāshiyah mentions a fourth, the "solitary genus" (الْجِنْس الْمُفْرَد), mutually exclusive with all others, such as the intellect if jawhar is not its genus (Mir p.35, ḥāshiyah 3).
 - Why the ten categories do not matter to logic: the logician can pass to definition, proposition and proof without knowing whether they are ten or more or fewer; they were mentioned for the craft of definition and for examples (Mir p.36, ḥāshiyah 2).
-- "Ordering of species" means the relational species, because real species cannot be ordered one above another (otherwise a real species would be a genus) (Mir p.37, ḥāshiyah 8).
+- "Ordering of species" means the relational species, because real species cannot be ordered one above another (otherwise a real species would be a genus) (Mir p.37, ḥāshiyah 9).
+- The matn gathers the ten in a Persian couplet: its first line collects jawhar, kam, infiʿāl, kayf, ayn and matā, its second iḍāfah, waḍʿ, fiʿl and milk (Mir p.37, matn and ḥāshiyah 8).
+- The matn says the real and relational species are min wajh; the ḥāshiyah adds that the Shifāʾ implies absolute generality and specificity (Mir p.35, ḥāshiyah 2).
 
 ## Check yourself
 :::question
@@ -93,4 +95,4 @@ Only a relational species: said with شَجَر the answer is جِسْم نَا�
 :::
 
 ## Sources
-Notes p57-63 (ch. 19); Mir scan p34-37 (matn and ḥāshiyah), p38 (lowest species). Builds on: Taysir 11. The Persian couplet on p37 that collects the categories is printed in the digest as [unclear]; it is not used here.
+Notes p57-63 (ch. 19); Mir scan p34-37 (matn and ḥāshiyah), p38 (lowest species). Builds on: Taysir 11.

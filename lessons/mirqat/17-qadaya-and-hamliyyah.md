@@ -53,7 +53,7 @@ S --> SP["مُتَّصِلَة / مُنْفَصِلَة"]
 1. "زَيْد هُوَ قَائِم": مَوْضُوع زَيْد, مَحْمُول قَائِم, رَابِطَة هُوَ.
 2. "الْحَيَوَان جِنْس": طَبْعِيَّة, since the judgement is on the nature.
 3. "كُلّ إِنْسَان حَيَوَان": مَحْصُورَة, مُوجِبَة كُلِّيَّة; "بَعْض الْحَيَوَان أَسْوَد": مُوجِبَة جُزْئِيَّة.
-4. "لَا شَيْء مِنَ الْغُرَاب بِأَبْيَض" (the matn's example): سَالِبَة كُلِّيَّة.
+4. "لَا شَيْء مِنَ الزِّنْجِيّ بِأَبْيَض" (the matn's example; its quantifier passage uses "لَا شَيْء مِنَ الْغُرَاب بِأَبْيَض"): سَالِبَة كُلِّيَّة.
 5. "الْإِنْسَان فِي خُسْر": مُهْمَلَة, since no quantity is stated.
 
 ## Common confusions
@@ -63,8 +63,8 @@ S --> SP["مُتَّصِلَة / مُنْفَصِلَة"]
 
 ## From the ḥāshiyah
 - **An objection to the definition of ḥamliyyah.** "الْحَيَوَان النَّاطِق يَنْتَقِل" and "زَيْد عَالِم" look like categoricals whose sides are not single words. Reply: "simple" means simple in act or in potency, expressible in one word at least as "هَذَا ذَاك" (Mir p.46, ḥāshiyah 1).
-- **Why "هُوَ" is the copula.** Arabic has no word for a non-temporal copula, unlike Persian "ast" or Greek "estin", so the logicians borrowed "هُوَ" metaphorically. A copula in the form of a verb, like "كَانَ", is temporal (Mir p.47, ḥāshiyah 1; Mir p.46, ḥāshiyah 5).
-- **Why the natural proposition is neither universal nor particular.** The judgement falls on the nature itself and not on individuals, so it cannot be true as a kulliyyah or a juzʾiyyah (Mir p.47, ḥāshiyah 6).
+- **Why "هُوَ" is the copula.** Arabic has no word for a non-temporal copula, unlike Persian "ast" or Greek "estin", so the logicians borrowed "هُوَ" metaphorically. A copula in the form of a verb, like "كَانَ", is temporal (Mir p.46, ḥāshiyah 5, continued on p.47).
+- **Why the natural proposition is neither universal nor particular.** The judgement falls on the nature itself and not on individuals, so it cannot be true as a kulliyyah or a juzʾiyyah (Mir p.47, ḥāshiyah 5).
 - **What is the muhmalah?** For the later scholars it is tied to the particular. The ancients' muhmalah is a separate question (Mir p.48, ḥāshiyah 2).
 
 ## Check yourself

@@ -76,7 +76,7 @@ The matn ends: "Memorize this."
 - The relations are stated only between two universals, because particulars are not a topic of the science except by the way: a particular neither helps acquire knowledge nor is acquired by it (Mir p.32, ḥāshiyah 1).
 - The relation also holds between the negations of two universals, but the roles can flip. For the absolute pair, the contradictory of the general is the more specific: non-animal is more specific than non-human (Mir p.32, ḥāshiyah 3).
 - The pair "animal / white" yields one particular affirmative ("some animal is white") as the material of conjunction and two particular negatives as the materials of separation (Mir p.33, ḥāshiyah 1).
-- The relation between the real and relational particular is stated as absolute generality, but the ḥāshiyah adds that if "falling under" is not meant as falling under an essential, the pair is min wajh (Mir p.33, ḥāshiyah 3).
+- The relation between the real and relational particular is stated as absolute generality, but the ḥāshiyah adds that this holds when "falling under something more general" is not meant as falling under an essential (dhātī); if it is meant that way, the pair is min wajh (Mir p.33, ḥāshiyah 3).
 
 ## Check yourself
 :::question

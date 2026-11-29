@@ -13,9 +13,9 @@
 | جِهَة | jihah | modality (see lesson 19) |
 | حِينِيَّة مُمْكِنَة | ḥīniyyah mumkinah | temporal possible: necessity of the opposite is lifted, at some times of the attribute |
 | حِينِيَّة مُطْلَقَة | ḥīniyyah muṭlaqah | temporal absolute: actual affirmation or negation at some times of the attribute |
-| تَضَادّ | taḍādd | contrariety: two universals of opposite quality |
-| دُخُول تَحْتَ التَّضَادّ | dukhūl taḥt al-taḍādd | subcontrariety: two particulars of opposite quality |
-| تَدَاخُل | tadākhul | subalternation: universal and particular of the same quality |
+| تَضَادّ | taḍādd | contrariety: two universals of opposite quality (a standard term, not named in Mir or the Notes) |
+| دُخُول تَحْتَ التَّضَادّ | dukhūl taḥt al-taḍādd | subcontrariety: two particulars of opposite quality (standard term, not in the sources) |
+| تَدَاخُل | tadākhul | subalternation: universal and particular of the same quality (standard term, not in the sources) |
 
 ## Explanation
 [Taysir 17](../taysir/17-tanaqud-eight-unities.md) taught the definition and the eight unities. The matn (Mir p.64) defines tanāquḍ as the difference of two propositions in affirmation and negation such that, by its own nature (لِذَاتِهِ), the truth of one entails the falsity of the other and the reverse. "زَيْد قَائِم" and "زَيْد لَيْسَ بِقَائِم" is the model pair.
@@ -70,10 +70,10 @@ The four quantified propositions and their relations (the square is not in Mir p
 - In a modal pair, adding a modality is not enough. The same modality in both would not contradict ("كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" and "لَيْسَ كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" are both true).
 
 ## From the ḥāshiyah
-- **Why "naqḍ"?** The root sense is "undoing". Each contradictory undoes the other's judgement, so the word is given in the mutual form (تَنَاقُض) (Mir p.64, ḥāshiyah 7).
-- **Why "by its own nature"?** It excludes pairs where the link is through the matter. "زَيْد إِنْسَان" and "زَيْد لَيْسَ بِنَاطِق" look opposed, but only because "not rational" amounts to "not a man" (Mir p.64, ḥāshiyah 11).
+- **Why "naqḍ"?** The root sense is "undoing". Each contradictory undoes the other's judgement, so the word is given in the mutual form (تَنَاقُض) (Mir p.64, ḥāshiyah 1).
+- **Why "by its own nature"?** It excludes pairs where the link is through the matter. "زَيْد إِنْسَان" and "زَيْد لَيْسَ بِنَاطِق" look opposed, but only because "not rational" amounts to "not a man" (Mir p.64, ḥāshiyah 3).
 - **Why quantity rather than just non-identity?** Two particulars can be true together because the subject is more general. But the rulings depend on the concept of the proposition, and a particular judges an indeterminate part. So the difference in quantity is required as part of that concept (Mir p.66, ḥāshiyah 1).
-- **Is the contradictory of a compound a real contradictory?** The disjunction is not the true negation. A compound is a set of two opposed propositions, so its true negation is the removal of the set. The disjunction is only a necessary concomitant equal to it (Mir p.67, ḥāshiyah 5).
+- **Is the contradictory of a compound a real contradictory?** The disjunction is not the true negation. A compound is a set of two opposed propositions, so its true negation is the removal of the set. The disjunction is only a necessary concomitant equal to it (Mir p.67, ḥāshiyah 3).
 
 ## Check yourself
 :::question

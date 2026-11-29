@@ -15,7 +15,7 @@
 | قَرِينَة / ضَرْب | qarīnah / ḍarb | pairing / mood: the joining of the minor and major premises |
 | قِيَاس اِقْتِرَانِي | qiyās iqtirānī | categorical (coupled) syllogism: neither the conclusion nor its contradictory is stated in it |
 | قِيَاس اِسْتِثْنَائِي | qiyās istithnāʾī | exceptive syllogism: the conclusion or its contradictory is stated in it, with a word of exception |
-| اِسْتِقْرَاء | istiqrāʾ | induction: judging a whole by following its particulars |
+| اِسْتِقْرَاء | istiqrāʾ | induction: judging a whole by following most of its particulars |
 | تَمْثِيل | tamthīl | analogy: proving a ruling in one particular from its presence in another through a common cause |
 | أَصْل / فَرْع | aṣl / farʿ | base case / derived case |
 | عِلَّة | ʿillah | cause (of the ruling) |
@@ -24,9 +24,9 @@
 ## Explanation
 [Taysir 19](../taysir/19-kinds-of-hujjah.md) and [Taysir 21](../taysir/21-istiqra-and-tamthil.md) gave the three kinds of ḥujjah and their basic examples. Mirqat adds the reasons and the finer points.
 
-**Why three, and why qiyās first.** Syllogism is the aim of this discipline, since it is the main means of obtaining assent (تَصْدِيق). Induction and analogy are treated as its attachments (Mir p.72, ḥāshiyah 6-7).
+**Why three, and why qiyās first.** Syllogism is the aim of this discipline, since it is the main means of obtaining assent (تَصْدِيق). Induction and analogy are treated as its attachments (Mir p.72, ḥāshiyah 2-3).
 
-**The definition.** قِيَاس is "a composed statement from propositions from which another statement follows once they are granted". Each phrase excludes something. "Propositions" means two or more, so one proposition entailing its converse is not a qiyās. "Follows" means essential entailment, which excludes the "syllogism of equals" (A equals B, B equals C, so A equals C needs the outside rule that the equal of an equal is equal). "After granting" means the premises need not be true: "man is a stone; every stone is lifeless" yields "man is lifeless" (Mir p.73, ḥāshiyah 2-5).
+**The definition.** قِيَاس is "a composed statement from propositions from which another statement follows once they are granted". Each phrase excludes something. "Propositions" means two or more, so one proposition entailing its converse is not a qiyās. "Follows" means essential entailment, which excludes the "syllogism of equals" (A equals B, B equals C, so A equals C needs the outside rule that the equal of an equal is equal). "After granting" means the premises need not be true: "man is a stone; every stone is lifeless" yields "man is lifeless" (Mir p.73, ḥāshiyah 2-4).
 
 **Parts.** The Notes (p100-101) give the terms: aṣghar is the subject of the conclusion, akbar its predicate, and the ḥadd awsaṭ is dropped to obtain the conclusion. Mirqat says aṣghar is so called because it usually has fewer individuals, akbar because it usually has more (Mir p.74).
 
@@ -36,7 +36,7 @@
 
 **Analogy.** The aṣl and farʿ share a meaning that is the ʿillah ("the world is composed so it is originated, like the house"). Two ways to prove that the shared meaning is the cause are concomitant variation (دَوَرَان) and testing and division (سَبْر وَتَقْسِيم). Both are weak (Mir p.84, ḥāshiyah 4).
 
-**Reductio.** It reduces to two syllogisms, the first a conjunctive of two connected conditionals, the second an exceptive one. Claim "every human is an animal": if it were not true, "some human is not an animal" would be true; that entails an absurdity; the absurdity is not so the claim holds (Mir p.85).
+**Reductio.** It reduces to two syllogisms, the first a conjunctive of two connected conditionals, the second an exceptive one. Claim "every human is an animal": if it were not true, "some human is not an animal" would be true; that entails an absurdity; the absurdity is not so the claim holds (Mir pp.85-86).
 
 ## Diagram
 ```mermaid
@@ -67,9 +67,9 @@ I --> IN["nāqiṣ — نَاقِص"]
 - Concomitant variation shows that two things go together, not necessarily that one causes the other, because the last part of a full cause also varies with the effect.
 
 ## From the ḥāshiyah
-- Why the premises need only be granted: false premises still count if, once granted, they would yield a conclusion; truth of matter is a different question, left to the five arts (Mir p.73, ḥāshiyah 5).
+- Why the premises need only be granted: false premises still count if, once granted, they would yield a conclusion; truth of matter is a different question, left to the five arts (Mir p.73, ḥāshiyah 4).
 - Why the name khulf: with a fatḥa "khalf" means "behind"; with a ḍammah "khulf" means "the false, the impossible". The syllogism is so named because the claim comes from "behind" the false, i.e. from refuting its contradictory (Mir p.85, ḥāshiyah 3).
-- How reductio differs from direct proof: it aims first at refuting the contradictory, not at the claim; it includes a premise that contradicts the claim; and it does not require its premises to be granted in themselves (Mir p.85, ḥāshiyah 4).
+- How reductio differs from direct proof: it aims first at refuting the contradictory, not at the claim; it includes a premise that contradicts the claim; and it does not require its premises to be granted in themselves (Mir p.85, ḥāshiyah 3).
 
 ## Check yourself
 :::question

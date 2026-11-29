@@ -23,7 +23,7 @@ The four kinds follow the matn (Mir p.44). If it is made from the proximate genu
 
 The Notes (21.8) add a second division of taʿrīf. A **حَقِيقِيّ** one is what we have just seen. A **لَفْظِيّ** one only explains what a word indicates, as when someone says "الْغَضَنْفَر الْأَسَد" (ghaḍanfar is the lion). The matn's own example is "سَعْدَانَة نَبْت" (saʿdāna is a plant).
 
-A quick way to see the pattern: ask first whether the expression is made only of essentials. If it is made of all of them, it is a complete definition; of some, an incomplete one. If it is not made of essentials alone, it is a complete description when it is the proximate genus plus the proprium, and an incomplete description otherwise (Mir p.44, ḥāshiyah 2). So four questions about any given phrase settle its kind: which genus, which differentia or proprium, whether the genus is near or far, and whether anything is missing.
+A quick way to see the pattern: ask first whether the expression is made only of essentials. If it is made of all of them, it is a complete definition; of some, an incomplete one. If it is not made of essentials alone, it is a complete description when it is the proximate genus plus the proprium, and an incomplete description otherwise (Mir p.44, ḥāshiyah 4). So four questions about any given phrase settle its kind: which genus, which differentia or proprium, whether the genus is near or far, and whether anything is missing.
 
 The Notes also separate two questions (ch. 22). If a person asks about a specific māhiyyah, he uses "مَا هُوَ". If he asks about a differentiating factor, "أَيُّ شَيْء" is used. So "الْإِنْسَان أَيُّ شَيْء هُوَ؟" is answered by the differentia, نَاطِق, and "الْإِنْسَان مَا هُوَ؟" by the reality, حَيَوَان نَاطِق. The Notes give only this rule, not an example, so the pairing here is our application of it.
 
@@ -42,7 +42,7 @@ R --> RN["نَاقِص: remote genus + proprium, or proprium alone"]
 1. إِنْسَان: حَيَوَان نَاطِق is حَدّ تَامّ; جِسْم نَامِي نَاطِق is حَدّ نَاقِص (the genus is remote); نَاطِق alone is حَدّ نَاقِص.
 2. إِنْسَان: حَيَوَان ضَاحِك is رَسْم تَامّ; جِسْم ضَاحِك and ضَاحِك alone are رَسْم نَاقِص.
 3. "الْإِنْسَان حَيَوَان مَاشٍ" does not define: مَاشٍ is a common accident, which gives no distinction.
-4. "الْأَسَد الْغَضَنْفَر" is a تَعْرِيف لَفْظِيّ: it only says which word means what.
+4. "الْغَضَنْفَر الْأَسَد" is a تَعْرِيف لَفْظِيّ: it only says which word means what.
 5. "الْإِنْسَان أَيُّ شَيْء؟" asks for what separates man, so the answer type is the faṣl.
 
 ## Common confusions
@@ -51,10 +51,10 @@ R --> RN["نَاقِص: remote genus + proprium, or proprium alone"]
 - A لَفْظِيّ definition is not a real definition of a reality; it only gives the meaning of a word.
 
 ## From the ḥāshiyah
-- **Why these names?** حَدّ means "prevention": including the essentials stops foreign things entering. "Tāmm" because it mentions all the essentials, "nāqiṣ" because only some. رَسْم means "trace" (as in the trace of a house), because the proprium is an effect of the thing (Mir p.44, ḥāshiyah 1).
+- **Why these names?** حَدّ means "prevention": including the essentials stops foreign things entering. "Tāmm" because it mentions all the essentials, "nāqiṣ" because only some. رَسْم means "trace" (as in the trace of a house), because the proprium is an effect of the thing (Mir p.44, ḥāshiyah 1 and 3).
 - **What must a muʿarrif be?** It must be clearer than the thing defined. So correlatives (father/son) or opposites (black/white) cannot define each other, and nothing defines itself. The ancients allowed definition by an equal, a more general or a more specific term; the later scholars required it to be equal (Mir p.43, ḥāshiyah 3).
-- **What does "to give its conception" mean?** Not any conception at all, otherwise the more general term would also be a definition. It means conceiving the reality (complete definition) or conceiving it in a way that distinguishes it from everything else (the other three) (Mir p.43, ḥāshiyah 5).
-- **Why not the common accident?** A definition aims at distinction or knowledge of the essentials, and the common accident gives neither (Mir p.44, ḥāshiyah 2).
+- **What does "to give its conception" mean?** Not any conception at all, otherwise the more general term would also be a definition. It means conceiving the reality (complete definition) or conceiving it in a way that distinguishes it from everything else (the other three) (Mir p.43, ḥāshiyah 4).
+- **Why not the common accident?** A definition aims at distinction or knowledge of the essentials, and the common accident gives neither (Mir p.44, ḥāshiyah 4).
 
 ## Check yourself
 :::question

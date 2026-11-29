@@ -20,10 +20,10 @@
 
 **Third figure.** Conditions (Notes p108): the minor is affirmative and one of the two premises is universal. The affirmative-minor rule removes eight pairings, the universality rule two more, so six remain: AA, AE, IA, IE, AI, AO (minor, major). Their conclusions are always particular. All six are proved by reductio (Mir p.79, ḥāshiyah 3).
 
-**Fourth figure.** The matn (Mir p.80) states a condition in two alternatives: both premises affirmative with a universal minor, or the premises differ in quality with one universal. Applied literally, this admits eight pairings: AA, AI (first alternative) and AE, AO, IE, EA, EI, OA (second). The Notes (p109-111) also give eight moods, with a list of conditions that is garbled in the extracted text. But only five of them produce a conclusion. Here is how to see it, using the matn's own proof methods:
+**Fourth figure.** The note printed between the two tables on Mir p.80 (small print, below the rule, so not the matn, which says these conditions are left to the longer works) states a condition in two alternatives: both premises affirmative with a universal minor, or the premises differ in quality with one universal. Applied literally, this admits eight pairings: AA, AI (first alternative) and AE, AO, IE, EA, EI, OA (second). The Notes (p109-111) also give eight moods, with a list of conditions that is garbled in the extracted text. But only five produce a conclusion, as the note's proof methods show:
 - **Reverse the order of the premises** (so the first figure applies), then convert the conclusion. This needs an affirmative major in the fourth figure and a universal minor, and it works for AA, AI and EA. It fails for EI, because the first-figure result is a particular negative, which does not convert.
 - **Convert both premises.** This needs a negative major and an affirmative minor, and it works for AE and IE.
-- AO, EI and OA are admitted by the printed rule but fail. Counter-models (premises true, conclusion false): for AO with major "some A is not B" and minor "all B is C": A = {a, b}, B = {b}, C = {b}. For EI with major "some A is B" and minor "no B is C": A = {a, c}, B = {a}, C = {c}. For OA with major "all A is B" and minor "some B is not C": A = {a}, B = {a, b}, C = {a}.
+- AO, EI and OA are admitted by the printed rule but fail. In each case the first model makes the premises true and "some C is not A" false; the second makes them true and "some C is A" false; so nothing follows. AO (major "some A is not B", minor "all B is C"): A = {a, b}, B = {b}, C = {b}; then A = {a}, B = {b}, C = {b}. EI (major "some A is B", minor "no B is C"): A = {a, c}, B = {a}, C = {c}; then A = {a}, B = {a}, C = {c}. OA (major "all A is B", minor "some B is not C"): A = {a}, B = {a, b}, C = {a}; then A = {a}, B = {a, b}, C = {b}.
 
 So the fourth figure has five productive moods, not eight. This is the discrepancy flagged in the scan table (the cells in the fourth-figure table for AO, EI and OA); this lesson does not copy those cells.
 
@@ -73,7 +73,7 @@ Fourth figure (derived; the three printed extra moods are omitted):
 ## From the ḥāshiyah
 - Why the third figure needs an affirmative minor and one universal premise: each missing condition removes pairings, and all six remaining moods are proved by reductio (Mir p.79, ḥāshiyah 3).
 - Why the fourth figure's conditions are "of little use": the matn says they are many and of little benefit, so they are left to the longer treatises (Mir p.80, matn).
-- Why affirming the antecedent works but affirming the consequent does not: the antecedent entails the consequent, and the consequent may be more general (Mir p.82, ḥāshiyah 2).
+- Why affirming the antecedent works but affirming the consequent does not: the antecedent entails the consequent, and the consequent may be more general (Mir p.82, ḥāshiyah 3).
 
 ## Check yourself
 :::question

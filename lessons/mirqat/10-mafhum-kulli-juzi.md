@@ -50,7 +50,7 @@ The matn lists four groups (the last splits into finite and infinite); the ḥā
 - Universality and particularity belong essentially to meanings, and are only lent to words; singleness and compoundness belong essentially to words, and are lent to meanings (Mir p.29, ḥāshiyah 3).
 - "By mere conception" is added so that universals that cannot be shared in reality (the Necessary Existent) are not pushed into the definition of the particular, which would stop it from being exclusive, and out of the definition of the universal, which would stop it from being inclusive (Mir p.29, ḥāshiyah 5).
 - Universals such as "nothing" have no individuals in the mind or in reality: whatever is supposed in either is "a thing", so calling it "nothing" joins two contradictories (Mir p.30, ḥāshiyah 4).
-- The egg objection: the viewer swapping eggs cannot tell which egg is before him, so his image fits each; the answer is that the multiplicity both definitions require is "collective", not "by substitution" (Mir p.31, ḥāshiyah 2-3).
+- The egg objection: the viewer swapping eggs cannot tell which egg is before him, so his image fits each; the answer is that the multiplicity both definitions require is "collective", not "by substitution" (Mir p.31, ḥāshiyah 3-4).
 
 ## Check yourself
 :::question

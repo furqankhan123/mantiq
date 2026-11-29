@@ -64,8 +64,8 @@ flowchart TD
 - Do not think the other five are worthless: they are real, only not the logician's concern.
 
 ## From the ḥāshiyah
-- **Why the definition is not circular.** Objection: signification depends on knowing the signified, and knowing the signified depends on signification. Reply: signification depends on knowing the signified in general, not on knowing it from the signifier (Mir p.16, ḥāshiyah 7).
-- **What kind of lāzim.** The concomitant meant is wider than rational or customary. Rational: conceiving the thing without it is impossible for reason, e.g. evenness for four. Customary: impossible by custom, e.g. generosity for Ḥātim (Mir p.16, ḥāshiyah 8).
+- **Why the definition is not circular.** Objection: signification depends on knowing the signified, and knowing the signified depends on signification. Reply: signification depends on knowing the signified in general, not on knowing it from the signifier (Mir p.16, ḥāshiyah 6).
+- **What kind of lāzim.** The concomitant meant is wider than rational or customary. Rational: conceiving the thing without it is impossible for reason, e.g. evenness for four. Customary: impossible by custom, e.g. generosity for Ḥātim (Mir p.16, ḥāshiyah 7).
 - **Why six, and a dispute over them.** The six are established by induction, not by reason. One scholar held five and rejected natural non-verbal signification; the ḥāshiyah's verification is that every such case has two aspects, causal effect (rational) and natural production (natural), so it is both (Mir p.18, ḥāshiyah 1).
 - **Why the rational kind covers more.** It rests on the relation of causal effect, so it covers an effect indicating its cause, a cause indicating its effect, and one effect indicating another: smoke on fire, and smoke on heat (Mir p.17, ḥāshiyah 3).
 
@@ -83,5 +83,5 @@ Because giving and gaining benefit depend on them: his definitions and proofs ar
 :::
 
 ## Sources
-Notes pp. 35-39 (ch. 9); Mir scan pp. 16-17, with p.18 matn and ḥāshiyah 1. Mir p.16 matn and ḥāshiyah 5, 7, 8; p.17 matn and ḥāshiyah 1-4; p.18 matn and ḥāshiyah 1. Checked against the page image: the ḥāʾ of أُحْ أُحْ is undotted (الحاء المهملة); ḥāshiyah 2 adds that the pain sense belongs to the dotted, doubled khāʾ and fatḥa gives lament, and that the matn's author slipped here (تسامح). The lesson keeps the matn's example (chest pain).
+Notes pp. 35-39 (ch. 9); Mir scan pp. 16-17, with p.18 matn and ḥāshiyah 1. Mir p.16 matn and ḥāshiyah 5, 6, 7 (numbered in page order, counting the carry-over note from p.15 at the top as 1); p.17 matn and ḥāshiyah 1-4; p.18 matn and ḥāshiyah 1. Checked against the page image: the ḥāʾ of أُحْ أُحْ is undotted (الحاء المهملة); ḥāshiyah 2 adds that the pain sense belongs to the dotted, doubled khāʾ and fatḥa gives lament, and that the matn's author slipped here (تسامح). The lesson keeps the matn's example (chest pain).
 Builds on: Taysir 04

@@ -50,12 +50,12 @@ flowchart TD
 ## Common confusions
 - A لَازِم is not any outside thing; it must be one the mind passes to from the thing the word is set for.
 - Implication needs correspondence behind it, but correspondence does not need implication.
-- The matn's own examples (قَابِلُ الْعِلْم, صَنْعَةُ الْكِتَابَة) are lāzim in the general sense, not the specific sense; the ḥāshiyah notes this tension (Mir p.19, ḥāshiyah 5).
+- The matn's own examples (قَابِلُ الْعِلْم, صَنْعَةُ الْكِتَابَة) are lāzim in the general sense, not the specific sense; the ḥāshiyah notes this tension, and says the Imām's objection below turns on it (Mir p.19, ḥāshiyah 4, ending at the top of p.20).
 - Do not reduce the three to what the speaker intends. Here they are defined by the word's relation to what it was set for.
 
 ## From the ḥāshiyah
-- **The Imām's objection.** Every meaning has some lāzim, at least that it is "not other than itself", so correspondence would never exist without implication. The reply: the lāzim meant is the manifest one in the specific sense, and "not other than it" is not that, since we often conceive meanings without "other" ever occurring to us (Mir p.20, matn and ḥāshiyah 5, 6).
-- **The rival view.** The ḥāshiyah (Mir p.21, ḥāshiyah 2) gives the Imām's counter: the matn's own example of capacity for knowledge is a lāzim in the general sense only, so generality in the lāzim is intended, and implication cannot be separated from correspondence. The note tells the reader to memorise this.
+- **The Imām's objection.** Every meaning has some lāzim, at least that it is "not other than itself", so correspondence would never exist without implication. The reply: the lāzim meant is the manifest one in the specific sense, and "not other than it" is not that, since we often conceive meanings without "other" ever occurring to us (Mir pp.20-21, matn and p.20 ḥāshiyah 5, 6).
+- **The rival view.** The ḥāshiyah (the carry-over of p.20 ḥāshiyah 5 at the top of p.21, ḥāshiyah 1 there) gives the Imām's counter: the matn's own example of capacity for knowledge is a lāzim in the general sense only, so generality in the lāzim is intended, and implication cannot be separated from correspondence. The note tells the reader to memorise this.
 - **Two readings of the dependence.** That inclusion and implication presuppose correspondence is a real necessity on the logicians' approach, but only presumed on the grammarians' (Mir p.20, ḥāshiyah 3).
 
 ## Check yourself
@@ -72,5 +72,5 @@ It stops an implied meaning from counting as correspondence: شَمْس is set f
 :::
 
 ## Sources
-Notes p.39 (ch. 10); Mir scan pp. 18-20, with p.21 ḥāshiyah 1-2 (which continue the same discussion). Mir p.18 matn and ḥāshiyah 5; p.19 matn and ḥāshiyah 1-5; p.20 matn and ḥāshiyah 2-6. The digest of p.19 ḥāshiyah 5 is a carry-over note and ends mid-sentence; the lesson uses only what is clear.
+Notes p.39 (ch. 10); Mir scan pp. 18-20, with the top of p.21 (carry-over note). Mir p.18 matn and ḥāshiyah 5; p.19 matn and ḥāshiyah 1-4; p.20 matn and ḥāshiyah 1-6 (page order, carry-over counted as 1). Checked against the image: ḥāshiyah 4 on p.19 runs on to the top of p.20, where it ends at the top of p.20 with "so memorise this; it will help against the Imām's objection".
 Builds on: Taysir 05

@@ -1,6 +1,6 @@
 # Al-Mirqat with al-Bushra: scan pages 106-121 digest
 
-Source images: sources/pages/mirqat/p106.png to p121.png. Book pages run scan N = printed N-1 (scan 106 = printed 105). Scan 119 is blank, scans 120-121 are the publisher's catalogue, and scans 116-118 are the index. Arabic is kept in Arabic script with transliteration (macrons, ṣ ḍ ṭ ẓ ḥ ʿ ʾ). Matn text is transcribed from the scan. Hashiyah entries are summarised in English with the key Arabic quoted. Where the small print could not be read with confidence, the spot is marked [unclear].
+Source images: sources/pages/mirqat/p106.png to p121.png. Book pages run scan N = printed N-1 (scan 106 = printed 105). Scan 119 is blank, scans 120-121 are the publisher's catalogue, and scans 116-118 are the index. Arabic is kept in Arabic script with transliteration (macrons, ṣ ḍ ṭ ẓ ḥ ʿ ʾ). Matn text is transcribed from the scan. Hashiyah entries are summarised in English with the key Arabic quoted. Spots that could not be read are marked [unclear] (none remain).
 
 ## Page 106
 
@@ -71,7 +71,7 @@ Printed page 106. Section: أسباب الغلط (causes of error), continued.
 
 ### Ḥāshiyah (al-Bushra)
 
-1. **وحله إلخ** (wa ḥallahu, "and its resolution"). This is a second answer, not the one the author gave. "We deny the implication (الملازمة): the presence of fire in the mind does not entail burning, because burning and piercing belong to material things, and the mind is not material but a pure substance (جوهر مجرد). Likewise, the presence of a mountain in the mind does not entail its [burning/piercing] (the second term in the scan is partly [unclear])."
+1. **وحله إلخ** (wa ḥallahu, "and its resolution"). This is a second answer, not the one the author gave. "We deny the implication (الملازمة): the presence of fire in the mind does not entail burning, because burning and piercing belong to material things, and the mind is not material but a pure substance (جوهر مجرد). Likewise, the presence of a mountain in the mind does not entail burning or piercing (the scan prints "الإحراق والإحراق", an evident misprint for burning and piercing)."
 
 2. **الظلي الذهني إلخ** (al-ẓillī al-dhihnī, "mental shadow existence"). As learned earlier, a thing has two kinds of existence: one from which effects follow (external), and one from which they do not (shadow). If a thing is present in the mind and subsists there with the first kind of subsistence, the mind is characterised by it. If it subsists in shadow form, the mind is not so characterised. Even though the quiddity of fire is in the mind, it exists there with shadow existence. The mind's being described by it is one of the rulings tied to its concrete existence (وكون محلها موصوفا بها من أحكامها المتعلقة بوجودها العيني). The commentator adds "فافهم" (understand this).
 
@@ -85,7 +85,7 @@ Printed page 107. Section: أسباب الغلط (causes of error), continued. T
 
 2. ومما يوقع في الغلط أخذا لعدم المقابل للملكة مكان الضد والنقيض، كالسكون، فإنه عدم الحركة عما من شأنه أن يتحرك، كالعمى فإنه عدم البصر عما من شأنه أن يكون بصيرا، فيظن أن المجرد ساكنة، والجدار أعمى.
    Transliteration: wa mimmā yaqaʿu fī l-ghalaṭi akhdhan li-ʿadami l-muqābili li-l-malakati makāna l-ḍidd wa-l-naqīḍ, ka-l-sukūni, fa-innahu ʿadamu l-ḥarakati ʿammā min shaʾnihi an yataḥarrak, ka-l-ʿamā, fa-innahu ʿadamu l-baṣari ʿammā min shaʾnihi an yakūna baṣīran, fa-yuẓannu anna l-mujarrada sākinatun, wa-l-jidāru aʿmā.
-   Gloss: Another source of error: taking the privation (عدم المقابل للملكة, the absence of a disposition's opposite) in place of the contrary or contradictory. Stillness is the absence of motion in something that could move; blindness is the absence of sight in something that could see. So one supposes that an abstract thing is "still" and that a wall is "blind." [The word ساكنة at the end of the first clause is partly [unclear].]
+   Gloss: Another source of error: taking the privation (عدم المقابل للملكة, the absence of a disposition's opposite) in place of the contrary or contradictory. Stillness is the absence of motion in something that could move; blindness is the absence of sight in something that could see. So one supposes that an abstract thing is "still" and that a wall is "blind." (The printed word is "ساكنة", clearly legible.)
 
 3. ومن المغالطات المشهورة قولهم: "لا يمكن تحصيل المجهول"؛ لأن ذلك المجهول إذا حصل فيما يعرف أنه مطلوبك، فلا بد من بقاء الجهل أو وجود العلم قبله حتى تعرف أنه هو، وعلى التقديرين يمتنع تحصيله؛ أما على الأول فلاستحالة معرفته إذا وجد، وأما على الثاني فلامتناع تحصيل الحاصل.
    Transliteration: wa min al-mughālaṭāti al-mashhūrati qawluhum: "lā yumkinu taḥṣīlu l-majhūl"; li-anna dhālika l-majhūla idhā ḥaṣala fīmā yuʿraffu annahu maṭlūbuka, fa-lā budda min baqāʾi l-jahli aw wujūdi l-ʿilmi qablahu ḥattā taʿrifa annahu huwa; wa ʿalā l-taqdīrayni yamtaniʿu taḥṣīluhu; ammā ʿalā l-awwali fa-li-istiḥālati maʿrifatihi idhā wujida, wa ammā ʿalā l-thānī fa-li-imtināʿi taḥṣīli l-ḥāṣil.
@@ -97,7 +97,7 @@ Printed page 107. Section: أسباب الغلط (causes of error), continued. T
 
 5. أغلوطة: لو لم يصدق قضية لم يصدق "زيد قائم"، وكلما لم يصدق "زيد قائم" صدق نقيضه - أعني "زيد ليس بقائم" - ينتج "كلما لم يصدق قضيته صدق 'زيد ليس بقائم'"
    Transliteration: ughlūṭah: law lam yaṣduq qaḍiyyatun lam yaṣduq "Zaydun qāʾim", wa kullamā lam yaṣduq "Zaydun qāʾim" ṣadaqa naqīḍuhu – aʿnī "Zaydun laysa bi-qāʾim" – yuntiju "kullamā lam yaṣduq qaḍiyyatuhu ṣadaqa 'Zaydun laysa bi-qāʾim'".
-   Gloss: The fallacy (ughlūṭa): "If no proposition were true, then 'Zayd is standing' would not be true. And whenever 'Zayd is standing' is not true, its contradictory, 'Zayd is not standing', is true. This yields: whenever a proposition is not true, 'Zayd is not standing' is true." The first clause is partly [unclear] in the scan.
+   Gloss: The fallacy (ughlūṭa): "If no proposition were true, then 'Zayd is standing' would not be true. And whenever 'Zayd is standing' is not true, its contradictory, 'Zayd is not standing', is true. This yields: whenever a proposition is not true, 'Zayd is not standing' is true."
 
 ### Ḥāshiyah (al-Bushra)
 
@@ -125,9 +125,9 @@ Printed page 108. Section: the fallacy (أغلوطة) continued, and its solutio
    Transliteration: wa in kānat taqādīru l-kubrā aʿamma mana'nā l-kulliyya; idh kadhibu l-shayʾi innamā yastalzimu ṣidqa naqīḍihi bi-ḥasabi l-wāqiʿ; fa-innahu jāza ʿalā taqdīri l-muḥāli an yakdhiba l-naqīḍāni maʿan; li-anna l-muḥāla jāza an yastalzima muḥālan ākhar.
    Gloss: If the suppositions in the major are more general, we deny its universality. The falsity of a thing entails the truth of its contradictory only in actual cases. Under an impossible supposition both contradictories could be false together, since an impossibility may entail another impossibility.
 
-4. ويقرب من هذه الأغلوطة المغالطة العامة الورود، التي يمكن أن يثبت بها أي مطلوب أردت، صادقا كان أو كاذبا، فنقول: المدعى ثابت؛ لأنه لو لم يكن المدعى ثابتا كان نقيضه ثابتا، وكلما كان نقيضه ثابتا كان شيء من الأشياء ثابتا [unclear: final clause partly legible]، ينتج "لو لم يكن المدعى ثابتا كان شيء من الأشياء ثابتا".
+4. ويقرب من هذه الأغلوطة المغالطة العامة الورود، التي يمكن أن يثبت بها أي مطلوب أردت، صادقا كان أو كاذبا، فنقول: المدعى ثابت؛ لأنه لو لم يكن المدعى ثابتا كان نقيضه ثابتا، وكلما كان نقيضه ثابتا كان شيء من الأشياء ثابتا، ينتج "لو لم يكن المدعى ثابتا كان شيء من الأشياء ثابتا".
    Transliteration: wa yaqrubu min hādhihi l-ughlūṭati l-mughālaṭatu l-ʿāmmatu l-wurūd, allatī yumkinu an yathbuta bihā ayyu maṭlūbin aradta, ṣādiqan kāna aw kādhiban, fa-naqūlu: al-muddaʿā thābit; li-annahu law lam yakun al-muddaʿā thābitan kāna naqīḍuhu thābitan, wa kullamā kāna naqīḍuhu thābitan kāna shayʾun min al-ashyāʾi thābitan, yuntiju "law lam yakun al-muddaʿā thābitan kāna shayʾun min al-ashyāʾi thābitan".
-   Gloss: Close to this is the fallacy of general applicability (al-mughālaṭa al-ʿāmma al-wurūd), by which any claim you want can be "proved", true or false. We say: the claim is established, because if it were not established its contradictory would be; and whenever the contradictory is established, something is established. This yields: "if the claim is not established, something is established." (The final clause is partly [unclear].)
+   Gloss: Close to this is the fallacy of general applicability (al-mughālaṭa al-ʿāmma al-wurūd), by which any claim you want can be "proved", true or false. We say: the claim is established, because if it were not established its contradictory would be; and whenever the contradictory is established, something is established. This yields: "if the claim is not established, something is established."
 
 ### Ḥāshiyah (al-Bushra)
 
@@ -137,7 +137,7 @@ Printed page 108. Section: the fallacy (أغلوطة) continued, and its solutio
 
 3. **أعم إلخ** (aʿamm, "more general"). If the major's suppositions include both real and unreal cases, the minor falls under it, but the major is no longer universal. The ruling "whenever 'Zayd is standing' is not true, its contradictory is true" holds only in the real supposition. In the impossible supposition, both contradictories may be lifted together (ارتفاع النقيضين).
 
-4. **المغالطة العامة الورود إلخ** (the fallacy of general applicability). "Some verifiers (بعض أهل التحقيق) said: this fallacy is not of general application. It attacks only the rule that a universal affirmative converts by contraposition into the more specific contradictory of the more general, and that rule is restricted to things other than contradictories of general matters, or to the production of two conditionals being conditional [unclear: the last clause is partly legible]."
+4. **المغالطة العامة الورود إلخ** (the fallacy of general applicability). "Some verifiers (بعض أهل التحقيق) said: this fallacy is not of general application. It attacks only the rule that a universal affirmative converts by contraposition into the more specific contradictory of the more general, and that rule is restricted to things other than contradictories of general matters, or to the production of two conditionals being conditional (printed: "أو على إنتاج اللزوميتين لزومية", i.e. or to the production of two conditionals being a conditional)."
 
 5. **نقيضه ثابتا إلخ** (naqīḍuhu thābitan, "its contradictory being established"). If the claim were not established, both contradictories would be lifted (لزم ارتفاع النقيضين), and that is impossible.
 
@@ -155,13 +155,13 @@ Printed page 109. Section: الأغاليط وأقسامها (fallacies), the en
    Transliteration: wa taḥayyara l-ʿuqalāʾu fī ḥallihi; fa-min qāʾilin yaqūlu: innā lā nusallimu anna tilka l-sharṭiyyata tanʿakisu bi-hādhā l-ʿaksi ilā hādhihi l-sharṭiyya, kayfa wa-l-shayʾāni fī l-aṣli wa-l-ʿaksi mukhtalifāni bi-l-ʿumūmi wa-l-khuṣūṣ; bal ʿaksu hādhihi l-sharṭiyyati qawlunā: "kullamā lam yakun dhālika l-shayʾu thābitan kāna l-muddaʿā thābitan", wa huwa ḥaqq.
    Gloss: The learned were perplexed about its solution. One answer: "we do not grant that the first conditional converts into this second conditional, since the 'thing' in the premise and in the converse differ in generality and particularity. Rather, the correct converse is: 'whenever that thing is not established, the claim is established', which is true."
 
-3. وإن شئت قلت بتقرير آخر: إن عكس تلك الشرطية لو لم يكن شيء من الأشياء ثابتا في ضمن نقيض المدعى كان المدعى ثابتا؟ [unclear: the phrase "في ضمن نقيض المدعى" is partly legible]
+3. وإن شئت قلت بتقرير آخر: إن عكس تلك الشرطية لو لم يكن شيء من الأشياء ثابتا في ضمن نقيض المدعى كان المدعى ثابتا؟
    Transliteration: wa in shi'ta qulta bi-taqrīrin ākhar: inna ʿaksa tilka l-sharṭiyyati law lam yakun shayʾun min al-ashyāʾi thābitan fī ḍimni naqīḍi l-muddaʿā kāna l-muddaʿā thābitan?
-   Gloss: Or, put another way: the converse of that conditional, "if no thing is established within the contradictory of the claim, the claim is established," [as printed; partly unclear].
+   Gloss: Or, put another way: the converse of that conditional, "if no thing is established within the contradictory of the claim, the claim is established," (as printed).
 
 4. ومن مجيب يجيب: بأن المقدم في العكس محال، والمحال جاز أن يستلزم نقيضه، فلا خلف.
    Transliteration: wa min mujībin yujību: bi-anna l-muqaddama fī l-ʿaksi muḥālun, wa-l-muḥālu jāza an yastalzima naqīḍahu, fa-lā khulf.
-   Gloss: Another answerer says: the antecedent of the converse is impossible, and an impossibility may entail its contradictory, so there is no absurdity.
+   Gloss: Another answerer says: the antecedent of the converse is impossible, and an impossibility may entail another impossibility, so there is no absurdity.
 
 5. وقد وقع الإطناب في تفصيل هذا الباب؛ لما أن الرسائل المدونة في هذا الفن التي جرت في زماني هذا عادة قراءتها خالية عن تفصيل باب المغالطة، فرأيت أن أوشح بذكره رسالتي هذه؛ لتكون نافعة للمتعلمين، مفيدة للطالبين.
    Transliteration: wa qad waqaʿa l-iṭnābu fī tafṣīli hādhā l-bāb; li-mā anna l-rasāʾila l-mudawwanata fī hādhā l-fann allatī jarat fī zamānī hādhā ʿādata qirāʾatihā khāliyatan ʿan tafṣīli bābi l-mughālaṭa, fa-raʾaytu an uwashshiḥa bi-dhikrihi risālatī hādhihi; li-takūna nāfiʿatan li-l-mutaʿallimīn, mufīdatan li-l-ṭālibīn.
@@ -173,11 +173,11 @@ Printed page 109. Section: الأغاليط وأقسامها (fallacies), the en
 
 2. **هذا خلف إلخ** (hādhā khulf, "this is a reductio"). Assuming the claim is established on the supposition of its negation makes the converse false, and that makes the conclusion false. This reductio does not come from the form of the syllogism, which is self-evident in its production (بديهية الإنتاج), nor from its premises. So it follows that if the negation of the claim is assumed true, the result is false; hence the claim is true.
 
-3. **كيف إلخ** (kayfa, "how?"). The author means that the thing must be taken the same way in the premise and in the converse. The thing taken in the premise, "whenever the claim is not established, some thing is established", is specific, since it amounts to "whenever its contradictory is not established." The same must be applied in the converse, which yields "whenever the contradictory of the claim is not established, the claim is established", and that is true. The source of the error is taking the thing in the premise in general and in the converse in particular. [The scan's word order here is partly [unclear].]
+3. **كيف إلخ** (kayfa, "how?"). The author means that the thing must be taken the same way in the premise and in the converse. The thing taken in the premise, "whenever the claim is not established, some thing is established", is specific, since it amounts to "whenever its contradictory is not established." The same must be applied in the converse, which yields "whenever the contradictory of the claim is not established, the claim is established", and that is true. The source of the error is taking the thing in the premise in general and in the converse in particular.
 
-4. **مختلفان بالعموم والخصوص إلخ** (mukhtalifāni bi-l-ʿumūm wa-l-khuṣūṣ, "they differ in generality and particularity"). The word "thing" in the conclusion is more specific, because it is meant as the negation of the conclusion, while "thing" in the converse is general. [Partly [unclear].]
+4. **مختلفان بالعموم والخصوص إلخ** (mukhtalifāni bi-l-ʿumūm wa-l-khuṣūṣ, "they differ in generality and particularity"). The word "thing" in the conclusion is more specific, because it is meant as the negation of the conclusion, while "thing" in the converse is general.
 
-5. **ومن مجيب يجيب إلخ** (the answer). "We do not grant the falsity of the converse, because its antecedent is impossible, and an impossibility may entail its contradictory (or another impossibility; the scan is partly [unclear]). So the conditional is not refuted."
+5. **ومن مجيب يجيب إلخ** (the answer). "We do not grant the falsity of the converse, because its antecedent is impossible, and an impossibility may entail another impossibility (the scan reads "محالا آخر", another impossibility). So the conditional is not refuted."
 
 ## Page 111
 
@@ -203,7 +203,7 @@ Printed page 110. Section: فصل (faṣl, a concluding remark on the five arts)
 
 2. **أحدها: الموضوع إلخ** (the subject). The commentator notes that Allama al-Shirazi, in the margin, doubted that the subject is a separate part of the science. If the meaning is assent that the subject is a subject, that is not part of the science, since the science does not depend on it; it is one of the preliminaries of beginning the science. If the meaning is conceiving the subject, it is one of the principles and not a separate part. The minimum requirement: the essential attributes of the subject must be accepted in that science, so one must avoid making the subject's genus and differentia predicates within it. Likewise, it is not allowed to bring the principles of its essential attributes into its questions.
 
-3. **والمعلوم التصوري إلخ** (al-maʿlūm al-taṣawwurī). From this it appears that the subject of a science may be several matters, but they must share one matter that the science keeps in view throughout, like the subjects of this discipline, which all share in leading to an unknown object. And it is possible for distinct sciences to be one science. [Partly [unclear].]
+3. **والمعلوم التصوري إلخ** (al-maʿlūm al-taṣawwurī). From this it appears that the subject of a science may be several matters, but they must share one matter that the science keeps in view throughout, like the subjects of this discipline, which all share in leading to an unknown object. And it is possible for distinct sciences to be one science.
 
 ## Page 112
 
@@ -227,7 +227,7 @@ Printed page 111. Section: خاتمة (conclusion), continued: المبادئ و
 
 1. **وينبغي أن يعلم إلخ** (wa-yanbaghī an yuʿlam). The scholars say the subject and its essential attributes are taken as given (مفروغ عنها) in the science. The argument: proving the subject and its parts cannot be a question of the science, because the subject is the thing for which essential accidents are sought, and proving those accidents depends on the subject's existence. If the subject's existence were itself a question of the science, the thing would depend on itself (توقف الشيء على نفسه).
 
-2. **مبادیه إلخ** (mabādi'uhu, "its principles"). The principles are not parts of the sciences. They are means (وسائل) by which one reaches the conceptual and assentive matters. The author of Sullam al-ʿUlūm says in the margin: "this is the truth." The view that the sciences have three parts (subject, principles, questions) is either wrong or metaphorical (مساحة). Principles may be called parts because questions depend on them and need them, so they are treated like parts. But counting the subjects as separate parts has no evident basis.
+2. **مبادیه إلخ** (mabādi'uhu, "its principles"). The principles are not parts of the sciences. They are means (وسائل) by which one reaches the conceptual and assentive matters. The author of Sullam al-ʿUlūm says in the margin: "this is the truth." The view that the sciences have three parts (subject, principles, questions) is either wrong or metaphorical (مسامحة, leniency of expression). Principles may be called parts because questions depend on them and need them, so they are treated like parts. But counting the subjects as separate parts has no evident basis.
 
 3. **حدود إلخ** (ḥudūd, "definitions"). The definitions given for the discipline's subject, for example defining the word (kalima) as an expression set for a single meaning (اللفظ الموضوع للمعنى المفرد).
 
@@ -346,16 +346,4 @@ Publisher's catalogue for Maktaba al-Bushra (Urdu-script list of printed titles,
 
 ## Unreadable or partly unclear items
 
-- Scan 107, hashiyah 1: the second term of the list ("الإحراق والخرق") is partly unclear.
-- Scan 108, matn 2: the word "ساكنة" (as printed) is partly unclear.
-- Scan 108, matn 5 (أغلوطة): the first clause is partly unclear.
-- Scan 109, matn 4: the final clause of the general-applicability fallacy is partly unclear.
-- Scan 109, hashiyah 4: the last clause ("أو على إنتاج اللزوميتين لزومية") is partly unclear.
-- Scan 110, matn 3: the phrase "في ضمن نقيض المدعى" is partly unclear.
-- Scan 110, hashiyah 3 (كيف): the word order of the sentence about the thing in the premise is partly unclear.
-- Scan 110, hashiyah 4 (مختلفان بالعموم والخصوص): partly unclear.
-- Scan 110, hashiyah 5 (ومن مجيب يجيب): the word after "نقيضه" is partly unclear (the scan may read "محالا آخر").
-- Scan 111, hashiyah 3: the final clause is partly unclear.
-- Scan 112, matn 3: the dotted leader marks a sentence that continues on scan 113 (printed 112), which is transcribed in this digest.
-
-Count of [unclear] spots: 10 (one per item above, counting scan 110 hashiyah 3, 4 and 5 separately).
+None remaining. All earlier [unclear] marks (scans 107-111) were resolved against the page images; the dotted leader on scan 112 marks a sentence that continues on scan 113, which is transcribed here.

@@ -34,7 +34,7 @@ One meaning has three kinds.
 3. مُشَكِّك: the meaning is non-specific but its members are unequal in it, as أَبْيَض: snow is whiter than an elephant's tooth. The mind sees one meaning (like a مُتَوَاطِئ) and an uneven application (like a مُشْتَرَك), so it is in doubt, hence the name.
 
 Several meanings has four kinds.
-1. مُشْتَرَك: set separately for each meaning, as عَيْن (eye, knee, spring).
+1. مُشْتَرَك: set separately for each meaning, as عَيْن (gold, eye, knee).
 2. مَنْقُول: set for one meaning, then used for a second, the first being abandoned. The mover decides the sub-kind: general people (دَابَّة, once anything that crawls, now a four-legged animal), the Sharīʿah (صَلَاة, once supplication, now the prescribed worship) or a group (اِسْم, moved by the grammarians).
 3. حَقِيقَة: the first meaning is not abandoned and the word is used in it, as أَسَد for the predatory animal.
 4. مَجَاز: the same word used in the second meaning, as أَسَد for a brave man.
@@ -78,8 +78,8 @@ D2 --> E["ʿurfī / sharʿī / iṣṭilāḥī"]
 
 ## From the ḥāshiyah
 - Why "first" in "joined to a time" matters: the time must be joined primarily by the setting of the word. This excludes verb-nouns such as صَهْ (be silent) and participles, which do not carry time by their own setting (Mir p.22, ḥāshiyah 2).
-- Grammarians look at the wording first and call أَضْرِبُ a فِعْل; logicians look at the meaning first, which is a whole statement with speaker, act and relation, so it is compound. يَضْرِبُ is a كَلِمَة for both (Mir p.23, ḥāshiyah 2).
-- A مُشَكِّك puts the mind in doubt because its members share the root of the meaning and differ in priority, intensity or increase. Looking at the agreement it seems a مُتَوَاطِئ, at the difference a مُشْتَرَك (Mir p.25, ḥāshiyah 5).
+- Grammarians look at the wording first and call أَضْرِبُ a فِعْل; logicians look at the meaning first, which is a whole statement with speaker, act and relation, so it is compound. يَضْرِبُ is a كَلِمَة for both (Mir p.23, ḥāshiyah 1-2).
+- A مُشَكِّك puts the mind in doubt because its members share the root of the meaning and differ in priority, intensity or increase. Looking at the agreement it seems a مُتَوَاطِئ, at the difference a مُشْتَرَك (Mir p.25, ḥāshiyah 3).
 - A مَجَاز needs a relation (عَلَاقَة) between the first and second meanings so the mind can pass from one to the other; otherwise one could say "take this horse" while pointing at a book (Mir p.27, ḥāshiyah 2).
 
 ## Check yourself

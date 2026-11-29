@@ -46,7 +46,7 @@ Mirqat leaves the conversions of modal propositions to the longer works, and say
 - "Some peg is in the wall." The converse is "some of what is in the wall is a peg", not "some wall is in the peg".
 - "Some human is not a writer": no certain simple converse. "Some writer is not human" can be true, but not necessarily.
 - Contrapositive of "every believer is beloved to Allāh": "every one not beloved to Allāh is a non-believer".
-- Contrapositive of "some non-human is an animal" (true, a horse): "some non-animal is human" is false, so a particular affirmative has no certain contrapositive. (The matn's own example for this is partly illegible on the scan; this one is ours.)
+- Contrapositive of the particular affirmative "some animal is a non-human" (true): the matn gives its converse "some human is a non-animal" as false, so a particular affirmative has no certain contrapositive (Mir p.71, matn).
 
 ## Common confusions
 - In عَكْس نَقِيض the negations are taken of both parts, then swapped. Negating only one part is not this conversion.
@@ -73,4 +73,4 @@ Its contradictory "some non-horse is a non-human" is true (a wall is neither), s
 :::
 
 ## Sources
-Notes pp 98-100 (ch. 30); Mir scan pp 68-71 (matn and ḥāshiyah); modal conversions in Mir p.70 ḥāshiyah 2-6 and p.72 ḥāshiyah 1-5 are only partly legible and are not used. Builds on: Taysir 18.
+Notes pp 98-100 (ch. 30; note that Notes p.99 lists only two of the four simple conversions, omitting particular affirmative to particular affirmative, and prints "no stone is a human" as the contrapositive of "no human is a stone", which is just the simple converse; this lesson follows Mir pp 68-71); Mir scan pp 68-71 (matn and ḥāshiyah); the modal conversions in Mir p.70 ḥāshiyah 2 and p.72 ḥāshiyah 1 are not used. Builds on: Taysir 18.

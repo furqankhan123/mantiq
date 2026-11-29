@@ -29,7 +29,7 @@
 
 **Formal errors** (Notes p126-128; Mir pp 103-105): begging the question; taking the accidental for the essential ("the one sitting in the ship is moving; every moving thing does not stay in one place"); the middle term not repeated whole ("man has hair; every hair grows"); the middle taken in potency in one premise and actuality in the other ("the silent one is speaking"); a doubt whether "alone" belongs to subject or predicate; a major that is not universal; confusing the placement of negation, copula and modality; taking a mental concept for an external reality ("man is a universal", "the impossible exists").
 
-**Material errors** (Mir pp 106-108): taking an image for the thing; part of the cause for the cause (seventy men carry a stone seventy farsakhs); applying priority across different realities; ignoring the aspect (ḥaythiyyāt); "a likeness of a likeness is a likeness"; privation for contrary. The famous error "the unknown cannot be acquired" is answered: the sought is known in one respect and unknown in another, like a runaway slave whose name and face you know.
+**Material errors** (Mir pp 106-108): taking an image for the thing; part of the cause for the cause (seventy men carry a stone seventy farsakhs); applying priority across different realities; ignoring the aspect (ḥaythiyyāt); "a likeness of a likeness is a likeness"; privation taken for contrary or contradictory ("the wall is blind"). The famous error "the unknown cannot be acquired" is answered: the sought is known in one respect and unknown in another, like a runaway slave whose name and face you know.
 
 **Conclusion.** Every science has a subject (what it studies for its essential accidents), principles and questions (Notes p129; Mir p.111). The eight heads: purpose, benefit, name, author, rank, which science it belongs to, division, and modes of teaching: division, analysis, definition and demonstration (Notes p130; Mir pp 113-114).
 
@@ -53,7 +53,7 @@ M --> M2["form — صُورَة"]
 - "Man has hair; every hair grows; so man grows": the middle term "has hair" is not the whole subject of the major.
 - "The wind cannot be seen; everything unseen has no body; so the wind has no body": a false premise taken as certain.
 - "Fire's image is in the mind; every fire burns; so this burns": an image taken for the thing. The deniers of mental existence argued this way; the answer is that burning belongs to external existence, not to shadow existence.
-- Appendix distinctions (Notes pp 131-133): qāʿidah is general, ḍābiṭah is specific to one chapter; naqīḍayn cannot be together nor both absent, ḍiddayn cannot be together but both may be absent; ʿilm is of universals, maʿrifah of particulars; azalī has no beginning, abadī no end, qadīm neither; ishārah needs the indicated thing present, dalālah does not; basmalah is saying "bismillāh", tasmiyah is mentioning Allāh in any way.
+- Appendix distinctions (Notes pp 131-133): qāʿidah is general, ḍābiṭah is specific to one chapter; naqīḍayn cannot be together nor both absent, ḍiddayn cannot be together but both may be absent; ʿilm is of universals, maʿrifah of particulars; azalī has no beginning, abadī no end, qadīm neither; ishārah needs the indicated thing present, dalālah does not; basmalah is saying "bismillāh", tasmiyah is mentioning Allāh in any way; baʿḍ is a part whether larger or smaller than the rest, while juzʾ is the opposite (Notes p133).
 
 ## Common confusions
 - Scholars disagree about where begging the question is faulty: matter (Suhrawardī, al-Rāzī), form (al-Ṭūsī), or neither, since the matter is true and the form valid but the conclusion is not a proposition other than the premises (al-Shīrāzī) (Mir p.103, ḥāshiyah 2).
@@ -61,7 +61,7 @@ M --> M2["form — صُورَة"]
 - Gharaḍ versus ghāyah in the Notes (p132): while the benefit is not yet obtained it is called gharaḍ; once obtained, ghāyah; the effect of the work in general is fāʾidah.
 
 ## From the ḥāshiyah
-- Why the sophist and the eristic differ: a sophist confronts a wise demonstrator, an eristic does not; the sophistic syllogism resembles accepted premises, the eristic one resembles renowned premises (Mir p.99, ḥāshiyah 5).
+- Why the sophist and the eristic differ: a sophist confronts a wise demonstrator, an eristic does not; the sophistic syllogism resembles premises that must be accepted (certain ones), the eristic one resembles renowned premises (Mir p.99, ḥāshiyah 6).
 - How the "unknown cannot be acquired" fallacy is solved: the thing is known in one aspect and unknown in its essence, so neither "obtaining the obtained" nor "seeking the absolutely unknown" follows (Mir p.108, ḥāshiyah 3).
 - Why the existence of the subject is not investigated in its own science: otherwise a thing would depend on itself, since proving the essential accidents depends on the subject's existence (Mir p.112, ḥāshiyah 1).
 

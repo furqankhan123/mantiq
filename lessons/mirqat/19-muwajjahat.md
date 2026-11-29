@@ -18,9 +18,9 @@
 ## Explanation
 Taysir has no lesson on this topic, so we recap from lessons 17 and 18. A categorical has a subject, a predicate and a relation that is affirmed or denied. Lesson 18 showed that the relation is judged as outside, mental or real. Now the matn (Mir p.52) adds that every such relation holds in some way: it is necessary, impossible or possible. When the proposition states that way, it is called مُوَجَّهَة (or رُبَاعِيَّة, since the modality is the fourth part). The word that states it is the جِهَة. A proposition with no stated modality is مُطْلَقَة الْجِهَة (Notes 26).
 
-The matn counts fifteen: eight simple (بَسَائِط) and seven compound (مُرَكَّبَات). A simple one judges only affirmation or only negation. A compound is made of both, and is named affirmative or negative by its first part (Mir p.55).
+The matn counts fifteen: eight simple (بَسَائِط) and seven compound (مُرَكَّبَات). A simple one judges only affirmation or only negation. A compound is made of both, and is named affirmative or negative by its first part (Mir p.56).
 
-The matter and the modality can be told apart. The matter is the modality actually fixed in reality (necessary, impossible or possible). The modality is the phrase that the speaker adds. If the phrase matches the matter, the proposition is true; otherwise it is false (Mir p.53, ḥāshiyah 1). The ancients held that the matter is the modality only of the affirmative relation, a point left to the longer works.
+The matter and the modality can be told apart. The matter is the modality actually fixed in reality (necessary, impossible or possible). The modality is the phrase that the speaker adds. If the phrase matches the matter, the proposition is true; otherwise it is false (Mir p.52, ḥāshiyah 4, continued on p.53). The ancients held that the matter is the modality only of the affirmative relation, a point left to the longer works.
 
 **The eight simple ones.** They differ in how long the judgement holds. Two use necessity or permanence "as long as the subject's essence exists": the necessary (ضَرُورِيَّة مُطْلَقَة) and the permanent (دَائِمَة مُطْلَقَة). Two hold "as long as the subject is described by its title-attribute": the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence). Two are bound to time: the time-bound (وَقْتِيَّة مُطْلَقَة) at a fixed time, and the scattered (مُنْتَشِرَة مُطْلَقَة) at an unspecified time. The last two are the actual (مُطْلَقَة عَامَّة, one of the three times) and the general possible (مُمْكِنَة عَامَّة, which lifts the necessity of the opposite side).
 
@@ -66,10 +66,10 @@ The matter and the modality can be told apart. The matter is the modality actual
 - Fifteen is a count used here, not the only possible count. The ḥāshiyah says the customary list is thirteen.
 
 ## From the ḥāshiyah
-- **Necessity versus permanence.** Every necessary proposition is permanent, but not the other way round. They stand as general to specific, so necessity is the narrower (Mir p.53, ḥāshiyah 6).
+- **Necessity versus permanence.** Every necessary proposition is permanent, but not the other way round. They stand as general to specific, so necessity is the narrower (Mir p.53, ḥāshiyah 5).
 - **Dhāt versus waṣf ʿunwānī.** The title-attribute is the concept of the subject. It may be the essence itself (for a species, "كُلّ إِنْسَان"), part of it (for a genus or differentia, "كُلّ حَيَوَان") or outside it (for a proprium or common accident, "كُلّ ضَاحِك") (Mir p.54, ḥāshiyah 2).
 - **Why "not permanent in respect of the essence"?** The conditioned proposition is necessity under the attribute, and necessity under the attribute is already permanence under the attribute, which cannot be restricted again by non-permanence under the same attribute. So the restriction is by the essence (Mir p.56, ḥāshiyah 2).
-- **Thirteen or fifteen?** The customary list is thirteen (six simple, seven compound). The author adds the time-bound absolute and the scattered absolute to reach fifteen (Mir p.53, ḥāshiyah 2).
+- **Thirteen or fifteen?** The customary list is thirteen (six simple, seven compound). The author adds the time-bound absolute and the scattered absolute to reach fifteen (Mir p.53, ḥāshiyah 1).
 
 ## Check yourself
 :::question

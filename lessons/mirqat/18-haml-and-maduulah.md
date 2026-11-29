@@ -49,7 +49,7 @@ The Notes add why altering matters: the quality of a proposition is fixed by the
 
 ## From the ḥāshiyah
 - **Altered or plain negative?** If the copula comes after the negative particle, the proposition is a plain negative. A particle placed before the copula lifts the relation. If the particle comes after the copula it becomes part of the predicate and the proposition is altered (Mir p.52, ḥāshiyah 2).
-- **Why j and b?** The logicians use "ج" and "ب" for subject and predicate so that the rules apply to all propositions, not only to "كُلّ إِنْسَان حَيَوَان". Alif was avoided because it is silent. The order was reversed so that the letters are not taken as the meant items (Mir p.50, ḥāshiyah 2; Mir p.49, ḥāshiyah 4).
+- **Why j and b?** The logicians use "ج" and "ب" for subject and predicate so that the rules apply to all propositions, not only to "كُلّ إِنْسَان حَيَوَان". Alif was avoided because it is silent. The order was reversed so that the letters are not taken as the meant items (Mir p.50, ḥāshiyah 1; Mir p.49, ḥāshiyah 4).
 - **Predication needs difference.** In the first predication ("الْإِنْسَان إِنْسَان") the two sides are one. The objection that predication needs difference is answered by saying the man conceived the first time differs from the man conceived the second time. The kind the sciences use is the common predication ("الْإِنْسَان نَوْع"), which is divided by essential versus accidental predicate (Mir p.51, ḥāshiyah 1).
 - **Why "baʿḍ laysa" can make an altered affirmative.** "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان" can be used to affirm non-humanity of some animals, which "لَيْسَ بَعْض" cannot do, because there the negative particle precedes the affirmation (Mir p.49, ḥāshiyah 2).
 

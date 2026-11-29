@@ -18,7 +18,7 @@
 
 **The matn.** اللَّفْظُ الدَّالُّ إِمَّا مُفْرَد وَإِمَّا مُرَكَّب. الْمُفْرَدُ مَا لَا يُقْصَدُ بِجُزْئِهِ الدَّلَالَةُ عَلَى جُزْءِ مَعْنَاهُ. The matn's examples of the مُفْرَد: the interrogative hamzah on its meaning, زَيْد on its bearer, عَبْدُ اللّٰه on the proper-name meaning (Mir p.21). The مُرَكَّب is the opposite: its part is intended to signify a part of its meaning, as in "زَيْدٌ قَائِمٌ" or "رَامِي السَّهْم" (Mir p.22 continues the examples).
 
-**The four conditions of the مُرَكَّب.** The ḥāshiyah spells out four things that must hold: (1) the word has a part; (2) that part signifies a meaning; (3) that meaning is a part of the intended meaning of the whole; (4) the part's signification of the part is itself intended (Mir p.21, ḥāshiyah 5). Take away any one and the word is a مُفْرَد. That gives four cases of the مُفْرَد.
+**The four conditions of the مُرَكَّب.** The ḥāshiyah spells out four things that must hold: (1) the word has a part; (2) that part signifies a meaning; (3) that meaning is a part of the intended meaning of the whole; (4) the part's signification of the part is itself intended (Mir p.21, ḥāshiyah 4). Take away any one and the word is a مُفْرَد. That gives four cases of the مُفْرَد.
 
 1. No part at all: the interrogative hamzah.
 2. It has parts, but the parts signify nothing: زَيْد.
@@ -63,16 +63,16 @@ flowchart TD
 - Mufrad here is not "one word". Zayd is a mufrad, and a name made of two words, like ʿAbd Allāh, can be one too.
 
 ## From the ḥāshiyah
-- **Why the logician divides words at all.** The logician examines words as indicators of the routes of inference, which are the explanatory statement and the argument, both compound meanings made of simple words. So he first examines the significations, then the words (Mir p.21, ḥāshiyah 3).
-- **Why mufrad comes first.** It is part of the compound, and the part precedes the whole (Mir p.21, ḥāshiyah 4).
-- **Which word is divided.** The word meant in the division is a word set for a meaning (Mir p.21, ḥāshiyah 3).
+- **Why the logician divides words at all.** The logician examines words as indicators of the routes of inference, which are the explanatory statement and the argument, both compound meanings made of simple words. So he first examines the significations, then the words (Mir p.21, ḥāshiyah 2).
+- **Why mufrad comes first.** It is part of the compound, and the part precedes the whole (Mir p.21, ḥāshiyah 3).
+- **Which word is divided.** The word meant in the division is a word set for a meaning (Mir p.21, ḥāshiyah 2).
 - **The fourth case is not in the matn's examples.** The matn lists three; the fourth is supplied in the note (Mir p.22, ḥāshiyah 1).
 
 ## Check yourself
 :::question
 Why is عَبْدُ اللّٰه, used as a name, a مُفْرَد although its two parts have meanings?
 
-The parts mean "servant" and "God", but these are not parts of the intended meaning, the person; so no part signifies a part of the intended meaning (Mir p.21, ḥāshiyah 5).
+The parts mean "servant" and "God", but these are not parts of the intended meaning, the person; so no part signifies a part of the intended meaning (Mir p.21, ḥāshiyah 4).
 :::
 
 :::question
@@ -82,5 +82,5 @@ The fourth: the parts do signify parts of the meaning, but that signification is
 :::
 
 ## Sources
-Notes pp. 40-42 (ch. 11; the "four cases" are Mir's, the Notes number five); Mir scan p.21 matn and ḥāshiyah 3-5, with p.22 matn and ḥāshiyah 1 for the fourth case.
+Notes pp. 40-42 (ch. 11; the "four cases" are Mir's, the Notes number five); Mir scan p.21 matn and ḥāshiyah 2-4, with p.22 matn and ḥāshiyah 1 for the fourth case.
 Builds on: Taysir 06

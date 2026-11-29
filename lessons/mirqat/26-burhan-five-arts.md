@@ -36,7 +36,7 @@
 
 **The six premises.** Primary truths: assent comes at once. Innate: the intermediary is never absent ("four is even"). Intuitive: the mind goes from principles to aim in one leap. Observed: sense (sight, hearing, smell, taste, touch) or inner sense (common sense, imagination, estimation, memory, composing faculty). Experiential: repeated trial. Widely transmitted: a report by a group who cannot agree on a lie, with four conditions (the event is possible; the reporters are numerous; the report rests on the senses; every tier is numerous).
 
-**Intuition and thought.** Thought needs two movements: from the aim to stored meanings, then back arranging them in order. Intuition is one leap, and people differ in it, so what is theoretical for one person may be self-evident for another (Mir p.89-90).
+**Intuition and thought.** Thought needs two movements: from the aim to stored meanings, then back arranging them in order. In intuition the mind crosses at once from the aim to the principles and from them back to the aim (the matn, Mir p.90); ḥāshiyah 4 on Mir p.88 calls it the speed of passing from principles to the aim. People differ in it, so what is theoretical for one person may be self-evident for another (Mir p.89-90).
 
 **Lammī and innī.** In lammī the middle term causes the major's holding of the minor in reality too ("Zayd has corrupted humours; every one with corrupted humours is feverish"). In innī it causes the judgment only in the mind ("Zayd is feverish; every feverish one has corrupted humours") (Mir p.93).
 
