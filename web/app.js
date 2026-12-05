@@ -8,10 +8,18 @@ const quizCache = {};
 const BOOKS = { taysir: "Taysir al-Manṭiq", mirqat: "Al-Mirqāt" };
 let mmSeq = 0;
 // Turn ```mermaid code blocks into rendered diagrams (theme-aware).
+// Measure labels with the font they are shown in, and render at natural size (the .diagram box scrolls).
+const MM_FONT = '"Amiri","Noto Naskh Arabic","Trebuchet MS",sans-serif';
+function mmInit(dark) {
+  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose",
+    fontFamily: MM_FONT, themeVariables: { fontFamily: MM_FONT, fontSize: "16px" },
+    flowchart: { useMaxWidth: false, htmlLabels: true, wrappingWidth: 180 } });
+}
+// "translit — عربي" labels -> two lines, so nodes are about half as wide.
+const mmSrc = s => s.replace(/\["([^"]*)"\]/g, (m, t) => '["' + t.replace(/\s+—\s+/g, "<br>") + '"]');
 async function renderDiagrams(root, dark) {
   const blocks = [...root.querySelectorAll("pre > code.language-mermaid")];
   if (!blocks.length || !window.mermaid) return;
-  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose" });
   for (const code of blocks) {
     const pre = code.parentElement, div = document.createElement("div");
     div.className = "diagram"; div.dataset.src = code.textContent;
@@ -20,9 +28,10 @@ async function renderDiagrams(root, dark) {
   await drawAll(root, dark);
 }
 async function drawAll(root, dark) {
-  mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose" });
+  try { await document.fonts.load('16px "Amiri"', "ا"); await document.fonts.ready; } catch {}
+  mmInit(dark);
   for (const d of root.querySelectorAll(".diagram[data-src]")) {
-    try { const { svg } = await mermaid.render("mm" + (++mmSeq), d.dataset.src); d.innerHTML = svg; }
+    try { const { svg } = await mermaid.render("mm" + (++mmSeq), mmSrc(d.dataset.src)); d.innerHTML = svg; }
     catch (e) { d.textContent = "Diagram error: " + e.message; console.error("mermaid", e); }
   }
 }
@@ -50,7 +59,7 @@ function renderLesson(md) {
 // Wrap Arabic runs in .ar spans; those matching a glossary term get tooltip data.
 function styleArabic(root) {
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n =>
-    n.parentElement.closest(".ar,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    n.parentElement.closest(".ar,.diagram,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
   for (const n of nodes) {
     AR.lastIndex = 0;

@@ -16,7 +16,7 @@ td .ar,th .ar{font-size:1.45em}
 .tip .ar{color:#fff;font-size:1.3em}
 @media(max-width:400px){.app-title{font-size:1.05rem!important}}
 .lesson details.reveal{border:0;padding:0;margin:4px 0}
-.diagram{overflow-x:auto;margin:14px 0;text-align:center}
-.diagram svg{max-width:100%;height:auto}
+.diagram{overflow-x:auto;margin:14px 0;padding-bottom:6px;text-align:center}
+.diagram svg{height:auto}
+.diagram foreignObject{overflow:visible}
 .lesson svg[stroke="currentColor"],.diagram svg{color:inherit}
-.diagram text,.diagram .ar{font-family:"Amiri","Noto Naskh Arabic",serif}
