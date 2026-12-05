@@ -9,14 +9,21 @@ const BOOKS = { taysir: "Taysir al-Manṭiq", mirqat: "Al-Mirqāt" };
 let mmSeq = 0;
 // Turn ```mermaid code blocks into rendered diagrams (theme-aware).
 // Measure labels with the font they are shown in, and render at natural size (the .diagram box scrolls).
-const MM_FONT = '"Amiri","Noto Naskh Arabic","Trebuchet MS",sans-serif';
+const MM_FONT = "Roboto,sans-serif"; // same as body text; Arabic runs use .mm-ar (Amiri)
 function mmInit(dark) {
   mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default", securityLevel: "loose",
     fontFamily: MM_FONT, themeVariables: { fontFamily: MM_FONT, fontSize: "16px" },
     flowchart: { useMaxWidth: false, htmlLabels: true, wrappingWidth: 180 } });
 }
-// "translit — عربي" labels -> two lines, so nodes are about half as wide.
-const mmSrc = s => s.replace(/\["([^"]*)"\]/g, (m, t) => '["' + t.replace(/\s+—\s+/g, "<br>") + '"]');
+// "translit — عربي" labels -> two lines (nodes about half as wide); Arabic set larger.
+// The .mm-ar span is styled globally, so mermaid measures it at its shown size.
+const mmSrc = s => s.replace(/\["([^"]*)"\]/g, (m, t) => '["' +
+  t.replace(/\s+—\s+/g, "<br>").replace(AR, a => "<span class='mm-ar'>" + a + "</span>") + '"]');
+const TD = /^(\s*(?:flowchart|graph)\s+)(TD|TB)\b/m;
+async function mmDraw(d, src) {
+  const { svg } = await mermaid.render("mm" + (++mmSeq), src); d.innerHTML = svg;
+  return d.querySelector("svg").getBoundingClientRect().width;
+}
 async function renderDiagrams(root, dark) {
   const blocks = [...root.querySelectorAll("pre > code.language-mermaid")];
   if (!blocks.length || !window.mermaid) return;
@@ -31,7 +38,20 @@ async function drawAll(root, dark) {
   try { await document.fonts.load('16px "Amiri"', "ا"); await document.fonts.ready; } catch {}
   mmInit(dark);
   for (const d of root.querySelectorAll(".diagram[data-src]")) {
-    try { const { svg } = await mermaid.render("mm" + (++mmSeq), mmSrc(d.dataset.src)); d.innerHTML = svg; }
+    // Keep top-down if it fits after a slight shrink; otherwise try left-to-right
+    // (wide, shallow trees fit that way) and keep whichever is narrower.
+    try {
+      const src = mmSrc(d.dataset.src), avail = d.clientWidth, MAXS = 1.2;
+      const w = await mmDraw(d, src);
+      if (w > avail * MAXS && TD.test(src)) {
+        const tdSvg = d.querySelector("svg");
+        if ((await mmDraw(d, src.replace(TD, "$1LR"))) > w) d.replaceChildren(tdSvg);
+      }
+      // Slightly too wide: shrink a little (text stays readable). Much too wide: scroll.
+      const svgEl = d.querySelector("svg"), fw = svgEl.getBoundingClientRect().width;
+      if (fw > avail && fw <= avail * MAXS) svgEl.style.width = avail + "px";
+      d.classList.toggle("wide", fw > avail * MAXS);
+    }
     catch (e) { d.textContent = "Diagram error: " + e.message; console.error("mermaid", e); }
   }
 }
@@ -59,7 +79,7 @@ function renderLesson(md) {
 // Wrap Arabic runs in .ar spans; those matching a glossary term get tooltip data.
 function styleArabic(root) {
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n =>
-    n.parentElement.closest(".ar,.diagram,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    n.parentElement.closest(".ar,.diagram,svg,textarea,script,style") || !(AR.lastIndex = 0, AR.test(n.data)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
   const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
   for (const n of nodes) {
     AR.lastIndex = 0;

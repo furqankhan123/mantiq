@@ -40,7 +40,7 @@ The ḥāshiyah adds that the matn gave only three examples, though the fourth c
 
 ## Diagram
 ```mermaid
-flowchart TD
+flowchart LR
     A["lafẓ — لَفْظ"] --> B["mufrad — مُفْرَد"]
     A --> C["murakkab — مُرَكَّب"]
     B --> D["no part"]

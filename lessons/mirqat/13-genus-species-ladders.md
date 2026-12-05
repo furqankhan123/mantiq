@@ -58,12 +58,12 @@ The nine accidental categories as the Notes and the ḥāshiyah describe them:
 ## Diagram
 ```mermaid
 flowchart TD
-A["jawhar — جَوْهَر: jins ʿālī"]
-B["jism muṭlaq — جِسْم مُطْلَق: jins mutawassiṭ, nawʿ ʿālī"]
-C["jism nāmī — جِسْم نَامِي: jins mutawassiṭ, nawʿ mutawassiṭ"]
-D["ḥayawān — حَيَوَان: jins sāfil, nawʿ mutawassiṭ"]
-E["insān — إِنْسَان: nawʿ sāfil (nawʿ al-anwāʿ)"]
-Z["Zayd — زَيْد: shakhṣ"]
+A["jawhar — جَوْهَر — jins ʿālī"]
+B["jism muṭlaq — جِسْم مُطْلَق — jins mutawassiṭ, nawʿ ʿālī"]
+C["jism nāmī — جِسْم نَامِي — jins mutawassiṭ, nawʿ mutawassiṭ"]
+D["ḥayawān — حَيَوَان — jins sāfil, nawʿ mutawassiṭ"]
+E["insān — إِنْسَان — nawʿ sāfil (nawʿ al-anwāʿ)"]
+Z["Zayd — زَيْد — shakhṣ"]
 A --> B --> C --> D --> E --> Z
 ```
 

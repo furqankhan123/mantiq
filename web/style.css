@@ -19,4 +19,5 @@ td .ar,th .ar{font-size:1.45em}
 .diagram{overflow-x:auto;margin:14px 0;padding-bottom:6px;text-align:center}
 .diagram svg{height:auto}
 .diagram foreignObject{overflow:visible}
+.mm-ar{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:1.35em;line-height:1.5;unicode-bidi:isolate}
 .lesson svg[stroke="currentColor"],.diagram svg{color:inherit}

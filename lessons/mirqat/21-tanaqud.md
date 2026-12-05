@@ -36,24 +36,26 @@ For a compound, the contradictory is a disjunction between the contradictories o
 
 ## Diagram
 The four quantified propositions and their relations (the square is not in Mir p.64-67 itself; it summarises the quantity rule and the contrary and subcontrary examples the matn gives):
-<svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" font-family="Amiri, serif" style="max-width:420px;width:100%">
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor" stroke="none"/></marker></defs>
-<rect x="30" y="30" width="120" height="50" rx="6"/><rect x="270" y="30" width="120" height="50" rx="6"/>
-<rect x="30" y="230" width="120" height="50" rx="6"/><rect x="270" y="230" width="120" height="50" rx="6"/>
-<path d="M150 55H270" marker-start="url(#ar)" marker-end="url(#ar)" stroke-dasharray="6 4"/>
-<path d="M150 255H270" marker-start="url(#ar)" marker-end="url(#ar)" stroke-dasharray="6 4"/>
-<path d="M90 80V230" marker-end="url(#ar)"/><path d="M330 80V230" marker-end="url(#ar)"/>
-<path d="M150 80L270 230" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M270 80L150 230" marker-start="url(#ar)" marker-end="url(#ar)"/>
-<g text-anchor="middle" fill="currentColor" stroke="none" font-size="14">
-<text x="90" y="52">موجبة كلية</text><text x="90" y="70" font-size="12">A: all S is P</text>
-<text x="330" y="52">سالبة كلية</text><text x="330" y="70" font-size="12">E: no S is P</text>
-<text x="90" y="252">موجبة جزئية</text><text x="90" y="270" font-size="12">I: some S is P</text>
-<text x="330" y="252">سالبة جزئية</text><text x="330" y="270" font-size="12">O: some S is not P</text>
-<text x="210" y="46" font-size="12">taḍādd (contrary)</text>
-<text x="210" y="246" font-size="12">dukhūl taḥt al-taḍādd (sub-contrary)</text>
-<text x="210" y="160" font-size="12" stroke="none">tanāquḍ (contradictory)</text>
-<text x="58" y="160" font-size="11" transform="rotate(-90 58 160)">tadākhul (subaltern)</text>
-<text x="362" y="160" font-size="11" transform="rotate(-90 362 160)">tadākhul (subaltern)</text>
+<svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" style="max-width:600px;width:100%">
+<defs><marker id="sq-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor" stroke="none"/></marker></defs>
+<rect x="20" y="20" width="190" height="72" rx="6"/><rect x="390" y="20" width="190" height="72" rx="6"/>
+<rect x="20" y="328" width="190" height="72" rx="6"/><rect x="390" y="328" width="190" height="72" rx="6"/>
+<path d="M212 56H388" marker-start="url(#sq-arrow)" marker-end="url(#sq-arrow)" stroke-dasharray="6 4"/>
+<path d="M212 364H388" marker-start="url(#sq-arrow)" marker-end="url(#sq-arrow)" stroke-dasharray="6 4"/>
+<path d="M115 94V326" marker-end="url(#sq-arrow)"/><path d="M485 94V326" marker-end="url(#sq-arrow)"/>
+<path d="M212 94L388 326" marker-start="url(#sq-arrow)" marker-end="url(#sq-arrow)"/><path d="M388 94L212 326" marker-start="url(#sq-arrow)" marker-end="url(#sq-arrow)"/>
+<g text-anchor="middle" fill="currentColor" stroke="none" font-family="Amiri, serif" font-size="22">
+<text x="115" y="52">مُوجِبَة كُلِّيَّة</text><text x="485" y="52">سَالِبَة كُلِّيَّة</text>
+<text x="115" y="360">مُوجِبَة جُزْئِيَّة</text><text x="485" y="360">سَالِبَة جُزْئِيَّة</text>
+</g>
+<g text-anchor="middle" fill="currentColor" stroke="none" font-family="Roboto, sans-serif" font-size="15">
+<text x="115" y="80">A: all S is P</text><text x="485" y="80">E: no S is P</text>
+<text x="115" y="388">I: some S is P</text><text x="485" y="388">O: some S is not P</text>
+<text x="300" y="46">taḍādd</text><text x="300" y="78" font-size="13">(contrariety)</text>
+<text x="300" y="354">dukhūl taḥt al-taḍādd</text><text x="300" y="386" font-size="13">(subcontrariety)</text>
+<text x="300" y="270">tanāquḍ</text><text x="300" y="290" font-size="13">(contradiction)</text>
+<text x="100" y="210" transform="rotate(-90 100 210)">tadākhul (subalternation)</text>
+<text x="500" y="210" transform="rotate(90 500 210)">tadākhul (subalternation)</text>
 </g>
 </svg>
 

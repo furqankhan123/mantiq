@@ -30,12 +30,12 @@ The Notes also separate two questions (ch. 22). If a person asks about a specifi
 ## Diagram
 ```mermaid
 flowchart TD
-M["مُعَرِّف — muʿarrif"] --> H["حَدّ — ḥadd: uses the differentia"]
-M --> R["رَسْم — rasm: uses the proprium"]
-H --> HT["تَامّ: proximate genus + differentia"]
-H --> HN["نَاقِص: remote genus + differentia, or differentia alone"]
-R --> RT["تَامّ: proximate genus + proprium"]
-R --> RN["نَاقِص: remote genus + proprium, or proprium alone"]
+M["muʿarrif — مُعَرِّف"] --> H["ḥadd — حَدّ — uses the differentia"]
+M --> R["rasm — رَسْم — uses the proprium"]
+H --> HT["tāmm — تَامّ — proximate genus + differentia"]
+H --> HN["nāqiṣ — نَاقِص — remote genus + differentia,<br>or differentia alone"]
+R --> RT["tāmm — تَامّ — proximate genus + proprium"]
+R --> RN["nāqiṣ — نَاقِص — remote genus + proprium,<br>or proprium alone"]
 ```
 
 ## Worked examples

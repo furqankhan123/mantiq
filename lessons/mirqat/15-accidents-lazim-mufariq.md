@@ -30,13 +30,13 @@ The Notes close the section with the two kinds of juzʾī (21.5). A **جُزْئ
 ## Diagram
 ```mermaid
 flowchart TD
-A["كُلِّيّ عَرَضِيّ — kullī ʿaraḍī"] --> B["لَازِم — lāzim"]
-A --> C["مُفَارِق — mufāriq"]
-B --> B1["لَازِم الْمَاهِيَّة — of quiddity"]
-B --> B2["لَازِم الْوُجُود الْخَارِجِيّ — of outward existence"]
-B --> B3["لَازِم الْوُجُود الذِّهْنِيّ — of mental existence"]
-C --> C1["غَيْر قَابِل لِلزَّوَال — non-ceasing"]
-C --> C2["قَابِل لِلزَّوَال — ceasing (quick or slow)"]
+A["kullī ʿaraḍī — كُلِّيّ عَرَضِيّ"] --> B["lāzim — لَازِم"]
+A --> C["mufāriq — مُفَارِق"]
+B --> B1["lāzim al-māhiyyah — لَازِم الْمَاهِيَّة — of quiddity"]
+B --> B2["lāzim al-wujūd al-khārijī — لَازِم الْوُجُود الْخَارِجِيّ — of outward existence"]
+B --> B3["lāzim al-wujūd adh-dhihnī — لَازِم الْوُجُود الذِّهْنِيّ — of mental existence"]
+C --> C1["ghayr qābil lil-zawāl — غَيْر قَابِل لِلزَّوَال — non-ceasing"]
+C --> C2["qābil lil-zawāl — قَابِل لِلزَّوَال — ceasing (quick or slow)"]
 ```
 
 ## Worked examples

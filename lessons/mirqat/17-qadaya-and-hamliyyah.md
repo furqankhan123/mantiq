@@ -38,15 +38,15 @@ The maḥṣūrāt are four: مُوجِبَة كُلِّيَّة, مُوجِبَ
 ## Diagram
 ```mermaid
 flowchart TD
-Q["قَضِيَّة — qaḍiyyah"] --> H["حَمْلِيَّة — ḥamliyyah"]
-Q --> S["شَرْطِيَّة — sharṭiyyah"]
-H --> HP["مُوجِبَة / سَالِبَة"]
+Q["qaḍiyyah — قَضِيَّة"] --> H["ḥamliyyah — حَمْلِيَّة"]
+Q --> S["sharṭiyyah — شَرْطِيَّة"]
+H --> HP["by quality — mūjibah / sālibah — مُوجِبَة / سَالِبَة"]
 H --> HS["by subject: 4 kinds"]
-HS --> K1["مَخْصُوصَة"]
-HS --> K2["طَبْعِيَّة"]
-HS --> K3["مَحْصُورَة (4)"]
-HS --> K4["مُهْمَلَة"]
-S --> SP["مُتَّصِلَة / مُنْفَصِلَة"]
+HS --> K1["makhṣūṣah — مَخْصُوصَة"]
+HS --> K2["ṭabʿiyyah — طَبْعِيَّة"]
+HS --> K3["maḥṣūrah — مَحْصُورَة — 4 kinds"]
+HS --> K4["muhmalah — مُهْمَلَة"]
+S --> SP["muttaṣilah / munfaṣilah — مُتَّصِلَة / مُنْفَصِلَة"]
 ```
 
 ## Worked examples

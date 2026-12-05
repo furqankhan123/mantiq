@@ -36,34 +36,35 @@ The matn ends: "Memorize this."
 - إِنْسَان and فَرَس: تَبَايُن.
 
 ## Diagram
-<svg viewBox="0 0 640 330" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" font-family="Amiri, serif" style="max-width:640px;width:100%">
-<g text-anchor="middle" fill="currentColor" stroke="none" font-size="15">
-<text x="80" y="145">تساوٍ</text><text x="80" y="165" font-size="12">tasāwī (equivalent)</text>
-<text x="240" y="145">عموم وخصوص مطلق</text><text x="240" y="165" font-size="12">ʿumūm wa khuṣūṣ muṭlaq</text>
-<text x="400" y="145">من وجه</text><text x="400" y="165" font-size="12">ʿumūm wa khuṣūṣ min wajh</text>
-<text x="560" y="145">تباين</text><text x="560" y="165" font-size="12">tabāyun (disjoint)</text>
+<svg viewBox="0 0 760 550" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" style="max-width:760px;width:100%">
+<!-- panel 1: tasāwī -->
+<circle cx="190" cy="95" r="65"/>
+<!-- panel 2: muṭlaq -->
+<circle cx="570" cy="95" r="70"/><circle cx="585" cy="112" r="36"/>
+<!-- panel 3: min wajh -->
+<circle cx="155" cy="375" r="62"/><circle cx="235" cy="375" r="62"/>
+<!-- panel 4: tabāyun -->
+<circle cx="510" cy="375" r="50"/><circle cx="640" cy="375" r="50"/>
+<g text-anchor="middle" fill="currentColor" stroke="none" font-family="Amiri, serif" font-size="22">
+<text x="190" y="88">إِنْسَان</text><text x="190" y="120">نَاطِق</text>
+<text x="545" y="65">حَيَوَان</text><text x="585" y="122">إِنْسَان</text>
+<text x="140" y="300">حَيَوَان</text><text x="250" y="300">أَبْيَض</text>
+<text x="510" y="383">إِنْسَان</text><text x="640" y="383">فَرَس</text>
+<text x="190" y="200" font-size="25">تَسَاوِي</text>
+<text x="570" y="200" font-size="25">عُمُوم وَخُصُوص مُطْلَق</text>
+<text x="195" y="480" font-size="25">عُمُوم وَخُصُوص مِنْ وَجْه</text>
+<text x="575" y="480" font-size="25">تَبَايُن</text>
 </g>
-<!-- panel 1: coincide -->
-<circle cx="80" cy="70" r="48"/><text x="80" y="66" text-anchor="middle" fill="currentColor" stroke="none" font-size="13">A = B</text>
-<text x="80" y="82" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">insān / nāṭiq</text>
-<!-- panel 2: nested -->
-<circle cx="240" cy="70" r="52"/><circle cx="255" cy="72" r="26"/>
-<text x="215" y="36" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">A (ḥayawān)</text>
-<text x="257" y="76" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">B (insān)</text>
-<!-- panel 3: overlap -->
-<circle cx="380" cy="70" r="38"/><circle cx="420" cy="70" r="38"/>
-<text x="362" y="74" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">A only</text>
-<text x="400" y="74" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">A∩B</text>
-<text x="440" y="74" text-anchor="middle" fill="currentColor" stroke="none" font-size="11">B only</text>
-<!-- panel 4: disjoint -->
-<circle cx="535" cy="70" r="30"/><circle cx="590" cy="70" r="30"/>
-<text x="535" y="74" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">A</text>
-<text x="590" y="74" text-anchor="middle" fill="currentColor" stroke="none" font-size="12">B</text>
-<g text-anchor="middle" fill="currentColor" stroke="none" font-size="12">
-<text x="80" y="200">A and B are true of exactly the same things</text>
-<text x="240" y="200">Every B is A; some A are not B</text>
-<text x="400" y="200">Some A are B, some A are not B, some B are not A</text>
-<text x="560" y="200">No A is B</text>
+<g text-anchor="middle" fill="currentColor" stroke="none" font-family="Roboto, sans-serif" font-size="15">
+<text x="126" y="380" font-size="14">elephant</text><text x="195" y="380">duck</text><text x="273" y="380">snow</text>
+<text x="190" y="226">tasāwī (equivalence)</text>
+<text x="190" y="248" font-size="14">both are true of exactly the same things</text>
+<text x="570" y="226">ʿumūm wa khuṣūṣ muṭlaq</text>
+<text x="570" y="248" font-size="14">every human is an animal, not conversely</text>
+<text x="195" y="506">ʿumūm wa khuṣūṣ min wajh</text>
+<text x="195" y="528" font-size="14">they meet in the duck; each also goes alone</text>
+<text x="575" y="506">tabāyun (mutual exclusion)</text>
+<text x="575" y="528" font-size="14">nothing is both</text>
 </g>
 </svg>
 
