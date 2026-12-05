@@ -108,7 +108,17 @@ createApp({
         }
         quiz.value = items;
       } else title.value = "Mantiq Made Easy";
-      await nextTick(); const el = document.querySelector(".lesson"); if (el) { await renderDiagrams(el, dark.value); styleArabic(el); } scrollTo(0, 0);
+      await nextTick(); const el = document.querySelector(".lesson");
+      if (el) { if (kind.value === "lesson" && cur.value) fixLinks(el, cur.value.lesson); await renderDiagrams(el, dark.value); styleArabic(el); }
+      scrollTo(0, 0);
+    }
+    // Relative links to other lessons' .md files -> in-app routes
+    function fixLinks(root, base) {
+      for (const a of root.querySelectorAll('a[href$=".md"]')) {
+        const path = new URL(a.getAttribute("href"), "http://x/" + base).pathname.slice(1);
+        const l = manifest.value.find(x => x.lesson === path);
+        if (l) a.setAttribute("href", "#/lesson/" + l.id);
+      }
     }
     addEventListener("hashchange", () => { route.value = location.hash; });
     watch(route, go);
