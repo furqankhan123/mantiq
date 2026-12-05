@@ -1,0 +1,17 @@
+{
+ "_note": "Fluent English for logic terms. 'ban' = regex of calques or rejected variants that must not appear in English prose (Key terms Meaning column, lesson body, quiz text); footnotes ^[...] and ## Sources are skipped. 'use' = the English term to use, the same in every lesson (see glossary.json). Arabic names kept as names where the lessons use them: manṭiq, taṣawwur, taṣdīq, dalālah, kullī, juzʾī, jins, nawʿ, faṣl, khāṣṣah, ʿaraḍ ʿāmm, qaḍiyyah, qiyās, ḥaqīqah, matn, ḥāshiyah.",
+ "allow": "Notes: \"switching\"",
+ "terms": [
+  {"ar": "دَلَالَة / دَالّ / مَدْلُول", "use": "signification / signifier / signified ('the word signifies')", "ban": "\\bindicat(ion|ions|or|ors|ed|es|ing)\\b"},
+  {"ar": "وَضْع / مَوْضُوع لَهُ", "use": "convention; 'set for' (a word is set for its meaning); مَوْضُوع لَهُ = the meaning a word is set for", "ban": "\\bfix(ed|es|ing)? (it )?for\\b|was fixed|thing fixed|\\b(the|act of) fixing\\b"},
+  {"ar": "مُعَرِّف", "use": "definition (مُعَرَّف = the thing defined)", "ban": "\\bdefiners?\\b"},
+  {"ar": "حُكْم / نِسْبَة حُكْمِيَّة", "use": "judgement (British spelling throughout); نِسْبَة حُكْمِيَّة = the relation of judgement. 'ruling' only for a legal ruling (analogy, ʿillah)", "ban": "\\bjudgments?\\b|judg(e)?mental relation"},
+  {"ar": "نَظَرِيّ", "use": "theoretical (needs reflection); 'acquired' is kept for حُصُولِيّ", "ban": "acquired (conception|assent)s?"},
+  {"ar": "مُنْفَصِلَة", "use": "disjunctive conditional", "ban": "separated conditional"},
+  {"ar": "قِيَاس اِقْتِرَانِيّ", "use": "conjunctive syllogism (it may be categorical or conditional)", "ban": "categorical syllogism"},
+  {"ar": "مُخَيَّلَات", "use": "imaginative premises", "ban": "\\bimaginings\\b"},
+  {"ar": "مَوْضُوع (of وَضْع)", "use": "the word (or sign) that is set", "ban": "the thing fixed"},
+  {"ar": "general", "use": "'is required'; 'takes the place of'", "ban": "is a must|stands? in (its|the) place"},
+  {"ar": "Urdu letter forms", "use": "Arabic spelling of Arabic terms: ة ي ك ه, not ہ ی ک ۃ", "ban": "[ہیکۃےۂ]"}
+ ]
+}

@@ -1,5 +1,7 @@
 """Validate quiz schema and manifest. Exit 1 on any error."""
-import json, pathlib, sys
+import json, pathlib, re, sys
+sys.stdout.reconfigure(encoding="utf-8")
+LABEL = re.compile(r"^Review\s*\(|\((?:Notes|Mir|Taiseer|Tashil|Tamreen)[^)]*p\.?\s*\d")
 root = pathlib.Path(__file__).resolve().parent.parent
 errs = []
 def err(f, m): errs.append(f"{f}: {m}")
@@ -20,6 +22,7 @@ for e in json.loads(man.read_text(encoding="utf-8"))["lessons"]:
         t = it.get("type")
         for k in ("q", "explanation", "ref"):
             if not it.get(k): err(w, f"missing {k}")
+        if LABEL.search(it.get("q", "")): err(w, "source label in q (put lesson/page in ref)")
         if t == "mcq":
             c = it.get("choices", [])
             if len(c) < 2 or not isinstance(it.get("answer"), int) or not 0 <= it["answer"] < len(c):

@@ -1,5 +1,6 @@
 """Build glossary.json from the Key terms tables of lessons/*/*.md."""
-import json, pathlib, re
+import json, pathlib, re, sys
+sys.stdout.reconfigure(encoding="utf-8")
 root = pathlib.Path(__file__).resolve().parent.parent
 g = {}
 conflicts = []
