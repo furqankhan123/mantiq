@@ -1,4 +1,4 @@
-# 23. مَادَّة of قِيَاس: the five arts, six certain premises
+# 23. مَادَّة (matter) of قِيَاس: the five arts, six certain premises
 
 **Objective:** Explain the form and matter of a قِيَاس, name the five kinds by matter, and identify the six self-evident (certain) premise types.
 
@@ -7,7 +7,7 @@
 |---|---|---|
 | صُورَة | ṣūra | form (shape from arranging premises and joining the middle term) |
 | مَادَّة | māddah | matter (the meanings and content of the premises) |
-| صِنَاعَات خَمْس | ṣināʿāt khams | the five arts (five kinds of qiyās by matter) |
+| صِنَاعَات خَمْس | ṣināʿāt khams | the five arts (five kinds of قِيَاس by matter) |
 | بُرْهَانِيّ | burhānī | demonstrative (certain premises) |
 | جَدَلِيّ | jadalī | dialectical (well-known or party-accepted premises) |
 | خِطَابِيّ | khiṭābī | rhetorical (strong-probability premises) |
@@ -23,51 +23,51 @@
 | مُتَوَاتِرَات | mutawātirāt | widely transmitted truths |
 
 ## Explanation
-Every قِيَاس has a **form** (صُورَة) and a **matter** (مَادَّة). The form is the shape the قِيَاس takes from arranging its premises (مُقَدِّمَات) and joining the middle term; the four figures belong here. The matter is the meaning and content of the two premises. The premises may be certain (يَقِينِيّ), probable (ظَنِّيّ) or something else, and by matter قِيَاس has five kinds, the five arts.
+Every قِيَاس has a **form** (صُورَة) and a **matter** (مَادَّة). The form is the shape the قِيَاس takes from arranging its premises (مُقَدِّمَات) and joining the middle term; the four figures belong here. The matter is the meaning and content of the two premises.^[Taiseer p.47; Tashil p.55; Tamreen p.60.] The premises may be certain (يَقِينِيّ), probable (ظَنِّيّ) or of other kinds, and by matter قِيَاس has five kinds, the five arts (صِنَاعَات خَمْس).^[Taiseer p.48; Tashil p.55; Tamreen p.60.]
 
-1. **بُرْهَانِيّ** (demonstrative): premises are certain, either self-evident (بَدِيهِيّ) or theoretical (نَظَرِيّ). Example: Muhammad (peace be upon him) is Allah's messenger; every messenger of Allah must be obeyed; so Muhammad must be obeyed.
-2. **جَدَلِيّ** (dialectical): premises are well known (مَشْهُورَة) or accepted by one party, whether true or false. Example: Hindus say slaughtering animals is bad; every bad act must be avoided; so slaughter must be avoided.
-3. **خِطَابِيّ** (rhetorical): premises give a strong probability (ظَنّ غَالِب). Example: farming is beneficial; every beneficial thing is worth choosing; so farming is worth choosing.
-4. **شِعْرِيّ** (poetic): premises rest only on imagination, true or false in fact. Example: Zayd is a moon; every moon is bright; so Zayd is bright.
-5. **سَفْسَطِيّ** (sophistical): premises are delusive and false, or false things that resemble true ones. Example: every existent can be pointed to; whatever can be pointed to is a body; so every existent is a body. Another: this is a horse (a picture); every horse neighs; so this neighs. The middle term "horse" has two senses.
+1. **بُرْهَانِيّ** (demonstrative): the premises are certain, either self-evident (بَدِيهِيّ) or theoretical (نَظَرِيّ). Example: Muhammad (peace be upon him) is Allah's messenger; every messenger of Allah must be obeyed; so Muhammad must be obeyed.^[Taiseer p.48; Tashil p.55; Tamreen p.60.]
+2. **جَدَلِيّ** (dialectical): the premises are well known (مَشْهُورَة) or accepted by one party, whether true or false. Example: the Hindus say slaughtering an animal is bad; every bad act must be avoided; so slaughter must be avoided.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
+3. **خِطَابِيّ** (rhetorical): the premises give a strong probability (ظَنّ غَالِب). Example: farming is beneficial; every beneficial thing is worth choosing; so farming is worth choosing.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
+4. **شِعْرِيّ** (poetic): the premises are imaginative, true or false in fact. Example: Zayd is a moon; every moon is bright; so Zayd is bright.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
+5. **سَفْسَطِيّ** (sophistical): the premises are delusive and false, or false things that resemble true ones. Examples: every existent can be pointed to; whatever can be pointed to is a body; so every existent is a body. Or: this is a horse (a picture of a horse); every horse neighs; so this neighs. In the second, "horse" has two senses: a picture in the minor premise, a real animal in the major.^[Taiseer p.50; Tashil p.58 and footnotes 3-4; Tamreen p.61.]
 
-Only بُرْهَان is reliable; Taiseer says it alone gives certainty, and Tashil says only بُرْهَانِيّ قِيَاس is valid in debate (مُنَاظَرَة).
+Only بُرْهَان is reliable: Taiseer says it alone gives certainty, and Tashil says only the بُرْهَانِيّ قِيَاس is valid in debate (مُنَاظَرَة).^[Taiseer p.50, footnote 1; Tashil p.58, note.]
 
-**The six self-evident (بَدِيهِيّ) premises**
+**The six self-evident (بَدِيهِيّ) premises.**^[Taiseer p.48-49; Tashil p.55-57; Tamreen p.62.]
 - **أَوَّلِيَّات:** accepted as soon as subject and predicate are understood, with no proof needed. Example: the whole is greater than its part.
 - **فِطْرِيَّات:** the proof is never absent from the mind once the proposition is conceived. Example: four is even, because it divides into two equal halves; three is odd.
-- **حَدْسِيَّات:** the mind moves quickly to the proof, in one instant, without joining premises. Taiseer's example: a learned mufti says at once that three buckets must be drawn when a rat falls into a well.
-- **مُشَاهَدَات:** known through the outer or inner senses. Examples: the sun is bright (sight); I am thirsty or hungry (inner sense).
-- **تَجْرِيبِيَّات:** known after repeated observation. Example: violet flower (گُلِ بَنَفْشَہ) helps colds.
+- **حَدْسِيَّات:** the mind moves to the proof in one instant, without joining premises. Taiseer's example: a learned mufti is asked how many buckets must be drawn from a well in which a rat has fallen, and replies at once that three must be drawn.
+- **مُشَاهَدَات:** known through the outer or inner senses. Examples: the sun is bright (sight); one feels hunger or thirst (inner sense).
+- **تَجْرِيبِيَّات:** known after repeated observation. Example: the violet flower (گُلِ بَنَفْشَة) helps colds.
 - **مُتَوَاتِرَات:** known from reports by so many people that their agreement on a falsehood is impossible. Example: Muhammad (peace be upon him) is the last prophet.
 
 ## Worked examples
-1. "Trade yields profit; profitable things should be chosen; so trade should be chosen." Premises strongly probable: **خِطَابِيّ**.
-2. "Nadeem is a pearl; every pearl is shiny." Imaginative: **شِعْرِيّ**.
-3. "This is fire; every fire is hot." Certain: **بُرْهَانِيّ**.
-4. "Four is even": **فِطْرِيَّات**. "An elephant is bigger than an ant": **أَوَّلِيَّات/observed** (see Common confusions). "I am hungry": **مُشَاهَدَات** (inner sense).
-5. "Seeing a picture of a lion, one says: this is a lion; every lion roars; so this roars." Middle term used in two senses: **سَفْسَطِيّ**.
+1. "This is fire; every fire is hot." The premises are certain: **بُرْهَانِيّ**.^[Tamreen p.63, exercise E1 (no answer printed; the label follows the definition on p.60).]
+2. "Trade yields profit; profitable things should be chosen; so trade should be chosen." The premises are strongly probable: **خِطَابِيّ**.^[Tamreen p.63, exercise E5 (no answer printed; the label follows the definition on p.61 and the farming example).]
+3. "Nadeem is a pearl; every pearl is shiny." The first premise is imaginative: **شِعْرِيّ**.^[Tamreen p.63, exercise E7 (no answer printed; the label follows the Zayd-is-a-moon example on p.61).]
+4. "Four is even": **فِطْرِيَّات**.^[Tamreen p.62; Tamreen p.64, exercise F3.] "I am hungry": **مُشَاهَدَات** (inner sense).^[Taiseer p.49; Tashil p.56.]
+5. Seeing a picture of a lion, one says: "this is a lion; every lion roars; so this roars." The middle term is used in two senses: **سَفْسَطِيّ**.^[Tamreen p.63, exercise E10 (no answer printed; the label follows the picture-of-a-horse example in Taiseer p.50 and Tashil p.58).]
 
 ## Common confusions
-- **Form vs matter.** The same form (first figure) can carry any of the five matters; certainty depends on matter.
-- **The sources give different examples for the same type.** حَدْسِيَّات: Taiseer uses the mufti and the rat in the well; Tashil uses the grammarian's judgment that Zayd in "Zayd came" is nominative because he is the agent; Tamreen uses a grammar expert saying that "مَسَاجِد" is a broken plural of a plural. مُتَوَاتِرَات: Taiseer uses "Calcutta is a big city", Tashil uses the finality of prophethood and "Karachi is a large city", and Tamreen uses the Qurʾān being the word of Allah. These are all the same type; the types, not the examples, are the definitions.
-- **فِطْرِيَّات wording.** Taiseer: the evidence never leaves the mind. Tashil: accepted only with proof, but the proof comes to mind along with the proposition. They agree in substance.
-- **Tamreen Exercise F** items such as "an elephant is bigger than an ant" are not classified in the digests, so the أَوَّلِيَّات label for them is a reasonable reading, not a quoted answer.
+- **Form vs matter.** The same form (for example the first figure) can carry any of the five matters; certainty depends on the matter.^[Taiseer p.47-48; Tashil p.55.]
+- **The sources give different examples for the same type.** For حَدْسِيَّات, Taiseer uses the mufti and the rat in the well, Tashil uses the grammarians' verdict that Zayd in "Zayd came" is nominative because he is the agent, and Tamreen uses a grammar expert saying that مَسَاجِد is a plural of a plural. For مُتَوَاتِرَات, Taiseer uses "Calcutta is a big city", Tashil uses the finality of prophethood and "Karachi is a large city", and Tamreen uses the Qurʾān being the word of Allah. The types, not the examples, are the definitions.^[Taiseer p.49; Tashil p.56-57; Tamreen p.62.]
+- **فِطْرِيَّات wording.** Taiseer says the evidence never leaves the mind; Tashil says the proposition is accepted with a proof, but the proof comes to mind along with it. They agree in substance.^[Taiseer p.48; Tashil p.55.]
+- **Observed truths have two sub-kinds.** What is known through the outer senses (the sun is bright) is called حِسِّيَّات, and what is known through the inner senses (I am thirsty) is called وِجْدَانِيَّات.^[Tashil p.56, footnotes 4-7.]
 
 ## Check yourself
 :::question
 What is the matter of a قِيَاس, and what is its form?
 
-Matter: the meanings and content of the premises. Form: the shape from arranging the premises and joining the middle term.
+Matter: the meanings and content of the premises. Form: the shape from arranging the premises and joining the middle term.^[Taiseer p.47; Tashil p.55.]
 :::
 
 :::question
 Which of the five arts is built on strong probability, and which only on imagination?
 
-خِطَابِيّ is built on strong probability; شِعْرِيّ on imagination.
+خِطَابِيّ is built on strong probability; شِعْرِيّ on imagination.^[Taiseer p.50; Tashil p.57.]
 :::
 
 ## Sources
-- Taiseer: pp. 47-51 scan (Lesson 10; six premises on pp. 48-49; remaining arts on p. 50).
-- Tashil: pp. 55-58 scan (printed 53-56) and pp. 56-57 (inner and outer senses footnote).
-- Tamreen: pp. 60-62 (Lessons 36-38); Exercises E and F, pp. 63-64.
+- Taiseer p.47-51 (Lesson 10; the six premises on p.48-49; the remaining arts on p.50).
+- Tashil p.55-58 (scan page numbers; printed 53-56) and p.56 (footnote on outer and inner senses).
+- Tamreen p.60-62 (Lessons 36-38); exercises E and F on p.63-64.

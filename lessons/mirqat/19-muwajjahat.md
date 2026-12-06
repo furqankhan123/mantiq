@@ -16,15 +16,15 @@
 | لَا ضَرُورَة ذَاتِيَّة | lā ḍarūrah dhātiyyah | not necessary in respect of the essence |
 
 ## Explanation
-Taysir has no lesson on this topic, so we recap from lessons 17 and 18. A categorical has a subject, a predicate and a relation that is affirmed or denied. Lesson 18 showed that the relation is judged as outside, mental or real. Now the matn (Mir p.52) adds that every such relation holds in some way: it is necessary, impossible or possible. When the proposition states that way, it is called مُوَجَّهَة (or رُبَاعِيَّة, since the modality is the fourth part). The word that states it is the جِهَة. A proposition with no stated modality is مُطْلَقَة الْجِهَة (Notes 26).
+Taysir has no lesson on this topic, so we recap from lessons 17 and 18. A categorical has a subject, a predicate and a relation that is affirmed or denied, and lesson 18 showed that the relation is judged as outside, mental or real. The matn now adds that every such relation holds in some way: it is necessary, impossible or possible.^[Mir p.52, ḥāshiyah 4; Notes p.81-82.] A proposition that states its modality is called مُوَجَّهَة, or رُبَاعِيَّة because the modality is a fourth part.^[Mir p.52-53, ḥāshiyah 1.] The word that states the modality is the جِهَة; a proposition with none is مُطْلَقَة الْجِهَة.^[Notes p.81.]
 
-The matn counts fifteen: eight simple (بَسَائِط) and seven compound (مُرَكَّبَات). A simple one judges only affirmation or only negation. A compound is made of both, and is named affirmative or negative by its first part (Mir p.56).
+The matter and the modality can be told apart. The matter is the modality actually fixed in reality; the modality is the phrase that expresses it in speech. If the phrase matches the matter, the proposition is true; otherwise it is false. The ancients held that the matter is the modality only of the affirmative relation, a point left to the longer works.^[Mir p.52, ḥāshiyah 4, continued at Mir p.53, ḥāshiyah 1.]
 
-The matter and the modality can be told apart. The matter is the modality actually fixed in reality (necessary, impossible or possible). The modality is the phrase that the speaker adds. If the phrase matches the matter, the proposition is true; otherwise it is false (Mir p.52, ḥāshiyah 4, continued on p.53). The ancients held that the matter is the modality only of the affirmative relation, a point left to the longer works.
+The matn counts fifteen: eight simple and seven compound.^[Mir p.53.] A simple one judges only affirmation or only negation; a compound is made of both, and is named affirmative or negative by its first part.^[Mir p.53, ḥāshiyah 4; Mir p.56.]
 
-**The eight simple ones.** They differ in how long the judgement holds. Two use necessity or permanence "as long as the subject's essence exists": the necessary (ضَرُورِيَّة مُطْلَقَة) and the permanent (دَائِمَة مُطْلَقَة). Two hold "as long as the subject is described by its title-attribute": the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence). Two are bound to time: the time-bound (وَقْتِيَّة مُطْلَقَة) at a fixed time, and the scattered (مُنْتَشِرَة مُطْلَقَة) at an unspecified time. The last two are the actual (مُطْلَقَة عَامَّة, one of the three times) and the general possible (مُمْكِنَة عَامَّة, which lifts the necessity of the opposite side).
+**The eight simple ones** differ in how long the judgement holds. Two hold as long as the subject's essence exists: the absolute necessary (ضَرُورِيَّة مُطْلَقَة) and the absolute permanent (دَائِمَة مُطْلَقَة).^[Mir p.53.] Two hold as long as the subject is described by its title-attribute: the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence).^[Mir p.54.] Two are tied to time: the time-bound absolute (وَقْتِيَّة مُطْلَقَة) at a specific time, and the scattered absolute (مُنْتَشِرَة مُطْلَقَة) at an unspecified time.^[Mir p.54-55.] The last two are the general absolute (مُطْلَقَة عَامَّة), the actual occurrence of the relation at one of the three times, and the general possible (مُمْكِنَة عَامَّة), which denies the necessity of the opposite side.^[Mir p.55.]
 
-**The seven compound ones.** Six are one of the simple ones plus a restriction. "لَا دَائِمًا" restricts the مَشْرُوطَة العامة, عُرْفِيَّة, وَقْتِيَّة, مُنْتَشِرَة and the actual one, and "لَا بِالضَّرُورَة" restricts the actual one in the other existential form. The last, مُمْكِنَة خَاصَّة, lifts necessity from both sides.
+**The seven compound ones.** Five of them are a simple one restricted by "لَا دَائِمًا" (not permanent in respect of the essence): the special conditioned, the special customary, the existential non-permanent, the time-bound and the scattered. The existential non-necessary is the general absolute restricted by "لَا بِالضَّرُورَة". The last, مُمْكِنَة خَاصَّة, lifts necessity from both existence and non-existence.^[Mir p.55-58.] "لَا دَائِمًا" is a sign of a general absolute, and "لَا بِالضَّرُورَة" a sign of a general possible.^[Mir p.58.]
 
 ## Diagram
 **The eight simple ones**
@@ -40,6 +40,8 @@ The matter and the modality can be told apart. The matter is the modality actual
 | 7 | مُطْلَقَة عَامَّة | actual existence, in one of the three times | كُلّ إِنْسَان ضَاحِك بِالْفِعْل |
 | 8 | مُمْكِنَة عَامَّة | necessity of the opposite side is denied | كُلّ نَار حَارَّة بِالْإِمْكَان الْعَامّ |
 
+^[Examples: Mir p.53-55.]
+
 **The seven compound ones**
 
 | # | Name | Built from |
@@ -52,24 +54,26 @@ The matter and the modality can be told apart. The matter is the modality actual
 | 6 | مُنْتَشِرَة | مُنْتَشِرَة مُطْلَقَة + لَا دَائِمًا |
 | 7 | مُمْكِنَة خَاصَّة | necessity lifted from both sides (existence and non-existence) |
 
+^[Mir p.55-58.]
+
 ## Worked examples
-1. "الْإِنْسَان حَيَوَان بِالضَّرُورَة": ضَرُورِيَّة مُطْلَقَة, simple, affirmative.
-2. "لَا شَيْء مِنَ النَّائِم بِمُسْتَيْقِظ بِالدَّوَام مَا دَامَ نَائِمًا": عُرْفِيَّة عَامَّة, negative (the Mir example).
-3. "كُلّ إِنْسَان ضَاحِك بِالْفِعْل لَا دَائِمًا": وُجُودِيَّة لَادَائِمَة, compound; it says "every man laughs actually" and "no man laughs actually" at once.
-4. "كُلّ إِنْسَان كَاتِب بِالْإِمْكَان الْخَاصّ": مُمْكِنَة خَاصَّة: writing is neither necessary nor impossible for man.
-5. "كُلّ حَيَوَان مُتَنَفِّس بِالضَّرُورَة وَقْتًا مَا": مُنْتَشِرَة مُطْلَقَة.
+1. "الْإِنْسَان حَيَوَان بِالضَّرُورَة": ضَرُورِيَّة مُطْلَقَة, simple, affirmative.^[Mir p.53.]
+2. "لَا شَيْء مِنَ النَّائِم بِمُسْتَيْقِظ بِالدَّوَام مَا دَامَ نَائِمًا": عُرْفِيَّة عَامَّة, negative.^[Mir p.54.]
+3. "كُلّ إِنْسَان ضَاحِك بِالْفِعْل لَا دَائِمًا": وُجُودِيَّة لَادَائِمَة, compound; it amounts to "every man laughs actually" and "no man laughs actually" together.^[Mir p.57-58.]
+4. "كُلّ إِنْسَان ضَاحِك بِالْإِمْكَان الْخَاصّ": مُمْكِنَة خَاصَّة, which lifts necessity from both sides.^[Mir p.58.]
+5. "كُلّ حَيَوَان مُتَنَفِّس بِالضَّرُورَة وَقْتًا مَا": مُنْتَشِرَة مُطْلَقَة.^[Mir p.55.]
 
 ## Common confusions
-- مَشْرُوطَة عَامَّة versus ضَرُورِيَّة: the first is necessity only while the subject has its attribute (writing); the second is necessity while the essence exists.
-- "لَا دَائِمًا" in a compound does not mean "never": it means the affirmation is not permanent, so the negation holds at some time.
-- A compound is called affirmative or negative by its first part alone.
-- Fifteen is a count used here, not the only possible count. The ḥāshiyah says the customary list is thirteen.
+- مَشْرُوطَة عَامَّة versus ضَرُورِيَّة: the first is necessity only while the subject has its attribute (writing); the second is necessity while the essence exists.^[Mir p.54, ḥāshiyah 3.]
+- "لَا دَائِمًا" in a compound does not mean "never": it means the affirmation is not realized at all times, so the negation is realized in some sense.^[Mir p.56, ḥāshiyah 3.]
+- A compound is called affirmative or negative by its first part alone.^[Mir p.56.]
+- Fifteen is the author's count. The customary list is thirteen.^[Mir p.53, ḥāshiyah 2.]
 
 ## From the ḥāshiyah
-- **Necessity versus permanence.** Every necessary proposition is permanent, but not the other way round. They stand as general to specific, so necessity is the narrower (Mir p.53, ḥāshiyah 5).
-- **Dhāt versus waṣf ʿunwānī.** The title-attribute is the concept of the subject. It may be the essence itself (for a species, "كُلّ إِنْسَان"), part of it (for a genus or differentia, "كُلّ حَيَوَان") or outside it (for a proprium or common accident, "كُلّ ضَاحِك") (Mir p.54, ḥāshiyah 2).
-- **Why "not permanent in respect of the essence"?** The conditioned proposition is necessity under the attribute, and necessity under the attribute is already permanence under the attribute, which cannot be restricted again by non-permanence under the same attribute. So the restriction is by the essence (Mir p.56, ḥāshiyah 2).
-- **Thirteen or fifteen?** The customary list is thirteen (six simple, seven compound). The author adds the time-bound absolute and the scattered absolute to reach fifteen (Mir p.53, ḥāshiyah 1).
+- **Necessity versus permanence.** Every necessary proposition is permanent, but not the other way round. They stand as general to specific, so necessity is the narrower.^[Mir p.53, ḥāshiyah 6.]
+- **الذَّات versus الْوَصْف الْعُنْوَانِيّ.** The title-attribute is the concept of the subject. It may be the essence itself (for a species, "كُلّ إِنْسَان حَيَوَان"), part of it (for a genus or differentia, "كُلّ حَيَوَان حَسَّاس") or outside it (for a proprium or common accident, "كُلّ ضَاحِك").^[Mir p.54, ḥāshiyah 2.]
+- **Why "not permanent in respect of the essence"?** The conditioned proposition is necessity under the attribute, and necessity under the attribute is already permanence under the attribute, which cannot be restricted again by non-permanence under the same attribute. So the restriction is by the essence.^[Mir p.56, ḥāshiyah 2.]
+- **Thirteen or fifteen?** The customary list is thirteen (six simple, seven compound). The author adds the time-bound absolute and the scattered absolute to reach fifteen.^[Mir p.53, ḥāshiyah 2.]
 
 ## Check yourself
 :::question
@@ -85,4 +89,6 @@ Adding the restriction "لَا دَائِمًا" (not permanent in respect of th
 :::
 
 ## Sources
-Notes pp. 81-88 (ch. 26). Mir scan pp. 53-57 (the matn on the mumkinah khāṣṣah ends at the top of p. 58). Builds on: Taysir has no lesson on muwajjahāt, so this recaps lessons 17-18.
+- Notes p.81-88 (ch. 26: the four modalities, the eight simple and seven compound modal propositions)
+- Mir p.52-58 (matn and ḥāshiyah on the modal propositions; the matn on the special possible ends at the top of p.58)
+- Builds on: Taysir has no lesson on modal propositions, so this recaps lessons 17-18.

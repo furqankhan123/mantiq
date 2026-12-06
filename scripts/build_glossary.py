@@ -2,6 +2,7 @@
 import json, pathlib, re, sys
 sys.stdout.reconfigure(encoding="utf-8")
 root = pathlib.Path(__file__).resolve().parent.parent
+FN = re.compile(r"\^\[(?:[^\[\]]|\[[^\]]*\])*\]")  # footnotes are not part of the gloss
 g = {}
 conflicts = []
 for lf in sorted((root / "lessons").glob("*/*.md"), key=lambda p: (p.parent.name != "taysir", str(p))):
@@ -9,7 +10,7 @@ for lf in sorted((root / "lessons").glob("*/*.md"), key=lambda p: (p.parent.name
     for line in lf.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "): inside = line.strip() == "## Key terms"; continue
         if not inside or not line.startswith("|"): continue
-        c = [x.strip() for x in line.strip().strip("|").split("|")]
+        c = [x.strip() for x in FN.sub("", line).strip().strip("|").split("|")]
         if len(c) < 3 or c[0] in ("Arabic",) or set(c[0]) <= set("-: "): continue
         if c[0] in g and g[c[0]]["meaning"] != c[2]:
             conflicts.append((c[0], g[c[0]]["lesson"], g[c[0]]["meaning"], lf.parent.name + "/" + lf.stem, c[2]))

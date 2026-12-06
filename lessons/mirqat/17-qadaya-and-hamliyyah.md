@@ -5,28 +5,28 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| قَضِيَّة | qaḍiyyah | proposition: a statement that admits truth or falsity |
-| قَضِيَّة حَمْلِيَّة | qaḍiyyah ḥamliyyah | categorical proposition |
-| قَضِيَّة شَرْطِيَّة | qaḍiyyah sharṭiyyah | conditional proposition |
-| مُوجِبَة / سَالِبَة | mūjibah / sālibah | affirmative / negative |
-| مَوْضُوع (مَحْكُوم عَلَيْهِ) | mawḍūʿ (maḥkūm ʿalayh) | subject (what is judged upon) |
-| مَحْمُول (مَحْكُوم بِهِ) | maḥmūl (maḥkūm bihi) | predicate (what is judged with) |
-| رَابِطَة | rābiṭah | copula (the word showing the relation between subject and predicate) |
-| مُقَدَّم / تَالِي | muqaddam / tālī | antecedent / consequent |
-| مَخْصُوصَة / شَخْصِيَّة | makhṣūṣah / shakhṣiyyah | specific (personal) proposition |
-| طَبْعِيَّة | ṭabʿiyyah | natural proposition |
-| مَحْصُورَة | maḥṣūrah | quantified proposition |
-| مُهْمَلَة | muhmalah | unquantified proposition |
-| سُور | sūr | quantifier: the word stating the quantity of the individuals |
+| قَضِيَّة | qaḍiyyah | proposition: a statement that admits truth or falsity^[Mir p.45, matn; Notes p.71.] |
+| قَضِيَّة حَمْلِيَّة | qaḍiyyah ḥamliyyah | categorical proposition^[Mir p.45, matn.] |
+| قَضِيَّة شَرْطِيَّة | qaḍiyyah sharṭiyyah | conditional proposition^[Mir p.45, matn.] |
+| مُوجِبَة / سَالِبَة | mūjibah / sālibah | affirmative / negative^[Mir p.46, matn.] |
+| مَوْضُوع (مَحْكُوم عَلَيْهِ) | mawḍūʿ (maḥkūm ʿalayh) | subject (what is judged upon)^[Mir p.46, matn.] |
+| مَحْمُول (مَحْكُوم بِهِ) | maḥmūl (maḥkūm bihi) | predicate (what is judged with)^[Mir p.46, matn.] |
+| رَابِطَة | rābiṭah | copula (the word showing the relation between subject and predicate)^[Mir p.46, matn.] |
+| مُقَدَّم / تَالِي | muqaddam / tālī | antecedent / consequent^[Mir p.47, matn.] |
+| مَخْصُوصَة / شَخْصِيَّة | makhṣūṣah / shakhṣiyyah | specific (personal) proposition^[Mir p.47, matn.] |
+| طَبْعِيَّة | ṭabʿiyyah | natural proposition^[Mir p.47, matn.] |
+| مَحْصُورَة | maḥṣūrah | quantified proposition^[Mir p.48, matn.] |
+| مُهْمَلَة | muhmalah | unquantified proposition^[Mir p.48, matn.] |
+| سُور | sūr | quantifier: the word stating the quantity of the individuals^[Mir p.48, matn.] |
 
 ## Explanation
-[Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) introduced the proposition and its quantified forms. The matn here (Mir p.45) opens Part 2 on the ḥujjah: a ḥujjah is made of qaḍāyā, so their kinds shape the result. A قَضِيَّة is a statement that admits truth or falsity, or, in the second wording, one of which the speaker can be called truthful or lying. The first wording makes truth an attribute of the proposition, the second of the speaker.
+[Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) introduced the proposition and its quantified forms. The matn here opens Part 2 on the ḥujjah: a ḥujjah is made of qaḍāyā, so their kinds shape the result.^[Mir p.45, matn and ḥāshiyah 1; Notes p.71.] A قَضِيَّة is a statement that admits truth or falsity, or, in the second wording, one of which the speaker can be called truthful or lying. The first wording makes truth an attribute of the proposition, the second of the speaker.^[Mir p.45, matn and ḥāshiyah 3.]
 
-The two kinds are told apart by how they dissolve. A **حَمْلِيَّة** judges that something is affirmed of another or denied of it ("زَيْد قَائِم", "زَيْد لَيْسَ بِقَائِم"). It cannot be split into two propositions, only into two simple terms (Notes 23). A **شَرْطِيَّة** can be split into two propositions: "إِنْ كَانَتِ الشَّمْس طَالِعَة فَالنَّهَار مَوْجُود" yields "الشَّمْس طَالِعَة" and "النَّهَار مَوْجُود" once the particles are removed. The categorical has three parts: مَوْضُوع, مَحْمُول and رَابِطَة (the "هُوَ" in "زَيْد هُوَ قَائِم", which may be dropped in speech but not in meaning). The conditional has three too: the first part is the مُقَدَّم, the second the تَالِي, and the judgement between them is the رَابِطَة (Notes 24.2).
+The two kinds are told apart by how they dissolve. A **حَمْلِيَّة** judges that something is affirmed of another or denied of it ("زَيْد قَائِم", "زَيْد لَيْسَ بِقَائِم"). It does not resolve into two propositions, only into two simple terms, or into a simple term and a proposition ("زَيْد أَبُوهُ قَائِم").^[Mir p.45-46, matn; Notes p.71-72.] A **شَرْطِيَّة** can be split into two propositions: "إِنْ كَانَتِ الشَّمْس طَالِعَة فَالنَّهَار مَوْجُود" yields "الشَّمْس طَالِعَة" and "النَّهَار مَوْجُود" once the particles are removed.^[Mir p.45, matn.] The categorical is affirmative or negative, and has three parts: مَوْضُوع, مَحْمُول and رَابِطَة (the "هُوَ" in "زَيْد هُوَ قَائِم", which may be dropped in speech but not in meaning).^[Mir p.46-47, matn; Notes p.72-73.] The conditional has three too: the first part is the مُقَدَّم, the second the تَالِي, and the judgement between them is the رَابِطَة.^[Mir p.47, matn; Notes p.73-74.]
 
-By the state of the subject there are four kinds (Notes 24.3). If the subject is a specific individual, the proposition is مَخْصُوصَة or شَخْصِيَّة. If the subject is a universal and the judgement falls on the nature itself ("الْإِنْسَان نَوْع"), it is طَبْعِيَّة. If it falls on the individuals and states how many, it is مَحْصُورَة. If it falls on the individuals but states no quantity ("الْإِنْسَان فِي خُسْر"), it is مُهْمَلَة.
+By the state of the subject there are four kinds. If the subject is a specific individual, the proposition is مَخْصُوصَة or شَخْصِيَّة ("زَيْد قَائِم"). If the subject is a universal and the judgement falls on the nature itself ("الْإِنْسَان نَوْع", "الْحَيَوَان جِنْس"), it is طَبْعِيَّة. If it falls on the individuals and states how many, it is مَحْصُورَة. If it falls on the individuals but states no quantity ("الْإِنْسَان فِي خُسْر"), it is مُهْمَلَة.^[Mir p.47-48, matn; Notes p.74-75.]
 
-The maḥṣūrāt are four: مُوجِبَة كُلِّيَّة, مُوجِبَة جُزْئِيَّة, سَالِبَة كُلِّيَّة, سَالِبَة جُزْئِيَّة. The word that gives the quantity is the سُور, from "سُور الْبَلَد" (the city wall), because it encloses the individuals. The Notes' table (24.4.5.1) lists the quantifiers:
+The maḥṣūrāt are four: مُوجِبَة كُلِّيَّة, مُوجِبَة جُزْئِيَّة, سَالِبَة كُلِّيَّة, سَالِبَة جُزْئِيَّة. The word that gives the quantity is the سُور, from "سُور الْبَلَد" (the city wall), because it encloses the individuals.^[Mir p.48, matn and ḥāshiyah 4; Notes p.76.] The quantifiers are:^[Mir p.48-49, matn; Notes p.76.]
 
 | Proposition | Quantifier |
 |---|---|
@@ -48,37 +48,40 @@ HS --> K3["maḥṣūrah — مَحْصُورَة — 4 kinds"]
 HS --> K4["muhmalah — مُهْمَلَة"]
 S --> SP["muttaṣilah / munfaṣilah — مُتَّصِلَة / مُنْفَصِلَة"]
 ```
+^[Mir p.45-48, matn; Notes p.71-75.]
 
 ## Worked examples
-1. "زَيْد هُوَ قَائِم": مَوْضُوع زَيْد, مَحْمُول قَائِم, رَابِطَة هُوَ.
-2. "الْحَيَوَان جِنْس": طَبْعِيَّة, since the judgement is on the nature.
-3. "كُلّ إِنْسَان حَيَوَان": مَحْصُورَة, مُوجِبَة كُلِّيَّة; "بَعْض الْحَيَوَان أَسْوَد": مُوجِبَة جُزْئِيَّة.
-4. "لَا شَيْء مِنَ الزِّنْجِيّ بِأَبْيَض" (the matn's example; its quantifier passage uses "لَا شَيْء مِنَ الْغُرَاب بِأَبْيَض"): سَالِبَة كُلِّيَّة.
-5. "الْإِنْسَان فِي خُسْر": مُهْمَلَة, since no quantity is stated.
+1. "زَيْد هُوَ قَائِم": مَوْضُوع زَيْد, مَحْمُول قَائِم, رَابِطَة هُوَ.^[Mir p.47, matn; Notes p.73.]
+2. "الْحَيَوَان جِنْس": طَبْعِيَّة, since the judgement is on the nature.^[Mir p.47, matn.]
+3. "كُلّ إِنْسَان حَيَوَان": مَحْصُورَة, مُوجِبَة كُلِّيَّة; "بَعْض الْحَيَوَان أَسْوَد": مُوجِبَة جُزْئِيَّة.^[Mir p.48, matn.]
+4. "لَا شَيْء مِنَ الزِّنْجِيّ بِأَبْيَض": سَالِبَة كُلِّيَّة; "بَعْض الْإِنْسَان لَيْسَ بِأَسْوَد": سَالِبَة جُزْئِيَّة.^[Mir p.48, matn. The quantifier passage on the same page uses "لَا شَيْء مِنَ الْغُرَاب بِأَبْيَض".]
+5. "الْإِنْسَان فِي خُسْر": مُهْمَلَة, since no quantity is stated.^[Mir p.48, matn.]
 
 ## Common confusions
-- "زَيْد، أَبُوهُ قَائِم" is still a categorical: it dissolves into a simple term and a proposition, not into two propositions.
-- ṭabʿiyyah and maḥṣūrah both have a universal subject, but the judgement falls on the nature in the first and on the individuals in the second.
-- The sūr belongs to the proposition, not to the subject: "كُلّ" in "كُلّ إِنْسَان حَيَوَان" is not part of the concept إِنْسَان.
+- "زَيْد أَبُوهُ قَائِم" is still a categorical: it dissolves into a simple term and a proposition, not into two propositions.^[Mir p.46, matn.]
+- طَبْعِيَّة and مُهْمَلَة both have a universal subject, but the judgement falls on the nature in the first and on the individuals, with the quantity left unstated, in the second.^[Mir p.47-48, matn and ḥāshiyah 6; Notes p.74-75.]
+- "لَيْسَ كُلّ" is not listed by the matn among the quantifiers of the particular negative, though it serves as one.^[Mir p.49, ḥāshiyah 2.]
 
 ## From the ḥāshiyah
-- **An objection to the definition of ḥamliyyah.** "الْحَيَوَان النَّاطِق يَنْتَقِل" and "زَيْد عَالِم" look like categoricals whose sides are not single words. Reply: "simple" means simple in act or in potency, expressible in one word at least as "هَذَا ذَاك" (Mir p.46, ḥāshiyah 1).
-- **Why "هُوَ" is the copula.** Arabic has no word for a non-temporal copula, unlike Persian "ast" or Greek "estin", so the logicians borrowed "هُوَ" metaphorically. A copula in the form of a verb, like "كَانَ", is temporal (Mir p.46, ḥāshiyah 5, continued on p.47).
-- **Why the natural proposition is neither universal nor particular.** The judgement falls on the nature itself and not on individuals, so it cannot be true as a kulliyyah or a juzʾiyyah (Mir p.47, ḥāshiyah 5).
-- **What is the muhmalah?** For the later scholars it is tied to the particular. The ancients' muhmalah is a separate question (Mir p.48, ḥāshiyah 2).
+- **An objection to the definition of ḥamliyyah.** "الْحَيَوَان النَّاطِق يَنْتَقِل" and "زَيْد عَالِم" look like categoricals whose sides are not single words. Reply: "simple" means simple in act or in potency, expressible in one word at least as "هَذَا ذَاك".^[Mir p.46, ḥāshiyah 1.]
+- **Why "هُوَ" is the copula.** Arabic has no word for a non-temporal copula, unlike Persian "ast" or Greek "estin", so the logicians borrowed "هُوَ" metaphorically. A copula in the form of a verb, like "كَانَ", is temporal.^[Mir p.46, ḥāshiyah 5, continued on p.47, ḥāshiyah 1.]
+- **Why the natural proposition is neither universal nor particular.** The judgement falls on the nature itself and not on individuals, so it cannot be true as a kulliyyah or a juzʾiyyah.^[Mir p.47, ḥāshiyah 6.]
+- **What is the muhmalah?** For the later scholars it goes with the particular. The ancients' muhmalah is a separate question.^[Mir p.48, ḥāshiyah 2.]
 
 ## Check yourself
 :::question
-Name the kind by subject: (a) "الْإِنْسَان نَوْع", (b) "كُلّ طَالِب مُجْتَهِد", (c) "الْإِنْسَان فِي خُسْر".
+Name the kind by subject: (a) "الْإِنْسَان نَوْع", (b) "كُلّ إِنْسَان حَيَوَان", (c) "الْإِنْسَان فِي خُسْر".
 
-(a) طَبْعِيَّة, (b) مَحْصُورَة (مُوجِبَة كُلِّيَّة), (c) مُهْمَلَة.
+(a) طَبْعِيَّة, (b) مَحْصُورَة (مُوجِبَة كُلِّيَّة), (c) مُهْمَلَة.^[Mir p.47-48, matn.]
 :::
 
 :::question
-Why is "زَيْد، أَبُوهُ قَائِم" a حَمْلِيَّة?
+Why is "زَيْد أَبُوهُ قَائِم" a حَمْلِيَّة?
 
-Because it resolves into a simple term (زَيْد) and a proposition (أَبُوهُ قَائِم), not into two propositions.
+Because it resolves into a simple term (زَيْد) and a proposition (أَبُوهُ قَائِم), not into two propositions.^[Mir p.46, matn.]
 :::
 
 ## Sources
-Notes pp. 71-77 (ch. 23-24; sūr table p. 76-77). Mir scan pp. 45-48 (quantifiers continue on p. 49). Builds on: [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md).
+- Notes p.71-77 (ch. 23-24: the proposition, categorical and conditional, the four kinds by subject, the maḥṣūrāt and the sūr table)
+- Mir p.45-49 (matn and ḥāshiyah on the proposition, the copula, the four kinds by subject, the maḥṣūrāt and their quantifiers)
+- Builds on: [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md).

@@ -157,7 +157,7 @@
   {
    "id": "mirqat-23-qiyas-istiqra-tamthil",
    "book": "mirqat",
-   "title": "23. قِيَاس, اِسْتِقْرَاء and تَمْثِيل",
+   "title": "23. قِيَاس (syllogism), اِسْتِقْرَاء (induction) and تَمْثِيل (analogy)",
    "lesson": "lessons/mirqat/23-qiyas-istiqra-tamthil.md",
    "quiz": "quizzes/mirqat/23-qiyas-istiqra-tamthil.json"
   },
@@ -178,14 +178,14 @@
   {
    "id": "mirqat-26-burhan-five-arts",
    "book": "mirqat",
-   "title": "26. بُرْهَان, the five arts and the premises of each",
+   "title": "26. بُرْهَان (demonstration), the five arts and the premises of each",
    "lesson": "lessons/mirqat/26-burhan-five-arts.md",
    "quiz": "quizzes/mirqat/26-burhan-five-arts.json"
   },
   {
    "id": "mirqat-27-aghalit-conclusion",
    "book": "mirqat",
-   "title": "27. أَغَالِيط (errors), errors of form, and the conclusion",
+   "title": "27. أَغَالِيط (fallacies), errors of form, and the conclusion",
    "lesson": "lessons/mirqat/27-aghalit-conclusion.md",
    "quiz": "quizzes/mirqat/27-aghalit-conclusion.json"
   },
@@ -318,35 +318,35 @@
   {
    "id": "19-kinds-of-hujjah",
    "book": "taysir",
-   "title": "19. Kinds of حُجَّت: قِیَاس and its terms",
+   "title": "19. Kinds of حُجَّة: قِيَاس and its terms",
    "lesson": "lessons/taysir/19-kinds-of-hujjah.md",
    "quiz": "quizzes/taysir/19-kinds-of-hujjah.json"
   },
   {
    "id": "20-kinds-of-qiyas-figures",
    "book": "taysir",
-   "title": "20. Kinds of قِیَاس (اِسْتِثْنَائِی, اِقْتِرَانِی) and the four figures",
+   "title": "20. Kinds of قِيَاس (syllogism) (اِسْتِثْنَائِيّ, اِقْتِرَانِيّ) and the four figures",
    "lesson": "lessons/taysir/20-kinds-of-qiyas-figures.md",
    "quiz": "quizzes/taysir/20-kinds-of-qiyas-figures.json"
   },
   {
    "id": "21-istiqra-and-tamthil",
    "book": "taysir",
-   "title": "21. اِسْتِقْرَاء and تَمْثِيل",
+   "title": "21. اِسْتِقْرَاء (induction) and تَمْثِيل (analogy)",
    "lesson": "lessons/taysir/21-istiqra-and-tamthil.md",
    "quiz": "quizzes/taysir/21-istiqra-and-tamthil.json"
   },
   {
    "id": "22-dalil-lammi-and-dalil-inni",
    "book": "taysir",
-   "title": "22. دَلِيل لِمِّي and دَلِيل إِنِّي",
+   "title": "22. دَلِيل لِمِّيّ and دَلِيل إِنِّيّ",
    "lesson": "lessons/taysir/22-dalil-lammi-and-dalil-inni.md",
    "quiz": "quizzes/taysir/22-dalil-lammi-and-dalil-inni.json"
   },
   {
    "id": "23-maddah-of-qiyas",
    "book": "taysir",
-   "title": "23. مَادَّة of قِيَاس: the five arts, six certain premises",
+   "title": "23. مَادَّة (matter) of قِيَاس: the five arts, six certain premises",
    "lesson": "lessons/taysir/23-maddah-of-qiyas.md",
    "quiz": "quizzes/taysir/23-maddah-of-qiyas.json"
   }

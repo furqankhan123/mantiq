@@ -8,48 +8,50 @@
 | مَفْهُوم | mafhūm | concept: what comes to the mind when a word is heard |
 | كُلِّيّ | kullī | universal: a concept in which sharing is possible, so it applies to several things |
 | جُزْئِيّ | juzʾī | particular: a concept in which sharing is not possible, so it applies to one specific thing |
-| جُزْئِيَّات / أَفْرَاد | juzʾiyyāt / afrād | particulars / individuals: the things a kullī applies to |
+| جُزْئِيَّات / أَفْرَاد | juzʾiyyāt / afrād | particulars / individuals: the things a كُلِّيّ applies to |
 
 ## Explanation
-When we hear a word, a thought arises in the mind. That is its **مَفْهُوم**. Taiseer divides every مَفْهُوم into two kinds.
+When we hear a word, a thought arises in the mind. That is its **مَفْهُوم**.^[Taiseer p.16; Tashil p.20; Tamreen p.22.] Taiseer divides every مَفْهُوم into two kinds.
 
-A **كُلِّيّ** is a مَفْهُوم in which sharing is possible: it applies to more than one thing. Example: آدَمِي (man). It applies to Zayd, ʿAmr, Bakr and so on, and each of them can correctly be called آدَمِي. The things a كُلِّيّ applies to are its **جُزْئِيَّات** or **أَفْرَاد**. The أَفْرَاد of آدَمِي are Zayd, ʿAmr and Bakr. The جُزْئِيَّات of حَيَوَان (animal) are human, ox and goat.
+A **كُلِّيّ** is a مَفْهُوم in which sharing is possible: it applies to more than one thing. Example: آدَمِي (man). It applies to Zayd, ʿAmr, Bakr and so on, and it is correct to call each of them آدَمِي. The things a كُلِّيّ applies to are its **جُزْئِيَّات** or **أَفْرَاد**. The أَفْرَاد of آدَمِي are Zayd, ʿAmr and Bakr; the جُزْئِيَّات of حَيَوَان (animal) are human, goat and ox.^[Taiseer p.16; Tashil p.21 and footnote 1; Tamreen p.22.]
 
-A **جُزْئِيّ** is a مَفْهُوم in which sharing is not possible: it applies to one specific thing only. Example: Zayd, the name of one particular person. Tashil adds "this book" (Tashil p20, Tamreen p22).
+A **جُزْئِيّ** is a مَفْهُوم in which sharing is not possible: it applies to one specific thing only. Example: Zayd, the name of one particular person. Tashil and Tamreen add "this book".^[Taiseer p.16; Tashil p.20; Tamreen p.22.]
 
-Making a كُلِّيّ specific turns it into a جُزْئِيّ. Taiseer's footnote says that when a كُلِّيّ is tied to one thing (by "this", or by attaching it to a particular owner), it becomes جُزْئِيّ at that point. So "goat" is كُلِّيّ, while "this goat" and "my goat" are جُزْئِيّ. Likewise "pen" is كُلِّيّ and "my pen" is جُزْئِيّ.
+Making a كُلِّيّ specific turns it into a جُزْئِيّ. Taiseer's footnote says that when a كُلِّيّ is made specific to one thing, by adding "this" or by attaching it to a particular, it becomes جُزْئِيّ at that point.^[Taiseer p.17, footnote 1.] So "goat" is كُلِّيّ, while "my goat" is جُزْئِيّ; "pen" is كُلِّيّ and "my pen" is جُزْئِيّ.^[Taiseer p.17, exercise 7; Tamreen p.27. The books print no answer key; the classification applies the footnote's rule.]
 
-Taiseer adds a footnote on the كُلِّيّ: it may apply to things that exist or not. "A mountain of gold" is a كُلِّيّ even though nothing actually is a mountain of gold. Tashil explains the stricter textbook wording behind this: a كُلِّيّ is one whose concept does not prevent sharing; it is enough that in thought the concept could apply to many. On that basis "the sun" is also a كُلِّيّ, since many suns can be imagined even though only one exists outside the mind. Tashil's conclusion: a كُلِّيّ need not have many individuals outside the mind, but whatever has several outside individuals is necessarily a كُلِّيّ. The simple definitions in Taiseer are, in Tashil's words, given for the ease of beginners.
+Taiseer adds a footnote on the كُلِّيّ: it may apply to things that exist or not. "A mountain of gold" is a كُلِّيّ: it could apply to many things, though nothing is actually an instance.^[Taiseer p.16, footnote 3.]
+
+Tashil explains the stricter wording used in the standard logic books. The كُلِّيّ is that whose concept does not prevent sharing, and the جُزْئِيّ is that whose concept does prevent it. In short, a كُلِّيّ is a concept which in the mind applies to several things, even if outside the mind it applies to only one. On this definition "the mountain of gold" and "the sun" are both كُلِّيّ, since many gold mountains and many suns can be conceived. A جُزْئِيّ is a concept which in thought applies to no more than one thing: Zayd, whose concept "rational animal with individuation" cannot apply to many. Tashil concludes that a كُلِّيّ need not have many individuals outside the mind, but whatever has several individuals outside the mind is necessarily a كُلِّيّ. The simple definitions given first are, in Tashil's words, for the ease of beginners.^[Tashil p.20, footnote 1.]
 
 ## Worked examples
-1. Horse (گھوڑا): كُلِّيّ. It applies to every horse.
-2. Zayd's slave (Zayd کا غلام): جُزْئِيّ in the digests' reading, since it points to one particular slave. (The digests print no answer key, so treat the answer as the standard one.)
-3. This water (یہ پانی), this mosque (یہ مسجد), my pen: جُزْئِيّ (made specific).
-4. Star (ستارہ), wall (دیوار), white sheet (سفید چادر): كُلِّيّ.
-5. Sun (سورج): كُلِّيّ under the mental definition of Tashil (many suns can be conceived); "this sun" is جُزْئِيّ.
-6. Tamreen: book, mosque, pen, wall, cap are كُلِّيّ; my book, this mosque, my pen, my watch, Shahid's cap are جُزْئِيّ.
+1. Horse: كُلِّيّ. It applies to every horse.^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4. No answer key is printed.]
+2. "Zayd's slave": جُزْئِيّ, since it is attached to a particular owner and so points to one slave.^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4. No answer key is printed; derived from the footnote's rule that attaching a كُلِّيّ to a particular makes it جُزْئِيّ (Taiseer p.17, footnote 1).]
+3. "This water", "this mosque", "my pen": جُزْئِيّ (made specific).^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4; Tamreen p.27. No answer key is printed; derived from Taiseer p.17, footnote 1.]
+4. Star, wall, white sheet: كُلِّيّ.^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4. No answer key is printed.]
+5. Sun: كُلِّيّ under Tashil's definition (many suns can be conceived); "this sun" is جُزْئِيّ.^[Tashil p.20, footnote 1; "this sun" is Taiseer p.17, exercise 7, with the classification derived from Taiseer p.17, footnote 1.]
+6. Tamreen's list: book, mosque, pen, wall, cap are كُلِّيّ; my book, this mosque, my pen, my watch, Shahid's cap are جُزْئِيّ.^[Tamreen p.27, exercise on lesson 10. No answer key is printed; the classification applies the rule above.]
 
 ## Common confusions
-- A كُلِّيّ does not need many real individuals. Possibility of sharing in thought is what counts.
-- A جُزْئِيّ here is not "a part". It is the opposite of كُلِّيّ, a concept for a single thing.
-- "جُزْئِيَّات" (particulars under a كُلِّيّ) is a different idea from جُزْئِيّ (the kind of concept), though they share a root.
+- A كُلِّيّ does not need many real individuals. Whether sharing is possible in thought is what counts.
+- A جُزْئِيّ here is not "a part". It is the opposite of كُلِّيّ: a concept for a single thing.
+- "جُزْئِيَّات" (the things under a كُلِّيّ) is a different idea from جُزْئِيّ (the kind of concept), though they share a root.
 - Adding "this" or "my" changes a كُلِّيّ into a جُزْئِيّ.
 - Do not mix this with مُفْرَد/مُرَكَّب (Lesson 06), which classifies the expression, not the meaning.
 
 ## Check yourself
 :::question
-Name two جُزْئِيَّات of حَيَوَان and two أَفْرَاد of إِنْسَان.
+Name two جُزْئِيَّات of حَيَوَان and two أَفْرَاد of آدَمِي.
 
-جُزْئِيَّات of حَيَوَان: human, ox, goat. أَفْرَاد of إِنْسَان: Zayd, ʿAmr, Bakr.
+جُزْئِيَّات of حَيَوَان: human, ox, goat. أَفْرَاد of آدَمِي: Zayd, ʿAmr, Bakr.^[Taiseer p.16.]
 :::
 
 :::question
 Is "sun" كُلِّيّ or جُزْئِيّ according to Tashil's footnote, and why?
 
-كُلِّيّ. Its concept does not prevent sharing: in thought many suns can be conceived, even though only one exists outside the mind.
+كُلِّيّ. Its concept does not prevent sharing: in thought many suns can be conceived, even though only one exists outside the mind.^[Tashil p.20, footnote 1.]
 :::
 
 ## Sources
-- Taiseer p16-17 (lesson text and footnotes on p16, exercises on p17)
-- Tashil p20-21 (printed 18-19), especially footnote 1 on p20
-- Tamreen p22 (lesson), p27 (exercises)
+- Taiseer p.16-17 (lesson text and footnotes on p.16, footnote 1 and exercises on p.17)
+- Tashil p.20-21 (printed 18-19), especially footnote 1 on p.20
+- Tamreen p.22 (lesson), p.27 (exercises)

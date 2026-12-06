@@ -15,25 +15,25 @@
 | جُزْئِيّ إِضَافِيّ | juzʾī iḍāfī | relational particular: whatever is more specific and falls under something more general |
 
 ## Explanation
-[Taysir 12](../taysir/12-universal-relations.md) taught the four relations through individuals. Here is the Mirqat view of the same four, plus what the Notes put just before them: a list of standard realities used in every example. The Notes (pp53-54) give them as: جَوْهَر (substance), جِسْم (body: accepts height, breadth, depth), جِسْم نَامِي (any body that grows, a tree), حَيَوَان (a growing body that senses and moves by choice), then إِنْسَان = حَيَوَان نَاطِق, فَرَس = حَيَوَان صَاهِل, أَسَد = حَيَوَان مُفْتَرِس, حِمَار = حَيَوَان نَاهِق. These are the realities the examples draw on.
+[Taysir 12](../taysir/12-universal-relations.md) taught the four relations through individuals. Al-Mirqāt states them with the matn's own pairs. The Notes first list the standard realities used in the examples: جَوْهَر (substance), جِسْم (body: what accepts height, breadth and depth), جِسْم نَامِي (any body that grows), حَيَوَان (a growing body that senses and moves by choice), إِنْسَان = حَيَوَان نَاطِق, فَرَس = حَيَوَان صَاهِل, أَسَد = حَيَوَان مُفْتَرِس, حِمَار = حَيَوَان نَاهِق, غَنَم and بَقَر.^[Notes p.53-54.]
 
-**The four relations**, with the matn's tests:
-1. تَسَاوِي: each applies to whatever the other applies to (إِنْسَان، نَاطِق).
-2. عُمُوم وَخُصُوص مُطْلَق: one applies to whatever the other does, but not the reverse (حَيَوَان، إِنْسَان).
-3. تَبَايُن: neither applies to anything the other applies to (إِنْسَان، فَرَس).
-4. عُمُوم وَخُصُوص مِنْ وَجْه: some of each applies to some of the other (أَبْيَض، حَيَوَان): in the duck both apply, in the elephant only animal, in snow and ivory only white.
+**The four relations**, with the matn's tests: take two universals; then either each applies to whatever the other applies to, or one applies to all that the other does and not conversely, or neither applies to anything the other applies to, or some of each applies to some of the other.^[Mir p.32-33 matn; Notes p.54-55.]
+1. تَسَاوِي: each applies to whatever the other applies to (إِنْسَان, نَاطِق: every man is rational and every rational is a man).
+2. عُمُوم وَخُصُوص مُطْلَق: one applies to whatever the other does, but not the reverse (حَيَوَان, إِنْسَان: animal applies to every human, man only to some animals).
+3. تَبَايُن: neither applies to anything the other applies to (إِنْسَان, فَرَس).
+4. عُمُوم وَخُصُوص مِنْ وَجْه: some of each applies to some of the other (أَبْيَض, حَيَوَان): in the duck both apply, in the elephant only animal, in snow and ivory only white.
 
-The matn ends: "Memorize this."
+The matn ends: "Memorize this."^[Mir p.33 matn.]
 
-**Why only two universals?** The relation is stated between two كُلِّيّ. Between two particulars the only possibility is mutual exclusion, and a particular under a universal is simply more specific than it, so the four do not describe those cases.
+**Why only two universals?** The ḥāshiyah explains that the relation is considered between two universals, not particulars: two particulars can only be mutually exclusive, and a particular that belongs to a universal is absolutely more specific than it, so the four relations do not hold there.^[Mir p.32, ḥāshiyah 1.]
 
-**A use of the relations.** The word جُزْئِيّ has a second meaning: whatever is more specific and falls under something more general. Under it إِنْسَان is a particular (under حَيَوَان), and so are حَيَوَان, جِسْم نَامِي and جِسْم مُطْلَق, each under the one above. This is the جُزْئِيّ إِضَافِيّ, against the جُزْئِيّ حَقِيقِيّ of lesson 10. The relation between the two is عُمُوم وَخُصُوص مُطْلَق: they meet in Zayd, and the relational particular applies without the real one in إِنْسَان, whose application to many is not impossible. So the real particular is the more specific, and the relational particular the more general.
+**A second meaning of جُزْئِيّ.** The word جُزْئِيّ is also used for whatever is more specific and falls under something more general. In this sense إِنْسَان is a particular, since it falls under حَيَوَان; so is حَيَوَان, under الْجِسْم النَّامِي; so is الْجِسْم النَّامِي, under الْجِسْم الْمُطْلَق; and so is الْجِسْم الْمُطْلَق, under الْجَوْهَر.^[Mir p.33 matn.] This is the جُزْئِيّ إِضَافِيّ, against the جُزْئِيّ حَقِيقِيّ of lesson 10. The relation between the two is عُمُوم وَخُصُوص مُطْلَق: they meet in زَيْد, and the relational particular applies without the real one in إِنْسَان, whose application to many is not impossible.^[Mir p.33 matn.]
 
 ## Worked examples
-- إِنْسَان and نَاطِق: every human is rational and every rational is human (the matn's own pair): تَسَاوِي.
-- حَيَوَان and أَبْيَض: مِنْ وَجْه. مَادَّة الِاجْتِمَاع: the duck. مَادَّتَا الِافْتِرَاق: the elephant (animal only), snow (white only).
-- جِسْم نَامِي and حَيَوَان: every animal is a growing body, not conversely: مُطْلَق.
-- إِنْسَان and فَرَس: تَبَايُن.
+- إِنْسَان and نَاطِق: every human is rational and every rational is human: تَسَاوِي.^[Mir p.32 matn; Notes p.54.]
+- حَيَوَان and أَبْيَض: مِنْ وَجْه. مَادَّة الِاجْتِمَاع: the duck. مَادَّتَا الِافْتِرَاق: the elephant (animal only), snow and ivory (white only).^[Mir p.33 matn; Notes p.55.]
+- حَيَوَان and إِنْسَان: every human is an animal, not conversely: مُطْلَق.^[Mir p.32 matn; Notes p.54.]
+- إِنْسَان and فَرَس: تَبَايُن.^[Mir p.32 matn; Notes p.54.]
 
 ## Diagram
 <svg viewBox="0 0 760 550" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" style="max-width:760px;width:100%">
@@ -69,28 +69,30 @@ The matn ends: "Memorize this."
 </svg>
 
 ## Common confusions
-- The two instances "animal only" and "white only" in the min-wajh relation are what keep neither universal inside the other.
-- Equivalent universals can still differ in meaning; the relation is between individuals.
-- جُزْئِيّ إِضَافِيّ is called "particular" only relative to what is above it; it is not a concept that blocks sharing.
+- The two instances "animal only" and "white only" in the مِنْ وَجْه relation are what keep neither universal inside the other.^[Mir p.33 matn.]
+- جُزْئِيّ إِضَافِيّ is called "particular" only relative to what is above it; the real particular is the one whose conception blocks sharing.^[Mir p.33, ḥāshiyah 2.]
 
 ## From the ḥāshiyah
-- The relations are stated only between two universals, because particulars are not a topic of the science except by the way: a particular neither helps acquire knowledge nor is acquired by it (Mir p.32, ḥāshiyah 1).
-- The relation also holds between the negations of two universals, but the roles can flip. For the absolute pair, the contradictory of the general is the more specific: non-animal is more specific than non-human (Mir p.32, ḥāshiyah 3).
-- The pair "animal / white" yields one particular affirmative ("some animal is white") as the material of conjunction and two particular negatives as the materials of separation (Mir p.33, ḥāshiyah 1).
-- The relation between the real and relational particular is stated as absolute generality, but the ḥāshiyah adds that this holds when "falling under something more general" is not meant as falling under an essential (dhātī); if it is meant that way, the pair is min wajh (Mir p.33, ḥāshiyah 3).
+- The relations are stated only between two universals, because particulars are not a topic of the science except by the way: a particular neither helps acquire knowledge nor is acquired by it.^[Mir p.32, ḥāshiyah 1.]
+- The relation also holds between the negations of two universals, but the roles can flip. For the absolute pair, the contradictory of the general is the more specific: the contradictory of animal is more specific than the contradictory of human.^[Mir p.32, ḥāshiyah 3.]
+- The pair "animal / white" yields one particular affirmative ("some animal is white") as the material of conjunction and two particular negatives as the materials of separation.^[Mir p.33, ḥāshiyah 1.]
+- The relation between the real and relational particular is stated as absolute generality, but the ḥāshiyah adds that this holds when "falling under something more general" is meant as falling under an essential (ذَاتِيّ); if it is not meant that way, the pair is مِنْ وَجْه.^[Mir p.33, ḥāshiyah 3.]
 
 ## Check yourself
 :::question
-State the relation between فَرَس and صَاهِل, and between جِسْم and حِمَار.
+State the relation between إِنْسَان and نَاطِق, between حَيَوَان and إِنْسَان, and between أَبْيَض and حَيَوَان.
 
-فَرَس and صَاهِل: tasāwī, since the horse is حَيَوَان صَاهِل. جِسْم and حِمَار: absolute generality and specificity, with جِسْم the general.
+إِنْسَان and نَاطِق: تَسَاوِي. حَيَوَان and إِنْسَان: absolute generality and specificity, with حَيَوَان the general. أَبْيَض and حَيَوَان: generality and specificity in one respect.^[Mir p.32-33 matn; Notes p.54-55.]
 :::
 
 :::question
 Why is إِنْسَان a "relational particular" but not a "real particular"?
 
-It falls under حَيَوَان, so it is more specific than something above it; but its application to many is not impossible, so it is not a real particular.
+It falls under حَيَوَان, so it is more specific than something above it; but its application to many is not impossible, so it is not a real particular.^[Mir p.33 matn.]
 :::
 
 ## Sources
-Notes p53-55 (ch. 16-17); Mir scan p32-33 (matn and ḥāshiyah). Builds on: Taysir 12.
+- Notes p.53-55 (ch. 16-17: the standard realities, the four relations between two كُلِّيّ)
+- Mir p.32-33 (matn and ḥāshiyah on the four relations and the relational particular)
+
+Builds on: Taysir 12

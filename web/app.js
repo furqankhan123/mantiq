@@ -102,7 +102,8 @@ function fnClick(e) {
 const LSEP = /\s*،\s*/;
 function listItems(s) {
   const it = s.split(LSEP);
-  return it.length > 1 && it.every(x => x && x.split(/\s+/).length <= 3 && !/^[وف]/.test(x)) ? it : null;
+  // A multi-word item opening with وَ/فَ is a clause; a single word like فَرَس is just a term.
+  return it.length > 1 && it.every(x => { const w = x.split(/\s+/).length; return x && w <= 3 && !(w > 1 && /^[وف]/.test(x)); }) ? it : null;
 }
 // A run with unbalanced parens is two phrases joined by a paren: split it so the parens stay in the LTR text.
 function parenPieces(s) {

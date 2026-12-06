@@ -50,7 +50,7 @@
  "نَظَرِيّ": {
   "arabic": "نَظَرِيّ",
   "translit": "naẓarī",
-  "meaning": "acquired: needs definition (conception) or proof (assent)",
+  "meaning": "theoretical: needs definition (conception) or proof (assent)",
   "lesson": "02-tasawwur-tasdiq-divisions"
  },
  "تَصَوُّر بَدِيهِيّ": {
@@ -62,7 +62,7 @@
  "تَصَوُّر نَظَرِيّ": {
   "arabic": "تَصَوُّر نَظَرِيّ",
   "translit": "taṣawwur naẓarī",
-  "meaning": "acquired conception",
+  "meaning": "theoretical conception",
   "lesson": "02-tasawwur-tasdiq-divisions"
  },
  "تَصْدِيق بَدِيهِيّ": {
@@ -74,7 +74,7 @@
  "تَصْدِيق نَظَرِيّ": {
   "arabic": "تَصْدِيق نَظَرِيّ",
   "translit": "taṣdīq naẓarī",
-  "meaning": "acquired assent",
+  "meaning": "theoretical assent",
   "lesson": "02-tasawwur-tasdiq-divisions"
  },
  "تَعْرِيف": {
@@ -98,19 +98,19 @@
  "مُعَرِّف": {
   "arabic": "مُعَرِّف",
   "translit": "muʿarrif",
-  "meaning": "definer: the known conceptions that lead to an unknown conception",
+  "meaning": "definition: the known conceptions that lead to an unknown conception",
   "lesson": "03-nazar-fikr-mantiq"
  },
  "قَوْل شَارِح": {
   "arabic": "قَوْل شَارِح",
   "translit": "qawl shāriḥ",
-  "meaning": "explanatory statement (another name for the definer)",
+  "meaning": "explanatory statement (another name for the definition)",
   "lesson": "03-nazar-fikr-mantiq"
  },
  "حُجَّة": {
   "arabic": "حُجَّة",
   "translit": "ḥujjah",
-  "meaning": "argument: the known assents that lead to an unknown assent",
+  "meaning": "proof: the known assents that lead to an unknown assent",
   "lesson": "03-nazar-fikr-mantiq"
  },
  "مَنْطِق": {
@@ -134,43 +134,43 @@
  "دَلَالَة": {
   "arabic": "دَلَالَة",
   "translit": "dalālah",
-  "meaning": "indication: a thing being such that knowing it yields knowledge of another thing",
+  "meaning": "signification: a thing being such that knowing it yields knowledge of another thing",
   "lesson": "04-dalalah-wad-kinds"
  },
  "دَالّ": {
   "arabic": "دَالّ",
   "translit": "dāl",
-  "meaning": "indicator: the first thing, by which knowledge is gained",
+  "meaning": "signifier: the first thing, by which knowledge is gained",
   "lesson": "04-dalalah-wad-kinds"
  },
  "مَدْلُول": {
   "arabic": "مَدْلُول",
   "translit": "madlūl",
-  "meaning": "indicated: the second thing, which becomes known",
+  "meaning": "signified: the second thing, which becomes known",
   "lesson": "04-dalalah-wad-kinds"
  },
  "وَضْع": {
   "arabic": "وَضْع",
   "translit": "waḍʿ",
-  "meaning": "convention: fixing one thing for another so that knowing the first yields the second",
+  "meaning": "convention: setting one thing for another so that knowing the first yields the second",
   "lesson": "04-dalalah-wad-kinds"
  },
  "مَوْضُوع لَهُ": {
   "arabic": "مَوْضُوع لَهُ",
   "translit": "mawḍūʿ lahu",
-  "meaning": "that for which it was fixed (the meaning)",
+  "meaning": "the meaning a word is set for",
   "lesson": "04-dalalah-wad-kinds"
  },
  "لَفْظِيَّة": {
   "arabic": "لَفْظِيَّة",
   "translit": "lafẓiyyah",
-  "meaning": "verbal (the dāl is a word)",
+  "meaning": "verbal (the دَالّ is a word)",
   "lesson": "04-dalalah-wad-kinds"
  },
  "غَيْر لَفْظِيَّة": {
   "arabic": "غَيْر لَفْظِيَّة",
   "translit": "ghayr lafẓiyyah",
-  "meaning": "non-verbal (the dāl is not a word)",
+  "meaning": "non-verbal (the دَالّ is not a word)",
   "lesson": "04-dalalah-wad-kinds"
  },
  "وَضْعِيَّة / طَبْعِيَّة / عَقْلِيَّة": {
@@ -182,25 +182,25 @@
  "دَلَالَة لَفْظِيَّة وَضْعِيَّة": {
   "arabic": "دَلَالَة لَفْظِيَّة وَضْعِيَّة",
   "translit": "dalālah lafẓiyyah waḍʿiyyah",
-  "meaning": "verbal-conventional signification (the dāl is a word and the link is convention)",
+  "meaning": "verbal-conventional signification (the دَالّ is a word and the link is convention)",
   "lesson": "05-three-kinds-of-verbal-dalalah"
  },
  "دَلَالَة مُطَابَقِيَّة": {
   "arabic": "دَلَالَة مُطَابَقِيَّة",
   "translit": "dalālah muṭābiqiyyah",
-  "meaning": "signification by correspondence: the word signifies its whole mawḍūʿ lahu",
+  "meaning": "signification by correspondence: the word signifies its whole مَوْضُوع لَهُ",
   "lesson": "05-three-kinds-of-verbal-dalalah"
  },
  "دَلَالَة تَضَمُّنِيَّة": {
   "arabic": "دَلَالَة تَضَمُّنِيَّة",
   "translit": "dalālah taḍammuniyyah",
-  "meaning": "signification by inclusion: the word signifies a part of its mawḍūʿ lahu",
+  "meaning": "signification by inclusion: the word signifies a part of its مَوْضُوع لَهُ",
   "lesson": "05-three-kinds-of-verbal-dalalah"
  },
- "دَلَالَة الْتِزَامِيَّة": {
-  "arabic": "دَلَالَة الْتِزَامِيَّة",
+ "دَلَالَة اِلْتِزَامِيَّة": {
+  "arabic": "دَلَالَة اِلْتِزَامِيَّة",
   "translit": "dalālah iltizāmiyyah",
-  "meaning": "signification by implication: the word signifies a lāzim of its mawḍūʿ lahu",
+  "meaning": "signification by implication: the word signifies a لَازِم of its مَوْضُوع لَهُ",
   "lesson": "05-three-kinds-of-verbal-dalalah"
  },
  "لَازِم": {
@@ -260,7 +260,7 @@
  "جُزْئِيَّات / أَفْرَاد": {
   "arabic": "جُزْئِيَّات / أَفْرَاد",
   "translit": "juzʾiyyāt / afrād",
-  "meaning": "particulars / individuals: the things a kullī applies to",
+  "meaning": "particulars / individuals: the things a كُلِّيّ applies to",
   "lesson": "07-kulli-and-juzi"
  },
  "حَقِيقَة / مَاهِيَّة": {
@@ -356,7 +356,7 @@
  "جِسْم": {
   "arabic": "جِسْم",
   "translit": "jism",
-  "meaning": "body: that which accepts length, breadth and depth",
+  "meaning": "body: a substance that has length, breadth and depth",
   "lesson": "10-ma-huwa"
  },
  "جَوْهَر": {
@@ -386,7 +386,7 @@
  "فَصْل بَعِيد": {
   "arabic": "فَصْل بَعِيد",
   "translit": "faṣl baʿīd",
-  "meaning": "remote differentia: separates a reality from individuals sharing its remote genus but not from those sharing the proximate genus",
+  "meaning": "remote differentia: separates a reality from individuals sharing its remote genus",
   "lesson": "11-proximate-remote-genus-differentia"
  },
  "حَسَّاس": {
@@ -398,13 +398,13 @@
  "نَاطِق": {
   "arabic": "نَاطِق",
   "translit": "nāṭiq",
-  "meaning": "rational / speaking",
+  "meaning": "rational",
   "lesson": "11-proximate-remote-genus-differentia"
  },
  "جِنْس عَالِي / سَافِل / مُتَوَسِّط": {
   "arabic": "جِنْس عَالِي / سَافِل / مُتَوَسِّط",
   "translit": "jins ʿālī / sāfil / mutawassiṭ",
-  "meaning": "highest / lowest / intermediate genus (Tamreen p32)",
+  "meaning": "highest / lowest / intermediate genus",
   "lesson": "11-proximate-remote-genus-differentia"
  },
  "تَسَاوِي": {
@@ -488,7 +488,7 @@
  "تَصْدِيقَات": {
   "arabic": "تَصْدِيقَات",
   "translit": "taṣdīqāt",
-  "meaning": "assents (plural of taṣdīq; judgments that something is true or false)",
+  "meaning": "assents (plural of taṣdīq; judgements that something is true or false)",
   "lesson": "14-hujjah-intro"
  },
  "نَتِيجَة": {
@@ -555,6 +555,12 @@
   "arabic": "مُهْمَلَة",
   "translit": "muhmalah",
   "meaning": "unquantified proposition",
+  "lesson": "15-qadaya-hamliyyah-mahsurah"
+ },
+ "سُورَة": {
+  "arabic": "سُورَة",
+  "translit": "sūrah",
+  "meaning": "quantifier (the word stating whether the judgement covers every individual or some)",
   "lesson": "15-qadaya-hamliyyah-mahsurah"
  },
  "مُوجِبَة كُلِّيَّة، مُوجِبَة جُزْئِيَّة، سَالِبَة كُلِّيَّة، سَالِبَة جُزْئِيَّة": {
@@ -629,68 +635,68 @@
   "meaning": "contradiction: two propositions such that if one is true the other must be false, and if one is false the other must be true",
   "lesson": "17-tanaqud-eight-unities"
  },
- "نَقِیض": {
-  "arabic": "نَقِیض",
+ "نَقِيض": {
+  "arabic": "نَقِيض",
   "translit": "naqīḍ",
   "meaning": "contradictory: each of the two propositions in a tanāquḍ is the naqīḍ of the other",
   "lesson": "17-tanaqud-eight-unities"
  },
- "نَقِیضَیْن": {
-  "arabic": "نَقِیضَیْن",
+ "نَقِيضَيْن": {
+  "arabic": "نَقِيضَيْن",
   "translit": "naqīḍayn",
   "meaning": "contradictories: the two propositions taken together",
   "lesson": "17-tanaqud-eight-unities"
  },
- "وَحْدَات ثَمَانِیَہ": {
-  "arabic": "وَحْدَات ثَمَانِیَہ",
-  "translit": "waḥdāt thamāniya",
+ "وَحْدَات ثَمَانِيَة": {
+  "arabic": "وَحْدَات ثَمَانِيَة",
+  "translit": "waḥdāt thamāniyah",
   "meaning": "the eight unities: eight points on which two propositions must agree for tanāquḍ",
   "lesson": "17-tanaqud-eight-unities"
  },
- "قَضِیَّہ مَخْصُوصَہ": {
-  "arabic": "قَضِیَّہ مَخْصُوصَہ",
-  "translit": "qaḍiyya makhṣūṣa",
-  "meaning": "particular (specific) proposition: its subject is a specific individual",
+ "قَضِيَّة مَخْصُوصَة": {
+  "arabic": "قَضِيَّة مَخْصُوصَة",
+  "translit": "qaḍiyyah makhṣūṣah",
+  "meaning": "specific proposition: its subject is a specific individual",
   "lesson": "17-tanaqud-eight-unities"
  },
- "قَضِیَّہ مَحْصُورَہ": {
-  "arabic": "قَضِیَّہ مَحْصُورَہ",
-  "translit": "qaḍiyya maḥṣūra",
+ "قَضِيَّة مَحْصُورَة": {
+  "arabic": "قَضِيَّة مَحْصُورَة",
+  "translit": "qaḍiyyah maḥṣūrah",
   "meaning": "quantified proposition",
   "lesson": "17-tanaqud-eight-unities"
  },
- "مُوجِبَہ کُلِّیَّہ": {
-  "arabic": "مُوجِبَہ کُلِّیَّہ",
-  "translit": "mūjiba kulliyya",
+ "مُوجِبَة كُلِّيَّة": {
+  "arabic": "مُوجِبَة كُلِّيَّة",
+  "translit": "mūjibah kulliyyah",
   "meaning": "universal affirmative",
   "lesson": "17-tanaqud-eight-unities"
  },
- "مُوجِبَہ جُزْئِیَّہ": {
-  "arabic": "مُوجِبَہ جُزْئِیَّہ",
-  "translit": "mūjiba juzʾiyya",
+ "مُوجِبَة جُزْئِيَّة": {
+  "arabic": "مُوجِبَة جُزْئِيَّة",
+  "translit": "mūjibah juzʾiyyah",
   "meaning": "particular affirmative",
   "lesson": "17-tanaqud-eight-unities"
  },
- "سَالِبَہ کُلِّیَّہ": {
-  "arabic": "سَالِبَہ کُلِّیَّہ",
-  "translit": "sāliba kulliyya",
+ "سَالِبَة كُلِّيَّة": {
+  "arabic": "سَالِبَة كُلِّيَّة",
+  "translit": "sālibah kulliyyah",
   "meaning": "universal negative",
   "lesson": "17-tanaqud-eight-unities"
  },
- "سَالِبَہ جُزْئِیَّہ": {
-  "arabic": "سَالِبَہ جُزْئِیَّہ",
-  "translit": "sāliba juzʾiyya",
+ "سَالِبَة جُزْئِيَّة": {
+  "arabic": "سَالِبَة جُزْئِيَّة",
+  "translit": "sālibah juzʾiyyah",
   "meaning": "particular negative",
   "lesson": "17-tanaqud-eight-unities"
  },
- "عَکْس مُسْتَوِی": {
-  "arabic": "عَکْس مُسْتَوِی",
+ "عَكْس مُسْتَوِي": {
+  "arabic": "عَكْس مُسْتَوِي",
   "translit": "ʿaks mustawī",
   "meaning": "simple conversion: making the second part of a proposition the first and the first the second, keeping truth and quality",
   "lesson": "18-aks-mustawi"
  },
- "عَکْس": {
-  "arabic": "عَکْس",
+ "عَكْس": {
+  "arabic": "عَكْس",
   "translit": "ʿaks",
   "meaning": "the converse (the result of conversion)",
   "lesson": "18-aks-mustawi"
@@ -701,32 +707,26 @@
   "meaning": "truth",
   "lesson": "18-aks-mustawi"
  },
- "کَیْف": {
-  "arabic": "کَیْف",
+ "كَيْف": {
+  "arabic": "كَيْف",
   "translit": "kayf",
   "meaning": "quality: whether a proposition is affirmative or negative",
   "lesson": "18-aks-mustawi"
  },
- "مُوجِبَہ": {
-  "arabic": "مُوجِبَہ",
-  "translit": "mūjiba",
+ "مُوجِبَة": {
+  "arabic": "مُوجِبَة",
+  "translit": "mūjibah",
   "meaning": "affirmative",
   "lesson": "18-aks-mustawi"
  },
- "سَالِبَہ": {
-  "arabic": "سَالِبَہ",
-  "translit": "sāliba",
+ "سَالِبَة": {
+  "arabic": "سَالِبَة",
+  "translit": "sālibah",
   "meaning": "negative",
   "lesson": "18-aks-mustawi"
  },
- "حُجَّت": {
-  "arabic": "حُجَّت",
-  "translit": "ḥujjah",
-  "meaning": "proof (argument): known assents combined to reach an unknown assent",
-  "lesson": "19-kinds-of-hujjah"
- },
- "قِیَاس": {
-  "arabic": "قِیَاس",
+ "قِيَاس": {
+  "arabic": "قِيَاس",
   "translit": "qiyās",
   "meaning": "syllogism: a statement of two or more propositions that, once accepted, necessitates another proposition",
   "lesson": "19-kinds-of-hujjah"
@@ -737,107 +737,95 @@
   "meaning": "induction",
   "lesson": "19-kinds-of-hujjah"
  },
- "تَمْثِیل": {
-  "arabic": "تَمْثِیل",
-  "translit": "tamthīl",
-  "meaning": "analogy",
-  "lesson": "19-kinds-of-hujjah"
- },
- "نَتِیجَہ": {
-  "arabic": "نَتِیجَہ",
-  "translit": "natīja",
-  "meaning": "conclusion",
-  "lesson": "19-kinds-of-hujjah"
- },
- "مُقَدِّمَہ": {
-  "arabic": "مُقَدِّمَہ",
-  "translit": "muqaddama",
-  "meaning": "premise: a proposition that forms part of a qiyās",
-  "lesson": "19-kinds-of-hujjah"
- },
- "اَصْغَر": {
-  "arabic": "اَصْغَر",
-  "translit": "aṣghar",
-  "meaning": "minor term: the subject of the conclusion",
-  "lesson": "19-kinds-of-hujjah"
- },
- "اَکْبَر": {
-  "arabic": "اَکْبَر",
-  "translit": "akbar",
-  "meaning": "major term: the predicate of the conclusion",
-  "lesson": "19-kinds-of-hujjah"
- },
- "صُغْرٰی": {
-  "arabic": "صُغْرٰی",
-  "translit": "ṣughrā",
-  "meaning": "minor premise: the premise containing the aṣghar",
-  "lesson": "19-kinds-of-hujjah"
- },
- "کُبْرٰی": {
-  "arabic": "کُبْرٰی",
-  "translit": "kubrā",
-  "meaning": "major premise: the premise containing the akbar",
-  "lesson": "19-kinds-of-hujjah"
- },
- "حَدّ اَوْسَط": {
-  "arabic": "حَدّ اَوْسَط",
-  "translit": "ḥadd awsaṭ",
-  "meaning": "middle term: the term that occurs in both premises and not in the conclusion",
-  "lesson": "19-kinds-of-hujjah"
- },
- "قِیَاس اِسْتِثْنَائِی": {
-  "arabic": "قِیَاس اِسْتِثْنَائِی",
-  "translit": "qiyās istithnāʾī",
-  "meaning": "exceptive syllogism: first premise conditional, second categorical beginning with \"but\" (lākin), with the conclusion or its contradictory stated in it",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "قِیَاس اِقْتِرَانِی": {
-  "arabic": "قِیَاس اِقْتِرَانِی",
-  "translit": "qiyās iqtirānī",
-  "meaning": "categorical syllogism: no \"but\", and neither the conclusion nor its contradictory is stated",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "لٰکِن": {
-  "arabic": "لٰکِن",
-  "translit": "lākin",
-  "meaning": "\"but\": the word that introduces the second premise of an istithnāʾī",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "شَرْطِیَّہ": {
-  "arabic": "شَرْطِیَّہ",
-  "translit": "sharṭiyya",
-  "meaning": "conditional proposition",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "حَمْلِیَّہ": {
-  "arabic": "حَمْلِیَّہ",
-  "translit": "ḥamliyya",
-  "meaning": "categorical proposition",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "شَکْل": {
-  "arabic": "شَکْل",
-  "translit": "shakl",
-  "meaning": "figure: the form of a qiyās determined by the position of the middle term",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "شَکْل اَوَّل / ثَانِی / ثَالِث / رَابِع": {
-  "arabic": "شَکْل اَوَّل / ثَانِی / ثَالِث / رَابِع",
-  "translit": "shakl awwal / thānī / thālith / rābiʿ",
-  "meaning": "first / second / third / fourth figure",
-  "lesson": "20-kinds-of-qiyas-figures"
- },
- "قِيَاس": {
-  "arabic": "قِيَاس",
-  "translit": "qiyās",
-  "meaning": "syllogism (the first kind of proof, already studied)",
-  "lesson": "21-istiqra-and-tamthil"
- },
  "تَمْثِيل": {
   "arabic": "تَمْثِيل",
   "translit": "tamthīl",
   "meaning": "analogy",
-  "lesson": "21-istiqra-and-tamthil"
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "مُقَدِّمَة": {
+  "arabic": "مُقَدِّمَة",
+  "translit": "muqaddimah",
+  "meaning": "premise: a proposition that forms part of a qiyās",
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "أَصْغَر": {
+  "arabic": "أَصْغَر",
+  "translit": "aṣghar",
+  "meaning": "minor term: the subject of the conclusion",
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "أَكْبَر": {
+  "arabic": "أَكْبَر",
+  "translit": "akbar",
+  "meaning": "major term: the predicate of the conclusion",
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "صُغْرَى": {
+  "arabic": "صُغْرَى",
+  "translit": "ṣughrā",
+  "meaning": "minor premise: the premise containing the aṣghar",
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "كُبْرَى": {
+  "arabic": "كُبْرَى",
+  "translit": "kubrā",
+  "meaning": "major premise: the premise containing the akbar",
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "حَدّ أَوْسَط": {
+  "arabic": "حَدّ أَوْسَط",
+  "translit": "ḥadd awsaṭ",
+  "meaning": "middle term: the term that occurs in both premises and not in the conclusion",
+  "lesson": "19-kinds-of-hujjah"
+ },
+ "قِيَاس اِسْتِثْنَائِيّ": {
+  "arabic": "قِيَاس اِسْتِثْنَائِيّ",
+  "translit": "qiyās istithnāʾī",
+  "meaning": "exceptive syllogism: first premise conditional, second categorical beginning with \"but\" (lākin), with the conclusion or its contradictory stated in it",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "قِيَاس اِقْتِرَانِيّ": {
+  "arabic": "قِيَاس اِقْتِرَانِيّ",
+  "translit": "qiyās iqtirānī",
+  "meaning": "conjunctive syllogism: no \"but\", and neither the conclusion nor its contradictory is stated",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "لٰكِن": {
+  "arabic": "لٰكِن",
+  "translit": "lākin",
+  "meaning": "\"but\": the word that introduces the second premise of an اِسْتِثْنَائِيّ قِيَاس",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "شَرْطِيَّة": {
+  "arabic": "شَرْطِيَّة",
+  "translit": "sharṭiyya",
+  "meaning": "conditional proposition",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "حَمْلِيَّة": {
+  "arabic": "حَمْلِيَّة",
+  "translit": "ḥamliyya",
+  "meaning": "categorical proposition",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "شَكْل": {
+  "arabic": "شَكْل",
+  "translit": "shakl",
+  "meaning": "figure: the form of a قِيَاس determined by the position of the middle term",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "شَكْل أَوَّل / ثَانِي / ثَالِث / رَابِع": {
+  "arabic": "شَكْل أَوَّل / ثَانِي / ثَالِث / رَابِع",
+  "translit": "shakl awwal / thānī / thālith / rābiʿ",
+  "meaning": "first / second / third / fourth figure",
+  "lesson": "20-kinds-of-qiyas-figures"
+ },
+ "صُغْرَى / كُبْرَى": {
+  "arabic": "صُغْرَى / كُبْرَى",
+  "translit": "ṣughrā / kubrā",
+  "meaning": "minor premise / major premise",
+  "lesson": "20-kinds-of-qiyas-figures"
  },
  "جُزْئِيَّات": {
   "arabic": "جُزْئِيَّات",
@@ -875,22 +863,16 @@
   "meaning": "derived case (the case analogised to)",
   "lesson": "21-istiqra-and-tamthil"
  },
- "حَدّ أَوْسَط": {
-  "arabic": "حَدّ أَوْسَط",
-  "translit": "ḥadd awsaṭ",
-  "meaning": "middle term",
-  "lesson": "22-dalil-lammi-and-dalil-inni"
- },
- "دَلِيل لِمِّي": {
-  "arabic": "دَلِيل لِمِّي",
+ "دَلِيل لِمِّيّ": {
+  "arabic": "دَلِيل لِمِّيّ",
   "translit": "dalīl lammī",
-  "meaning": "demonstration from the cause (middle term is the real cause of the conclusion)",
+  "meaning": "demonstration from the cause (the middle term is the real cause of the conclusion)",
   "lesson": "22-dalil-lammi-and-dalil-inni"
  },
- "دَلِيل إِنِّي": {
-  "arabic": "دَلِيل إِنِّي",
+ "دَلِيل إِنِّيّ": {
+  "arabic": "دَلِيل إِنِّيّ",
   "translit": "dalīl innī",
-  "meaning": "demonstration from the effect (middle term is only the cause of our knowledge)",
+  "meaning": "demonstration from the effect (the middle term is only the cause of our knowledge)",
   "lesson": "22-dalil-lammi-and-dalil-inni"
  },
  "بُرْهَان": {
@@ -908,7 +890,7 @@
  "صِنَاعَات خَمْس": {
   "arabic": "صِنَاعَات خَمْس",
   "translit": "ṣināʿāt khams",
-  "meaning": "the five arts (five kinds of qiyās by matter)",
+  "meaning": "the five arts (five kinds of قِيَاس by matter)",
   "lesson": "23-maddah-of-qiyas"
  },
  "بُرْهَانِيّ": {
@@ -1058,19 +1040,19 @@
  "نِسْبَة حُكْمِيَّة": {
   "arabic": "نِسْبَة حُكْمِيَّة",
   "translit": "nisbah ḥukmiyyah",
-  "meaning": "judgmental relation: another name for the ḥukm",
+  "meaning": "the relation of judgement: another name for the ḥukm",
   "lesson": "02-ilm-huduri-husuli-hukm"
  },
  "مُعَرِّف / قَوْل شَارِح": {
   "arabic": "مُعَرِّف / قَوْل شَارِح",
   "translit": "muʿarrif / qawl shāriḥ",
-  "meaning": "definer / explanatory statement: the arranged form of conceptions",
+  "meaning": "definition / explanatory statement: the arranged form of conceptions",
   "lesson": "03-tasawwur-tasdiq-nazar-fikr"
  },
  "حُجَّة / دَلِيل": {
   "arabic": "حُجَّة / دَلِيل",
   "translit": "ḥujjah / dalīl",
-  "meaning": "argument / proof: the arranged form of assents",
+  "meaning": "proof (two names for it): the arranged form of assents",
   "lesson": "03-tasawwur-tasdiq-nazar-fikr"
  },
  "مَوْضُوع / مَحْمُول": {
@@ -1130,7 +1112,7 @@
  "وَاضِع": {
   "arabic": "وَاضِع",
   "translit": "wāḍiʿ",
-  "meaning": "the one who fixes the name",
+  "meaning": "the one who sets the name",
   "lesson": "05-dalalah-wad-six-kinds"
  },
  "لَفْظِيَّة / غَيْر لَفْظِيَّة": {
@@ -1144,6 +1126,12 @@
   "translit": "al-dawāl al-arbaʿ",
   "meaning": "the four non-verbal conventional signifiers: lines, knots, signs, gestures",
   "lesson": "05-dalalah-wad-six-kinds"
+ },
+ "دَلَالَة الْتِزَامِيَّة": {
+  "arabic": "دَلَالَة الْتِزَامِيَّة",
+  "translit": "dalālah iltizāmiyyah",
+  "meaning": "signification by implication: the word signifies a lāzim of what it is set for",
+  "lesson": "06-mutabiqi-tadammuni-iltizami"
  },
  "مَلْزُوم": {
   "arabic": "مَلْزُوم",
@@ -1250,13 +1238,13 @@
  "حَقِيقَة (literal use)": {
   "arabic": "حَقِيقَة (literal use)",
   "translit": "ḥaqīqah",
-  "meaning": "a word used for the meaning it was set for (the Notes gloss \"concrete\"; unrelated to ḥaqīqah, reality, of Taysir 08)",
+  "meaning": "a word used for the meaning it was set for",
   "lesson": "08-divisions-of-mufrad"
  },
  "مَجَاز": {
   "arabic": "مَجَاز",
   "translit": "majāz",
-  "meaning": "a word used for another meaning, with a relation to the first (the Notes gloss \"abstract\")",
+  "meaning": "a word used for another meaning, with a relation to the first",
   "lesson": "08-divisions-of-mufrad"
  },
  "مُرْتَجَل": {
@@ -1352,7 +1340,7 @@
  "شَخْص": {
   "arabic": "شَخْص",
   "translit": "shakhṣ",
-  "meaning": "individual: reality plus tashakhkhuṣ, e.g. Zayd",
+  "meaning": "individual: reality plus tashakhkhuṣ, e.g. زَيْد",
   "lesson": "10-mafhum-kulli-juzi"
  },
  "مَادَّة الِاجْتِمَاع": {
@@ -1454,7 +1442,7 @@
  "قَابِل لِلْأَبْعَاد": {
   "arabic": "قَابِل لِلْأَبْعَاد",
   "translit": "qābil lil-abʿād",
-  "meaning": "able to take dimensions: the differentia of جِسْم مُطْلَق",
+  "meaning": "able to take dimensions: constitutive of جِسْم مُطْلَق",
   "lesson": "14-differentia-kinds"
  },
  "عَرَض لَازِم": {
@@ -1466,7 +1454,7 @@
  "عَرَض مُفَارِق": {
   "arabic": "عَرَض مُفَارِق",
   "translit": "ʿaraḍ mufāriq",
-  "meaning": "separable (disengaging) accident: it can be separated from the thing",
+  "meaning": "separable (the Notes: disengaging) accident: it can be separated from the thing",
   "lesson": "15-accidents-lazim-mufariq"
  },
  "لَازِم الْمَاهِيَّة": {
@@ -1691,28 +1679,10 @@
   "meaning": "supposition: a state that can combine with the antecedent",
   "lesson": "20-qadiyyah-shartiyyah-taqadir"
  },
- "نَقِيض": {
-  "arabic": "نَقِيض",
-  "translit": "naqīḍ",
-  "meaning": "contradictory: each of the two propositions in a tanāquḍ is the naqīḍ of the other",
-  "lesson": "21-tanaqud"
- },
- "وَحْدَات ثَمَانِيَة": {
-  "arabic": "وَحْدَات ثَمَانِيَة",
-  "translit": "waḥdāt thamāniya",
-  "meaning": "the eight unities: eight points on which two propositions must agree for tanāquḍ",
-  "lesson": "21-tanaqud"
- },
  "كَمّ": {
   "arabic": "كَمّ",
   "translit": "kamm",
   "meaning": "quantity: whether a proposition is universal or particular",
-  "lesson": "21-tanaqud"
- },
- "كَيْف": {
-  "arabic": "كَيْف",
-  "translit": "kayf",
-  "meaning": "quality: whether a proposition is affirmative or negative",
   "lesson": "21-tanaqud"
  },
  "حِينِيَّة مُمْكِنَة": {
@@ -1730,32 +1700,20 @@
  "تَضَادّ": {
   "arabic": "تَضَادّ",
   "translit": "taḍādd",
-  "meaning": "contrariety: two universals of opposite quality (a standard term, not named in Mir or the Notes)",
+  "meaning": "contrariety: two universals of opposite quality",
   "lesson": "21-tanaqud"
  },
  "دُخُول تَحْتَ التَّضَادّ": {
   "arabic": "دُخُول تَحْتَ التَّضَادّ",
   "translit": "dukhūl taḥt al-taḍādd",
-  "meaning": "subcontrariety: two particulars of opposite quality (standard term, not in the sources)",
+  "meaning": "subcontrariety: two particulars of opposite quality",
   "lesson": "21-tanaqud"
  },
  "تَدَاخُل": {
   "arabic": "تَدَاخُل",
   "translit": "tadākhul",
-  "meaning": "subalternation: universal and particular of the same quality (standard term, not in the sources)",
+  "meaning": "subalternation: universal and particular of the same quality",
   "lesson": "21-tanaqud"
- },
- "عَكْس": {
-  "arabic": "عَكْس",
-  "translit": "ʿaks",
-  "meaning": "the converse (the result of conversion); the book uses the word for the act of converting (Notes: \"switching\")",
-  "lesson": "22-aks"
- },
- "عَكْس مُسْتَوِي": {
-  "arabic": "عَكْس مُسْتَوِي",
-  "translit": "ʿaks mustawī",
-  "meaning": "simple conversion: making the second part of a proposition the first and the first the second, keeping truth and quality (Notes: \"equivalent conversion\"; also called عَكْس مُسْتَقِيم)",
-  "lesson": "22-aks"
  },
  "عَكْس نَقِيض": {
   "arabic": "عَكْس نَقِيض",
@@ -1775,40 +1733,16 @@
   "meaning": "supposition: assuming a particular individual for the subject and attaching to it the attributes of both parts",
   "lesson": "22-aks"
  },
- "مُقَدِّمَة": {
-  "arabic": "مُقَدِّمَة",
-  "translit": "muqaddimah",
-  "meaning": "premise: a proposition that is a part of a qiyās",
-  "lesson": "23-qiyas-istiqra-tamthil"
- },
  "أَصْغَر / أَكْبَر": {
   "arabic": "أَصْغَر / أَكْبَر",
   "translit": "aṣghar / akbar",
   "meaning": "minor term / major term: subject / predicate of the conclusion",
   "lesson": "23-qiyas-istiqra-tamthil"
  },
- "صُغْرَى / كُبْرَى": {
-  "arabic": "صُغْرَى / كُبْرَى",
-  "translit": "ṣughrā / kubrā",
-  "meaning": "minor premise / major premise",
-  "lesson": "23-qiyas-istiqra-tamthil"
- },
  "قَرِينَة / ضَرْب": {
   "arabic": "قَرِينَة / ضَرْب",
   "translit": "qarīnah / ḍarb",
-  "meaning": "pairing / mood: the joining of the minor and major premises",
-  "lesson": "23-qiyas-istiqra-tamthil"
- },
- "قِيَاس اِقْتِرَانِي": {
-  "arabic": "قِيَاس اِقْتِرَانِي",
-  "translit": "qiyās iqtirānī",
-  "meaning": "categorical (coupled) syllogism: neither the conclusion nor its contradictory is stated in it",
-  "lesson": "23-qiyas-istiqra-tamthil"
- },
- "قِيَاس اِسْتِثْنَائِي": {
-  "arabic": "قِيَاس اِسْتِثْنَائِي",
-  "translit": "qiyās istithnāʾī",
-  "meaning": "exceptive syllogism: the conclusion or its contradictory is stated in it, with a word of exception",
+  "meaning": "pairing / mood: the joining of the minor premise to the major",
   "lesson": "23-qiyas-istiqra-tamthil"
  },
  "أَصْل / فَرْع": {
@@ -1823,16 +1757,10 @@
   "meaning": "reductio syllogism: proves a claim by the falsity of its contradictory",
   "lesson": "23-qiyas-istiqra-tamthil"
  },
- "شَكْل": {
-  "arabic": "شَكْل",
-  "translit": "shakl",
-  "meaning": "figure: the form of a qiyās determined by the position of the middle term",
-  "lesson": "24-figures-1-2"
- },
  "ضَرْب": {
   "arabic": "ضَرْب",
   "translit": "ḍarb",
-  "meaning": "mood: a pairing of a minor and a major premise",
+  "meaning": "mood: a pairing of a minor premise and a major premise",
   "lesson": "24-figures-1-2"
  },
  "شَرْط": {
@@ -1889,8 +1817,8 @@
   "meaning": "reversing the order of the two premises (used to reduce the fourth figure to the first)",
   "lesson": "25-figures-3-4-conditional"
  },
- "اِقْتِرَانِي شَرْطِي": {
-  "arabic": "اِقْتِرَانِي شَرْطِي",
+ "اِقْتِرَانِيّ شَرْطِيّ": {
+  "arabic": "اِقْتِرَانِيّ شَرْطِيّ",
   "translit": "iqtirānī sharṭī",
   "meaning": "conditional conjunctive syllogism: not composed of two categorical premises",
   "lesson": "25-figures-3-4-conditional"
@@ -1904,7 +1832,7 @@
  "مَانِعَة الْجَمْع / مَانِعَة الْخُلُوّ": {
   "arabic": "مَانِعَة الْجَمْع / مَانِعَة الْخُلُوّ",
   "translit": "māniʿat al-jamʿ / māniʿat al-khuluww",
-  "meaning": "disjunction forbidding both together / forbidding both lacking",
+  "meaning": "disjunction forbidding both parts together / forbidding both parts lacking",
   "lesson": "25-figures-3-4-conditional"
  },
  "أَدْوَن": {
@@ -1916,13 +1844,13 @@
  "صُورَة / مَادَّة": {
   "arabic": "صُورَة / مَادَّة",
   "translit": "ṣūrah / māddah",
-  "meaning": "form (arrangement of premises) / matter (the content of the premises)",
+  "meaning": "form (arrangement of the premises) / matter (the content of the premises)",
   "lesson": "26-burhan-five-arts"
  },
  "سَفْسَطِيّ / مُغَالَطَة": {
   "arabic": "سَفْسَطِيّ / مُغَالَطَة",
   "translit": "sufsaṭī / mughālaṭah",
-  "meaning": "sophistical (delusive, false premises) / fallacy",
+  "meaning": "sophistical (false premises of the estimative faculty) / fallacy",
   "lesson": "26-burhan-five-arts"
  },
  "بَدِيهِيَّات": {
@@ -1934,11 +1862,11 @@
  "حَدْس / فِكْر": {
   "arabic": "حَدْس / فِكْر",
   "translit": "ḥads / fikr",
-  "meaning": "intuition: passing from the principles to the aim in one leap / thought: two movements of the soul",
+  "meaning": "intuition: the speed of passing from the principles to the aim / thought: two movements of the soul",
   "lesson": "26-burhan-five-arts"
  },
- "لِمِّي / إِنِّي": {
-  "arabic": "لِمِّي / إِنِّي",
+ "لِمِّيّ / إِنِّيّ": {
+  "arabic": "لِمِّيّ / إِنِّيّ",
   "translit": "lammī / innī",
   "meaning": "demonstration from the cause / from the effect",
   "lesson": "26-burhan-five-arts"
@@ -1952,13 +1880,13 @@
  "مَقْبُولَات / مَظْنُونَات": {
   "arabic": "مَقْبُولَات / مَظْنُونَات",
   "translit": "maqbūlāt / maẓnūnāt",
-  "meaning": "accepted premises (from esteemed people) / conjectural premises",
+  "meaning": "accepted premises (from those held in esteem) / conjectural premises",
   "lesson": "26-burhan-five-arts"
  },
  "مُخَيَّلَات": {
   "arabic": "مُخَيَّلَات",
   "translit": "mukhayyalāt",
-  "meaning": "imaginings: premises that move the soul to expansion or contraction",
+  "meaning": "imaginative premises: premises that move the soul to expansion or contraction",
   "lesson": "26-burhan-five-arts"
  },
  "وَهْمِيَّات / مُشَبَّهَات": {
@@ -1970,7 +1898,7 @@
  "أَغَالِيط / مُغَالَطَة": {
   "arabic": "أَغَالِيط / مُغَالَطَة",
   "translit": "aghālīṭ / mughālaṭah",
-  "meaning": "errors (fallacies) / fallacy: a syllogism faulty in matter, form, or both",
+  "meaning": "fallacies / fallacy: a syllogism defective in matter, in form, or in both",
   "lesson": "27-aghalit-conclusion"
  },
  "سُوء الْفَهْم": {
@@ -1997,8 +1925,8 @@
   "meaning": "what holds accidentally / what holds essentially",
   "lesson": "27-aghalit-conclusion"
  },
- "وُجُود ذِهْنِي / ظِلِّي": {
-  "arabic": "وُجُود ذِهْنِي / ظِلِّي",
+ "وُجُود ذِهْنِيّ / ظِلِّيّ": {
+  "arabic": "وُجُود ذِهْنِيّ / ظِلِّيّ",
   "translit": "wujūd dhihnī / ẓillī",
   "meaning": "mental existence, also called shadow existence",
   "lesson": "27-aghalit-conclusion"
@@ -2006,25 +1934,25 @@
  "مَبَادِئ": {
   "arabic": "مَبَادِئ",
   "translit": "mabādiʾ",
-  "meaning": "principles: the matters on which the questions rest (conceptual or assentive)",
+  "meaning": "principles: what the questions are built on (conceptual or assentive)",
   "lesson": "27-aghalit-conclusion"
  },
  "مَسَائِل": {
   "arabic": "مَسَائِل",
   "translit": "masāʾil",
-  "meaning": "questions: what the science contains and tries to prove",
+  "meaning": "questions: what the science contains and tries to establish by proof",
   "lesson": "27-aghalit-conclusion"
  },
  "الرُّؤُوس الثَّمَانِيَة": {
   "arabic": "الرُّؤُوس الثَّمَانِيَة",
   "translit": "al-ruʾūs al-thamāniyah",
-  "meaning": "the eight heads: eight points an author gives at the start of a book",
+  "meaning": "the eight heads: eight points mentioned at the start of a book",
   "lesson": "27-aghalit-conclusion"
  },
  "غَرَض / فَائِدَة / غَايَة": {
   "arabic": "غَرَض / فَائِدَة / غَايَة",
   "translit": "gharaḍ / fāʾidah / ghāyah",
-  "meaning": "purpose / benefit / end (the Notes distinguish them, see below)",
+  "meaning": "purpose / benefit / end (the Notes distinguish them; see Common confusions)",
   "lesson": "27-aghalit-conclusion"
  }
 }

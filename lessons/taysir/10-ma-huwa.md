@@ -10,49 +10,50 @@
 | تَمَام مُشْتَرَك | tamām mushtarak | the complete common part: includes all the shared parts of the things asked about, and none falls outside it |
 | حَقِيقَة مُشْتَرَكَة | ḥaqīqah mushtarakah | common reality (another name for the complete common) |
 | جِسْم نَامِي | jism nāmī | growing body |
-| جِسْم | jism | body: that which accepts length, breadth and depth |
+| جِسْم | jism | body: a substance that has length, breadth and depth |
 | جَوْهَر | jawhar | substance |
 
 ## Explanation
-Logicians fixed the usage (and it is also an idiom) that the word "مَا هُوَ" asks about the حَقِيقَة of a thing. "الْإِنْسَان مَا هُوَ?" means "what is the reality of man?"
+Logicians set the usage (and it is also an idiom) that the word "مَا هُوَ" asks about the حَقِيقَة of a thing. "الْإِنْسَان مَا هُوَ؟" means "what is the reality of man?"^[Taiseer p.20; Tashil p.25; Tamreen p.28.]
 
-**One thing asked.** The answer states the reality specific to that thing (حَقِيقَة مُخْتَصَّة). For إِنْسَان that is حَيَوَان نَاطِق, since it is peculiar to humans.
+**One thing asked.** The answer states the reality specific to that thing (حَقِيقَة مُخْتَصَّة). For إِنْسَان that is حَيَوَان نَاطِق, since it is peculiar to humans and cannot be the reality of anything else.^[Tashil p.25 and footnote 2; Tamreen p.28. Taiseer p.20 as printed gives the answer "حَيَوَان" to "الْإِنْسَان مَا هُوَ؟" (checked on the page image); Tashil, Tamreen and the English text all give حَيَوَان نَاطِق, which is followed here.]
 
-**Two or more things asked.** The answer is the complete common part (تَمَام مُشْتَرَك): the shared part such that every shared part of the things asked about falls inside it and none outside. Asking about إِنْسَان, بَقَر and غَنَم (human, cow, goat), the answer is حَيَوَان, not جِسْم. The shared parts of these are body, growing, sensitive and voluntarily moving; حَيَوَان is the name of all of them together, whereas جِسْم is only one shared part and does not include the others.
+**Two or more things asked.** The answer is the complete common part (تَمَام مُشْتَرَك), also called the common reality: the shared part such that every shared part of the things asked about falls inside it and none outside it.^[Tashil p.25, footnote 3; Taiseer p.20, footnote 3.] Asked about إِنْسَان, بَقَر and غَنَم (human, cow, goat), the answer is حَيَوَان, not جِسْم. Their shared parts are body, growing, sensitive and voluntarily moving; حَيَوَان includes all of them, whereas جِسْم is a shared part but does not include the others.^[Taiseer p.20 and footnotes 4-5; Tashil p.25, footnote 4.]
 
-The answer therefore changes as the group changes.
+The answer changes as the group changes.
 
 - Human, cow, goat: حَيَوَان.
-- Add a tree (for example a pomegranate tree): جِسْم نَامِي, because that is now the complete common (shared parts: body and growing).
-- Add a stone as well: جِسْم, the only part all share.
-- Tamreen p28 adds one more step: if something immaterial, such as intellect (عَقْل), is added, the answer is جَوْهَر.
-
-So the same method works at every level: list what all items share, and pick the single term that contains all of it.
+- Add a tree (Taiseer's example is the pomegranate tree): جِسْم نَامِي, because the shared parts are now body and growing, and جِسْم نَامِي contains both.^[Taiseer p.20; Tashil p.26 and footnote 1.]
+- Add a stone as well: جِسْم, the only shared part.^[Taiseer p.21; Tashil p.26 and footnote 2; Tamreen p.28.]
+- If something immaterial, such as intellect (عَقْل), is added, the answer is جَوْهَر.^[Tamreen p.28.]
 
 ## Worked examples
-1. فَرَس and إِنْسَان: حَيَوَان.
-2. إِنْسَان, بَقَر, غَنَم, شَجَر: جِسْم نَامِي.
-3. إِنْسَان, بَقَر, شَجَر, حَجَر: جِسْم.
-4. غَنَم, brick, stone, star: all bodies, none growing or living, so جِسْم (derived by the same rule).
-5. إِنْسَان alone: حَيَوَان نَاطِق (specific reality).
+1. فَرَس and إِنْسَان: حَيَوَان. The same answer is given for human, goat, horse, ox, fly and donkey together.^[Tashil p.27, footnote 1; Taiseer p.21, footnote 3.]
+2. إِنْسَان, بَقَر, غَنَم, شَجَر: جِسْم نَامِي.^[Tashil p.26 and footnote 1; Tamreen p.28.]
+3. إِنْسَان, بَقَر, غَنَم, شَجَر, حَجَر (human, cow, goat, tree, stone): جِسْم.^[Tamreen p.28; Tashil p.26, footnote 2.]
+4. A grapevine and a stone: جِسْم, since only body is shared.^[Taiseer p.21, exercise 3; Tashil p.26, exercise 7. No answer key is printed; derived from the rule of the complete common, as in the example of the tree and the stone.]
+5. إِنْسَان alone: حَيَوَان نَاطِق (its specific reality).^[Tashil p.25; Tamreen p.28.]
+6. فَرَس alone: حَيَوَان صَاهِل (neighing animal), its specific reality.^[Taiseer p.21, exercise 8; Tamreen p.24 (the horse is حَيَوَان صَاهِل) and p.28. No answer key is printed; derived from the rule for one thing asked.]
 
 ## Common confusions
-- The one-thing answer is the specific reality (حَيَوَان نَاطِق), not the genus alone. Taiseer p20 as printed gives the answer "حَيَوَان" for الْإِنْسَان مَا هُوَ, but Tashil p25, Tamreen p28 and the English text all give حَيَوَان نَاطِق. Treat Taiseer's wording as a slip or an abbreviation.
-- جِسْم is a shared part of human, cow, goat, but it is not the complete common, since it leaves out growing, sensitive and voluntary movement.
-- The answer for a group is not the most general term that fits: it is the one that contains every shared part.
+- The one-thing answer is the specific reality (حَيَوَان نَاطِق), not the genus alone.
+- جِسْم is a shared part of human, cow and goat, but it is not the complete common, since it leaves out growing, sensitive and voluntary movement.^[Tashil p.25, footnote 4.]
+- The answer for a group is not the most general term that fits: it is the one that contains every shared part.^[Tashil p.25, footnote 3.]
 
 ## Check yourself
 :::question
-What is the answer to "الْإِنْسَان وَالْبَقَر وَالْغَنَم وَالشَّجَر مَا هُمْ?" and why?
+What is the answer to "الْإِنْسَان وَالْبَقَر وَالْغَنَم وَالشَّجَر مَا هُمْ؟" and why?
 
-جِسْم نَامِي: the shared parts of human, cow, goat and tree are body and growing, and جِسْم نَامِي contains both.
+جِسْم نَامِي: the shared parts of human, cow, goat and tree are body and growing, and جِسْم نَامِي contains both.^[Tashil p.26, footnote 1.]
 :::
 
 :::question
-What is the answer for "مَا هُوَ" about the horse alone?
+What is the answer to "مَا هُوَ" about the horse alone?
 
-Its specific reality: حَيَوَان صَاهِل (neighing animal), per Tamreen p24.
+Its specific reality: حَيَوَان صَاهِل (neighing animal).^[Tamreen p.24 (the horse is حَيَوَان صَاهِل) and p.28 (the answer for one thing is its specific reality).]
 :::
 
 ## Sources
-Taiseer p20-21; Tashil p25-26 (printed 23-24, footnotes and exercise 7); Tamreen p28. Doubt: see the حَيَوَان versus حَيَوَان نَاطِق note above (page image Taiseer p020 checked: printed text reads "حَيَوَان"). Tashil p26 has an unclear noun list at the start of one example.
+- Taiseer p.20-21 (lesson and footnotes on p.20; exercises on p.21)
+- Tashil p.25-27 (printed 23-25; footnotes and exercise 7)
+- Tamreen p.28 (the term "مَا هُوَ"), with the realities of p.24

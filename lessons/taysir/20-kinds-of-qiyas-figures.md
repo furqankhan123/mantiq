@@ -1,65 +1,66 @@
-# 20. Kinds of قِیَاس (اِسْتِثْنَائِی, اِقْتِرَانِی) and the four figures
-**Objective:** Tell an اِسْتِثْنَائِی قِیَاس from an اِقْتِرَانِی one, and name the figure of an اِقْتِرَانِی قِیَاس from the position of its middle term.
+# 20. Kinds of قِيَاس (syllogism) (اِسْتِثْنَائِيّ, اِقْتِرَانِيّ) and the four figures
+**Objective:** Tell an اِسْتِثْنَائِيّ (exceptive) قِيَاس from an اِقْتِرَانِيّ (conjunctive) one, and name the figure of an اِقْتِرَانِيّ قِيَاس from the position of its middle term.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| قِیَاس اِسْتِثْنَائِی | qiyās istithnāʾī | exceptive syllogism: first premise conditional, second categorical beginning with "but" (lākin), with the conclusion or its contradictory stated in it |
-| قِیَاس اِقْتِرَانِی | qiyās iqtirānī | categorical syllogism: no "but", and neither the conclusion nor its contradictory is stated |
-| لٰکِن | lākin | "but": the word that introduces the second premise of an istithnāʾī |
-| شَرْطِیَّہ | sharṭiyya | conditional proposition |
-| حَمْلِیَّہ | ḥamliyya | categorical proposition |
-| شَکْل | shakl | figure: the form of a qiyās determined by the position of the middle term |
-| شَکْل اَوَّل / ثَانِی / ثَالِث / رَابِع | shakl awwal / thānī / thālith / rābiʿ | first / second / third / fourth figure |
-| حَدّ اَوْسَط | ḥadd awsaṭ | middle term |
+| قِيَاس اِسْتِثْنَائِيّ | qiyās istithnāʾī | exceptive syllogism: first premise conditional, second categorical beginning with "but" (lākin), with the conclusion or its contradictory stated in it |
+| قِيَاس اِقْتِرَانِيّ | qiyās iqtirānī | conjunctive syllogism: no "but", and neither the conclusion nor its contradictory is stated |
+| لٰكِن | lākin | "but": the word that introduces the second premise of an اِسْتِثْنَائِيّ قِيَاس |
+| شَرْطِيَّة | sharṭiyya | conditional proposition |
+| حَمْلِيَّة | ḥamliyya | categorical proposition |
+| شَكْل | shakl | figure: the form of a قِيَاس determined by the position of the middle term |
+| شَكْل أَوَّل / ثَانِي / ثَالِث / رَابِع | shakl awwal / thānī / thālith / rābiʿ | first / second / third / fourth figure |
+| حَدّ أَوْسَط | ḥadd awsaṭ | middle term |
+| صُغْرَى / كُبْرَى | ṣughrā / kubrā | minor premise / major premise |
 
 ## Explanation
-قِیَاس has two kinds.
-
-**قِیَاس اِسْتِثْنَائِی.** Two propositions: the first is conditional (شَرْطِیَّہ), the second is categorical (حَمْلِیَّہ) and begins with "but" (لٰکِن). And the conclusion, or its contradictory, is stated in the قِیَاس:
-
-- "If the sun has risen, the day exists; **but** the sun has risen; so the day exists." The conclusion "the day exists" is stated in the first premise, as its consequent.
-- "If the sun has risen, the day exists; **but** the day does not exist; so the sun has not risen." Here the conclusion is "the sun has not risen", and its contradictory "the sun has risen" is stated as the antecedent.
-
-Taiseer gives ten examples with مُتَّصِلَة and مُنْفَصِلَة premises (even or odd, stone or tree) and tells the reader to compare their conclusions one by one. Some details in the digest of those pages are marked unclear, so this lesson does not state further rules for them.
-
-**قِیَاس اِقْتِرَانِی.** There is no "but", the first premise is not conditional, and neither the conclusion nor its contradictory appears whole. Example: "every human is living; every living thing is a body; so every human is a body." Human and body appear in separate premises, joined only by the middle term.
-
-**The four figures.** A figure is fixed by where the حَدّ اَوْسَط sits in the two premises. Taiseer's simple method: predicate in both is the second; subject in both is the third; predicate in the صُغْرٰی and subject in the کُبْرٰی is the first; subject in the صُغْرٰی and predicate in the کُبْرٰی is the fourth.
+**The four figures.** Once the premises of a قِيَاس are set out, the position of the حَدّ أَوْسَط (middle term) in the صُغْرَى (minor premise) and the كُبْرَى (major premise) gives the شَكْل (figure), and there are four. In the first, the middle term is the predicate of the صُغْرَى and the subject of the كُبْرَى. In the second it is the predicate in both. In the third it is the subject in both. In the fourth it is the subject of the صُغْرَى and the predicate of the كُبْرَى.^[Taiseer p.40; Tashil p.49-50; Tamreen p.54.] Taiseer adds a simple method for remembering this.^[Taiseer p.40, footnote 1.]
 
 | Figure | Middle term is | Example (premises → conclusion) |
 |---|---|---|
-| first | predicate in صُغْرٰی, subject in کُبْرٰی | every human is living; every living thing is a body → every human is a body |
-| second | predicate in both | every human is living; no stone is living → no human is a stone |
-| third | subject in both | every human is living; some humans are writers → some living things are writers |
-| fourth | subject in صُغْرٰی, predicate in کُبْرٰی | every human is living; some writers are human → some living things are writers |
+| first | predicate in صُغْرَى, subject in كُبْرَى | every human is living; every living thing is a body → every human is a body^[Taiseer p.40; Tashil p.49.] |
+| second | predicate in both | every human is living; no stone is living → no human is a stone^[Taiseer p.40; Tashil p.50; Tamreen p.54.] |
+| third | subject in both | every human is living; some humans are writers → some living things are writers^[Taiseer p.40; Tashil p.50; Tamreen p.54.] |
+| fourth | subject in صُغْرَى, predicate in كُبْرَى | every human is living; some writers are human → some living things are writers^[Taiseer p.41; Tashil p.50; Tamreen p.54.] |
 
-Tashil gives a memory aid: the letters of وَخَلَج stand for the four figures. وَسَطَیْن "the two middles" (first), آخِرِین "the last two" (second), اَوَّلِین "the first two" (third), جَانِبَیْن "both sides" (fourth).
+Tashil gives a memory aid: the letters of وَخَلَجَ stand for the four figures. وَسَطَيْن (the two middles) is the first figure, آخِرَيْن (the last two) the second, أَوَّلَيْن (the first two) the third and جَانِبَيْن (both sides) the fourth.^[Tashil p.49, footnote 3.] To get the conclusion, remove the middle term from the two premises; what remains is the conclusion.^[Taiseer p.40; Tashil p.49.] The conclusion takes the weaker (lower) of the two premises: if one premise is negative the conclusion is negative, and if one is particular the conclusion is particular.^[Taiseer p.40, footnote 3; Tashil p.50, footnote 1.]
 
-Taiseer and Tashil both note: the conclusion takes the weaker of the premises. If one premise is negative the conclusion is negative; if one is particular the conclusion is particular.
+**The two kinds of قِيَاس.** A قِيَاس is either اِسْتِثْنَائِيّ or اِقْتِرَانِيّ.^[Taiseer p.41; Tashil p.51; Tamreen p.56.]
+
+**قِيَاس اِسْتِثْنَائِيّ.** It is made of two propositions. The first is conditional (شَرْطِيَّة), the second is categorical (حَمْلِيَّة) and usually begins with "but" (لٰكِن). The conclusion, or its contradictory, is stated in the قِيَاس.^[Taiseer p.42-44; Tashil p.51; Tamreen p.56.]
+
+- "If the sun has risen, the day exists; **but** the sun has risen; so the day exists." The conclusion "the day exists" is already stated in the first premise, as its consequent.^[Taiseer p.42; Tashil p.51; Tamreen p.56.]
+- "If the sun has risen, the day exists; **but** the day does not exist; so the sun has not risen." Here the contradictory of the conclusion, "the sun has risen", is stated as the antecedent.^[Tashil p.51 and footnotes 1-2; Tamreen p.56.]
+
+Taiseer gives ten such examples, with connected and disjunctive conditional premises (a number is even or odd; a thing is a stone or a tree), and tells the reader to compare their conclusions one by one.^[Taiseer p.42-43. The digest marks parts of these pages [partly unclear], so this lesson states no further rules from them.]
+
+**قِيَاس اِقْتِرَانِيّ.** The word "but" is absent, and neither the conclusion nor its contradictory is stated. Example: "every human is living; every living thing is a body; so every human is a body." Human and body both appear, but in separate premises and not as one proposition, joined only by the middle term.^[Taiseer p.44 and footnotes; Tashil p.51, footnote 3; Tamreen p.56.]
 
 ## Worked examples
-- "Every believer is Allah's beloved; every beloved of Allah is a paradise-dweller." No "but", no stated conclusion: اِقْتِرَانِی, first figure.
-- "Every human is a writer; no stone is a writer." Middle term "writer" is predicate in both: second figure, conclusion "no human is a stone".
-- "If the month is complete, salary will be paid; but the month is not complete." Conditional first premise, then "but": اِسْتِثْنَائِی.
+- "Every believer is Allah's beloved; every beloved of Allah is a paradise-dweller." No "but", no stated conclusion: اِقْتِرَانِيّ. The middle term "Allah's beloved" is the predicate of the صُغْرَى and the subject of the كُبْرَى: first figure.^[Tamreen p.55, table 1; the digest notes that the column order of the tables may be off, so the figure is read from the premises.]
+- "Every human is a writer; no stone is a writer." The middle term "writer" is the predicate in both premises: second figure.^[Tamreen p.57, exercise 4 (no answer printed; the figure follows from the rule on Taiseer p.40).]
+- "If the month is complete, salary will be paid; but the month is not complete." A conditional first premise, then "but": اِسْتِثْنَائِيّ.^[Tamreen p.57, exercise 9.]
 
 ## Common confusions
-- A conditional first premise is not enough on its own. An اِسْتِثْنَائِی also has "but" and the conclusion or its contradictory stated.
-- Do not judge the figure by which premise comes first on the page. Look at what role (subject or predicate) the middle term plays.
-- The conclusion is determined by the figure and premises, so a figure does not always give a universal conclusion.
+- A conditional first premise is not enough on its own. An اِسْتِثْنَائِيّ قِيَاس also has "but", and the conclusion or its contradictory is stated.
+- Do not judge the figure by which premise comes first on the page. Look at the role (subject or predicate) of the middle term in each premise.^[Taiseer p.40, footnote 1.]
+- The word كُلّ (every) is not the middle term even though it repeats: the middle term must be a subject or a predicate, and كُلّ is a quantifier.^[Tashil p.49, question and answer.]
 
 ## Check yourself
 :::question
 Which figure: "every human is rational; every rational thing is a body"?
 
-First figure: "rational" is the predicate of the صُغْرٰی and the subject of the کُبْرٰی.
+First figure: "rational" is the predicate of the صُغْرَى and the subject of the كُبْرَى.^[Taiseer p.41, exercise 1.]
 :::
 
 :::question
-Which kind of قِیَاس: "every human is living; every living thing is a body"?
+Which kind of قِيَاس: "every human is living; every living thing is a body"?
 
-اِقْتِرَانِی: no "but", and the conclusion or its contradictory is not stated.
+اِقْتِرَانِيّ: no "but", and neither the conclusion nor its contradictory is stated.^[Taiseer p.44; Tamreen p.56.]
 :::
 
 ## Sources
-Taiseer 40-44 (figures on 40; Lesson 7 on 41-44); Tashil 49-51 (figures and the  mnemonic on 49-50; Lesson 7 on 51); Tamreen 54-57 (Tamreen's own numbering is Lessons 32-33; exercises on 57). Doubt: the digests of Taiseer 42-43 are marked partly unclear, and Tamreen p55 table cell order may be off. The Tamreen p56 definition says the conclusion "or its contradictory is stated", consistent with Taiseer.
+- Taiseer p.40-44 (figures on p.40; Lesson 7, kinds of قِيَاس, on p.41-44).
+- Tashil p.49-51 (figures and the وَخَلَجَ mnemonic on p.49-50; kinds on p.51), scan page numbers.
+- Tamreen p.54-57 (figures, Lesson 32; kinds, Lesson 33; exercises on p.57).

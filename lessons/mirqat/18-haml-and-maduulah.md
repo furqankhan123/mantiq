@@ -1,6 +1,6 @@
 # 18. حَمْل: predication, its kinds, and the مَعْدُولَة
 
-**Objective:** Define ḥaml, tell its two ways of being expressed, classify the categorical as external, mental or real, and tell the altered (مَعْدُولَة) proposition from the plain negative.
+**Objective:** Define حَمْل (predication), tell its two ways of being expressed, classify the categorical as external, mental or real, and tell the altered (مَعْدُولَة) proposition from the plain negative.
 
 ## Key terms
 | Arabic | Transliteration | Meaning |
@@ -16,17 +16,15 @@
 | بَسِيطَة | basīṭah | simple (the non-altered negative) |
 
 ## Explanation
-[Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) gave the parts of the categorical. Lesson 17 gave its kinds by subject. This lesson goes deeper into the relation itself.
+[Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) gave the parts of the categorical, and lesson 17 its kinds by subject. This lesson goes deeper into the relation itself.
 
-**Ḥaml.** In the logicians' usage it is "the unity of two things that differ in concept, in respect of existence" (Mir p.50). In "زَيْد كَاتِب" the concept of "Zayd" differs from that of "writer", yet both exist with one existence. The Notes (25) say there is one understood existence but two things fathomed. If the sentence uses "فِي", "ذُو" or "اللَّام" ("زَيْد فِي الدَّار", "الْمَال لِزَيْد", "خَالِد ذُو مَال"), it is حَمْل بِالِاشْتِقَاق. If one thing is predicated of another with none of these ("عَمْرو طَبِيب"), it is حَمْل بِالْمُوَاطَأَة.
+**حَمْل.** In the logicians' usage it is "the unity of two things that differ in concept, in respect of existence".^[Mir p.50.] In "زَيْد كَاتِب" the concept of "Zayd" differs from that of "writer", yet both exist with one existence; the Notes say there is one understood existence but two things fathomed.^[Mir p.50; Notes p.77.] If the sentence uses "فِي", "ذُو" or "اللَّام" ("زَيْد فِي الدَّار", "الْمَال لِزَيْد", "خَالِد ذُو مَال"), it is حَمْل بِالِاشْتِقَاق.^[Mir p.50.] If one thing is predicated of another with none of these ("عَمْرو طَبِيب", "بَكْر فَصِيح"), it is حَمْل بِالْمُوَاطَأَة.^[Mir p.51.]
 
-**By the existence of the subject** (Notes 25.1). A حَمْلِيَّة خَارِجِيَّة has a subject existing outside the mind and a judgement about it there ("الْإِنْسَان كَاتِب"). A حَمْلِيَّة ذِهْنِيَّة has a subject in the mind and a judgement about its mental existence ("الْإِنْسَان كُلِّيّ"). A حَمْلِيَّة حَقِيقِيَّة looks past both places and judges the fact itself ("الْأَرْبَعَة زَوْج").
+**By the existence of the subject.** A حَمْلِيَّة خَارِجِيَّة has a subject existing outside the mind and a judgement about it there ("الْإِنْسَان كَاتِب"). A حَمْلِيَّة ذِهْنِيَّة has a subject in the mind and a judgement about its existence there ("الْإِنْسَان كُلِّيّ"). A حَمْلِيَّة حَقِيقِيَّة sets aside both places and judges the fact itself ("الْأَرْبَعَة زَوْج").^[Mir p.51; Notes p.78-79.]
 
-**Another division: the مَعْدُولَة.** The negative word was set to remove the relation. When it becomes part of the subject, the predicate or both, the proposition is altered (Mir p.52): "اللَّاحَيّ جَمَاد" (subject), "زَيْد لَا عَالِم" (predicate), "اللَّاحَيّ لَا عَالِم" (both). The Notes name the three مَعْدُولَة الْمَوْضُوع, مَعْدُولَة الْمَحْمُول, مَعْدُولَة الطَّرَفَيْن. A proposition that is not altered is called مُحَصَّلَة if affirmative and بَسِيطَة if negative.
+**Another division: the مَعْدُولَة.** Affirmative and negative propositions each divide into altered and non-altered. In the altered proposition the negative word is part of the subject, the predicate or both: "اللَّاحَيّ جَمَاد" (subject), "زَيْد لَا عَالِم" (predicate), "اللَّاحَيّ لَا عَالِم" (both).^[Mir p.52.] They are named مَعْدُولَة الْمَوْضُوع, مَعْدُولَة الْمَحْمُول and مَعْدُولَة الطَّرَفَيْن, after the part that carries the negative word, as a whole is named after one of its parts.^[Mir p.52, ḥāshiyah 1; Notes p.80.] The non-altered affirmative is called مُحَصَّلَة and the non-altered negative بَسِيطَة.^[Mir p.52.]
 
-The names follow the part that carries the negative word: the proposition is named after that part, as a whole is named after one of its parts (Mir p.52, ḥāshiyah 1). A quick check is to find the negative word and ask which side it sits in. If it sits in neither side, the proposition is not altered at all.
-
-The Notes add why altering matters: the quality of a proposition is fixed by the relation that links the two sides. If the negative word has moved into a side, the relation is still affirmed, so the proposition stays affirmative until another negative word removes that relation.
+The Notes explain that the affirmation or negation of a proposition rests on the linking relation. The negative word exists to remove that relation; when it moves into one of the sides, the relation is still affirmed, and the proposition stays affirmative until another negative word removes it.^[Notes p.79.]
 
 | Form | Example | Kind |
 |---|---|---|
@@ -35,23 +33,25 @@ The Notes add why altering matters: the quality of a proposition is fixed by the
 | negative word in the predicate | زَيْد لَا عَالِم | مَعْدُولَة الْمَحْمُول (affirmative) |
 | negative word in the subject | اللَّاحَيّ جَمَاد | مَعْدُولَة الْمَوْضُوع (affirmative) |
 
+^[Table examples: Mir p.52; Notes p.80.]
+
 ## Worked examples
-1. "زَيْد فِي الدَّار": حَمْل بِالِاشْتِقَاق (the "فِي" is the intermediary). "عَمْرو طَبِيب": حَمْل بِالْمُوَاطَأَة.
-2. "الْإِنْسَان كُلِّيّ": ذِهْنِيَّة. "الْإِنْسَان كَاتِب": خَارِجِيَّة. "الْأَرْبَعَة زَوْج": حَقِيقِيَّة.
-3. "زَيْد لَا عَالِم": مَعْدُولَة الْمَحْمُول, and it is affirmative.
-4. "زَيْد لَيْسَ بِعَالِم": بَسِيطَة, a plain negative.
-5. "اللَّاحَيّ لَيْسَ بِلَا جَمَاد": a negative whose two sides are both altered (the matn's third negative example).
+1. "زَيْد فِي الدَّار": حَمْل بِالِاشْتِقَاق (the "فِي" is the intermediary). "عَمْرو طَبِيب": حَمْل بِالْمُوَاطَأَة.^[Mir p.50-51.]
+2. "الْإِنْسَان كُلِّيّ": ذِهْنِيَّة. "الْإِنْسَان كَاتِب": خَارِجِيَّة. "الْأَرْبَعَة زَوْج": حَقِيقِيَّة.^[Mir p.51.]
+3. "زَيْد لَا عَالِم": مَعْدُولَة الْمَحْمُول, and it is affirmative.^[Mir p.52.]
+4. "زَيْد لَيْسَ بِقَائِم": بَسِيطَة, a plain negative.^[Notes p.80.]
+5. "اللَّاحَيّ لَيْسَ بِلَا جَمَاد": a negative whose two sides are both altered.^[Mir p.52.]
 
 ## Common confusions
-- مَعْدُولَة looks negative but is affirmative: the relation is affirmed, only the word moved.
-- مُحَصَّلَة is always affirmative and بَسِيطَة always negative (the names apply to the non-altered form).
-- External, mental and real are about what the judgement concerns, not about whether the sentence is true.
+- مَعْدُولَة looks negative but is affirmative: the relation is affirmed, only the word moved.^[Notes p.79.]
+- مُحَصَّلَة is the non-altered affirmative and بَسِيطَة the non-altered negative.^[Mir p.52.]
+- External, mental and real are about what the judgement concerns.^[Mir p.51, ḥāshiyah 2.]
 
 ## From the ḥāshiyah
-- **Altered or plain negative?** If the copula comes after the negative particle, the proposition is a plain negative. A particle placed before the copula lifts the relation. If the particle comes after the copula it becomes part of the predicate and the proposition is altered (Mir p.52, ḥāshiyah 2).
-- **Why j and b?** The logicians use "ج" and "ب" for subject and predicate so that the rules apply to all propositions, not only to "كُلّ إِنْسَان حَيَوَان". Alif was avoided because it is silent. The order was reversed so that the letters are not taken as the meant items (Mir p.50, ḥāshiyah 1; Mir p.49, ḥāshiyah 4).
-- **Predication needs difference.** In the first predication ("الْإِنْسَان إِنْسَان") the two sides are one. The objection that predication needs difference is answered by saying the man conceived the first time differs from the man conceived the second time. The kind the sciences use is the common predication ("الْإِنْسَان نَوْع"), which is divided by essential versus accidental predicate (Mir p.51, ḥāshiyah 1).
-- **Why "baʿḍ laysa" can make an altered affirmative.** "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان" can be used to affirm non-humanity of some animals, which "لَيْسَ بَعْض" cannot do, because there the negative particle precedes the affirmation (Mir p.49, ḥāshiyah 2).
+- **Altered or plain negative?** If the copula comes after the negative particle, the proposition is a plain negative. A particle placed before the copula lifts the relation. If the particle comes after the copula it becomes part of the predicate and the proposition is altered.^[Mir p.52, ḥāshiyah 2.]
+- **Why ج and ب?** The logicians use "ج" and "ب" for subject and predicate for brevity, and so that the rules apply to all propositions, not only to "كُلّ إِنْسَان حَيَوَان".^[Mir p.50, ḥāshiyah 2.] Alif was avoided because it is silent, and the order was reversed so that the letters are not taken as the meant items.^[Mir p.49, ḥāshiyah 4.]
+- **Predication needs difference.** In the first predication ("الْإِنْسَان إِنْسَان") the two sides are one. The objection that predication needs difference is answered by saying the man conceived the first time differs from the man conceived the second time. The kind the sciences use is the common predication ("الْإِنْسَان نَوْع").^[Mir p.51, ḥāshiyah 1.]
+- **Why "بَعْض لَيْسَ" can make an altered affirmative.** "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان" can affirm non-humanity of some animals, which "لَيْسَ بَعْض" cannot do, because there the negative particle precedes the affirmation.^[Mir p.49, ḥāshiyah 2.]
 
 ## Check yourself
 :::question
@@ -67,4 +67,6 @@ Is "زَيْد لَا عَالِم" مُوجِبَة or سَالِبَة? What k
 :::
 
 ## Sources
-Notes pp. 77-81 (ch. 25). Mir scan pp. 49-52. Builds on: [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md).
+- Notes p.77-80 (ch. 25: ḥaml, its three kinds by existence, the altered proposition)
+- Mir p.49-52 (matn and ḥāshiyah on ج and ب, ḥaml, external/mental/real, altered and non-altered)
+- Builds on: [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md)

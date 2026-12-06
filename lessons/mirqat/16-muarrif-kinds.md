@@ -5,27 +5,27 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| مُعَرِّف / قَوْل شَارِح | muʿarrif / qawl shāriḥ | definition (the known conceptions combined); explanatory statement |
-| مُعَرَّف / مَحْدُود | muʿarraf / maḥdūd | the thing defined (the unknown conception) |
-| حَدّ تَامّ | ḥadd tāmm | complete definition (proximate genus + proximate differentia) |
-| حَدّ نَاقِص | ḥadd nāqiṣ | incomplete definition (remote genus + proximate differentia, or proximate differentia alone) |
-| رَسْم تَامّ | rasm tāmm | complete description (proximate genus + proprium) |
-| رَسْم نَاقِص | rasm nāqiṣ | incomplete description (remote genus + proprium, or proprium alone) |
-| تَعْرِيف حَقِيقِيّ | taʿrīf ḥaqīqī | real definition (explains the thing) |
-| تَعْرِيف لَفْظِيّ | taʿrīf lafẓī | verbal definition (explains what a word signifies) |
-| أَيُّ شَيْء | ayyu shayʾ | "which thing?": asks for the differentiating factor |
-| مَا هُوَ | mā huwa | "what is it?": asks for a specific reality |
+| مُعَرِّف / قَوْل شَارِح | muʿarrif / qawl shāriḥ | definition (the known conceptions combined); explanatory statement^[Notes p.67.] |
+| مُعَرَّف / مَحْدُود | muʿarraf / maḥdūd | the thing defined (the unknown conception)^[Notes p.67.] |
+| حَدّ تَامّ | ḥadd tāmm | complete definition (proximate genus + proximate differentia)^[Mir p.44, matn; Notes p.67.] |
+| حَدّ نَاقِص | ḥadd nāqiṣ | incomplete definition (remote genus + proximate differentia, or proximate differentia alone)^[Mir p.44, matn; Notes p.67.] |
+| رَسْم تَامّ | rasm tāmm | complete description (proximate genus + proprium)^[Mir p.44, matn; Notes p.67.] |
+| رَسْم نَاقِص | rasm nāqiṣ | incomplete description (remote genus + proprium, or proprium alone)^[Mir p.44, matn; Notes p.67-68.] |
+| تَعْرِيف حَقِيقِيّ | taʿrīf ḥaqīqī | real definition (explains the thing)^[Mir p.44, matn; Notes p.68.] |
+| تَعْرِيف لَفْظِيّ | taʿrīf lafẓī | verbal definition (explains what a word signifies)^[Mir p.44, matn; Notes p.68.] |
+| أَيُّ شَيْء | ayyu shayʾ | "which thing?": asks for the differentiating factor^[Notes p.69.] |
+| مَا هُوَ | mā huwa | "what is it?": asks for a specific reality^[Notes p.69.] |
 
 ## Explanation
-[Taysir 13](../taysir/13-muarrif-qawl-sharih.md) taught the four kinds by what they are built from, and [Taysir 10](../taysir/10-ma-huwa.md) taught that "مَا هُوَ" asks for the reality. Here the matn defines the مُعَرِّف as "what is predicated of the thing in order to give its conception". The Notes add a useful tidy-up (21.6): known taṣdīqāt are called ḥujjah, known taṣawwurāt are called muʿarrif or qawl shāriḥ, and the unknown taṣawwur that is gained is the muʿarraf.
+[Taysir 13](../taysir/13-muarrif-qawl-sharih.md) taught the four kinds by what they are built from, and [Taysir 10](../taysir/10-ma-huwa.md) taught that "مَا هُوَ" asks for the reality. Here the matn defines the مُعَرِّف as "what is predicated of the thing in order to give its conception", and says it has four kinds.^[Mir p.43, matn.] The Notes tidy the vocabulary: known taṣdīqāt are called ḥujjah, known taṣawwurāt are called muʿarrif or qawl shāriḥ, and the unknown taṣawwur that is gained is the muʿarraf.^[Notes p.67.]
 
-The four kinds follow the matn (Mir p.44). If it is made from the proximate genus and proximate differentia, it is a حَدّ تَامّ (حَيَوَان نَاطِق for إِنْسَان). From a remote genus and proximate differentia, or the differentia alone, it is a حَدّ نَاقِص (جِسْم نَاطِق or نَاطِق). From the proximate genus and a proprium, it is a رَسْم تَامّ (حَيَوَان ضَاحِك). From a remote genus and a proprium, or the proprium alone, it is a رَسْم نَاقِص (جِسْم ضَاحِك or ضَاحِك). The matn adds that the common accident never enters a definition, because it gives no distinction.
+The ḥāshiyah adds two conditions. The muʿarrif must be clearer than the thing defined, since it reveals it; so correlatives and opposites cannot define each other, nor can a thing define itself. And "to give its conception" does not mean any conception at all (otherwise the more general term would also be a definition): it means conceiving the reality, as in the complete definition, or conceiving it in a way that distinguishes it from everything else, as in the other three.^[Mir p.43, ḥāshiyah 3 and 5.]
 
-The Notes (21.8) add a second division of taʿrīf. A **حَقِيقِيّ** one is what we have just seen. A **لَفْظِيّ** one only explains what a word indicates, as when someone says "الْغَضَنْفَر الْأَسَد" (ghaḍanfar is the lion). The matn's own example is "سَعْدَانَة نَبْت" (saʿdāna is a plant).
+The four kinds follow the matn. If it is made from the proximate genus and proximate differentia, it is a حَدّ تَامّ (حَيَوَان نَاطِق for إِنْسَان). From a remote genus and proximate differentia, or the differentia alone, it is a حَدّ نَاقِص (جِسْم نَاطِق or نَاطِق). From the proximate genus and a proprium, it is a رَسْم تَامّ (حَيَوَان ضَاحِك). From a remote genus and a proprium, or the proprium alone, it is a رَسْم نَاقِص (جِسْم ضَاحِك or ضَاحِك). The matn adds that the common accident does not enter definitions, because it does not give distinction.^[Mir p.44, matn; Notes p.67-68.]
 
-A quick way to see the pattern: ask first whether the expression is made only of essentials. If it is made of all of them, it is a complete definition; of some, an incomplete one. If it is not made of essentials alone, it is a complete description when it is the proximate genus plus the proprium, and an incomplete description otherwise (Mir p.44, ḥāshiyah 4). So four questions about any given phrase settle its kind: which genus, which differentia or proprium, whether the genus is near or far, and whether anything is missing.
+The Notes add a second division of taʿrīf. A **حَقِيقِيّ** one is what we have just seen. A **لَفْظِيّ** one is meant to explain what a word signifies, as when someone says "الْغَضَنْفَر الْأَسَد" (ghaḍanfar is the lion). The matn's own example is "سَعْدَانَة نَبْت" (saʿdāna is a plant).^[Mir p.44, matn; Notes p.68.]
 
-The Notes also separate two questions (ch. 22). If a person asks about a specific māhiyyah, he uses "مَا هُوَ". If he asks about a differentiating factor, "أَيُّ شَيْء" is used. So "الْإِنْسَان أَيُّ شَيْء هُوَ؟" is answered by the differentia, نَاطِق, and "الْإِنْسَان مَا هُوَ؟" by the reality, حَيَوَان نَاطِق. The Notes give only this rule, not an example, so the pairing here is our application of it.
+The Notes also separate two questions. If a person asks about a specific مَاهِيَّة, he uses "مَا هُوَ". If he asks about a differentiating factor, "أَيُّ شَيْء" is used.^[Notes p.69.] The matn gives the example: if إِنْسَان is asked "أَيُّ شَيْء هُوَ فِي ذَاتِهِ؟", the answer is نَاطِق.^[Mir p.38, matn.]
 
 ## Diagram
 ```mermaid
@@ -37,37 +37,40 @@ H --> HN["nāqiṣ — نَاقِص — remote genus + differentia,<br>or differ
 R --> RT["tāmm — تَامّ — proximate genus + proprium"]
 R --> RN["nāqiṣ — نَاقِص — remote genus + proprium,<br>or proprium alone"]
 ```
+^[Mir p.44, matn and ḥāshiyah 4; Notes p.68.]
 
 ## Worked examples
-1. إِنْسَان: حَيَوَان نَاطِق is حَدّ تَامّ; جِسْم نَامِي نَاطِق is حَدّ نَاقِص (the genus is remote); نَاطِق alone is حَدّ نَاقِص.
-2. إِنْسَان: حَيَوَان ضَاحِك is رَسْم تَامّ; جِسْم ضَاحِك and ضَاحِك alone are رَسْم نَاقِص.
-3. "الْإِنْسَان حَيَوَان مَاشٍ" does not define: مَاشٍ is a common accident, which gives no distinction.
-4. "الْغَضَنْفَر الْأَسَد" is a تَعْرِيف لَفْظِيّ: it only says which word means what.
-5. "الْإِنْسَان أَيُّ شَيْء؟" asks for what separates man, so the answer type is the faṣl.
+1. إِنْسَان: حَيَوَان نَاطِق is حَدّ تَامّ; جِسْم نَاطِق is حَدّ نَاقِص (the genus is remote); نَاطِق alone is حَدّ نَاقِص.^[Notes p.67; Mir p.44, matn.]
+2. إِنْسَان: حَيَوَان ضَاحِك is رَسْم تَامّ; جِسْم ضَاحِك and ضَاحِك alone are رَسْم نَاقِص.^[Notes p.67-68; Mir p.44, matn.]
+3. مَاشٍ (walking) is a common accident, predicated of إِنْسَان and فَرَس, so it does not enter a definition: it gives no distinction.^[Mir p.40, matn; p.44, matn.]
+4. "الْغَضَنْفَر الْأَسَد" is a تَعْرِيف لَفْظِيّ: it only says which word means what.^[Mir p.44, matn; Notes p.68.]
+5. "الْإِنْسَان أَيُّ شَيْء هُوَ فِي ذَاتِهِ؟" asks for what separates man, so the answer is the differentia, نَاطِق.^[Mir p.38, matn.]
 
 ## Common confusions
-- حَدّ versus رَسْم depends on the differentia versus the proprium, not on how long the phrase is.
-- A "complete" kind uses the proximate genus. The proprium alone or the differentia alone is always "incomplete".
-- A لَفْظِيّ definition is not a real definition of a reality; it only gives the meaning of a word.
+- حَدّ versus رَسْم depends on the differentia versus the proprium, not on how long the phrase is.^[Mir p.44, matn.]
+- A "complete" kind uses the proximate genus. The proprium alone or the differentia alone is incomplete.^[Mir p.44, matn.]
+- A لَفْظِيّ definition is not a real definition of a reality; it only gives the meaning of a word.^[Mir p.44, matn.]
 
 ## From the ḥāshiyah
-- **Why these names?** حَدّ means "prevention": including the essentials stops foreign things entering. "Tāmm" because it mentions all the essentials, "nāqiṣ" because only some. رَسْم means "trace" (as in the trace of a house), because the proprium is an effect of the thing (Mir p.44, ḥāshiyah 1 and 3).
-- **What must a muʿarrif be?** It must be clearer than the thing defined. So correlatives (father/son) or opposites (black/white) cannot define each other, and nothing defines itself. The ancients allowed definition by an equal, a more general or a more specific term; the later scholars required it to be equal (Mir p.43, ḥāshiyah 3).
-- **What does "to give its conception" mean?** Not any conception at all, otherwise the more general term would also be a definition. It means conceiving the reality (complete definition) or conceiving it in a way that distinguishes it from everything else (the other three) (Mir p.43, ḥāshiyah 4).
-- **Why not the common accident?** A definition aims at distinction or knowledge of the essentials, and the common accident gives neither (Mir p.44, ḥāshiyah 4).
+- **Why these names?** حَدّ means "prevention": including the essentials stops foreign things entering. "Tāmm" because it mentions all the essentials, "nāqiṣ" because only some. رَسْم means "trace" (as in the trace of a house), because the proprium is an effect of the thing.^[Mir p.44, ḥāshiyah 1-3.]
+- **What must a muʿarrif be?** It must be clearer than the thing defined. So relative pairs and opposites (black and white) cannot define each other, and nothing defines itself. The ancients allowed definition by an equal, a more general or a more specific term; the later scholars required it to be equal.^[Mir p.43, ḥāshiyah 3.]
+- **What does "to give its conception" mean?** Not any conception at all, otherwise the more general term would also be a definition. It means conceiving the reality (complete definition) or conceiving it in a way that distinguishes it from everything else (the other three).^[Mir p.43, ḥāshiyah 5.]
+- **Why not the common accident?** A definition aims at distinction or knowledge of the essentials, and the common accident gives neither.^[Mir p.44, ḥāshiyah 4.]
 
 ## Check yourself
 :::question
-Name the kind: (a) جِسْم نَامِي نَاطِق for إِنْسَان, (b) حَيَوَان ضَاحِك.
+Name the kind: (a) جِسْم نَاطِق for إِنْسَان, (b) حَيَوَان ضَاحِك.
 
-(a) حَدّ نَاقِص: remote genus plus proximate differentia. (b) رَسْم تَامّ: proximate genus plus proprium.
+(a) حَدّ نَاقِص: remote genus plus proximate differentia. (b) رَسْم تَامّ: proximate genus plus proprium.^[Notes p.67-68; Mir p.44, matn.]
 :::
 
 :::question
-Why can "الْإِنْسَان مَاشٍ" not serve as a تَعْرِيف?
+Why can مَاشٍ not serve as a تَعْرِيف of إِنْسَان?
 
-مَاشٍ is a common accident. It does not distinguish man from other walkers, so it gives neither distinction nor the essentials.
+مَاشٍ is a common accident. It is predicated of man and horse, so it does not distinguish man, and it gives neither distinction nor the essentials.^[Mir p.40, matn; p.44, matn and ḥāshiyah 4.]
 :::
 
 ## Sources
-Notes pp. 67-69 (ch. 21.6-22). Mir scan pp. 43-44. Builds on: [Taysir 13](../taysir/13-muarrif-qawl-sharih.md), [Taysir 10](../taysir/10-ma-huwa.md).
+- Notes p.67-69 (ch. 21.6-22: the muʿarrif and its kinds; ayyu shayʾ versus mā huwa)
+- Mir p.43-44 (matn and ḥāshiyah on the muʿarrif, the four kinds, verbal definition); Mir p.38 (matn on ayyu shayʾ)
+- Builds on: [Taysir 13](../taysir/13-muarrif-qawl-sharih.md), [Taysir 10](../taysir/10-ma-huwa.md).

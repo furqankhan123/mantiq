@@ -1,15 +1,113 @@
 {
-  "id": "mirqat-09-murakkab-kinds",
-  "title": "The kinds of murakkab",
-  "items": [
-    {"type": "mcq", "q": "A murakkab tāmm is one from which:", "choices": ["The listener gets complete information or a demand", "Both parts are particles", "The speaker is always truthful", "No tense is understood"], "answer": 0, "explanation": "Complete means silence after it is correct: either information is complete or it is a demand.", "ref": "Notes 46; Mir p.28"},
-    {"type": "classify", "q": "Classify each utterance.", "categories": ["khabar", "inshāʾ", "murakkab nāqiṣ"], "items": [{"text": "Zayd is standing", "category": 0}, {"text": "Hit!", "category": 1}, {"text": "Servant of Zayd", "category": 2}, {"text": "Where is the book?", "category": 1}, {"text": "The sky is above us", "category": 0}], "explanation": "A khabar admits truth or falsehood; an inshāʾ (command, question etc.) does not; an incomplete compound gives no complete information.", "ref": "Notes 46-47; Mir p.28"},
-    {"type": "mcq", "q": "Which of these is not a kind of inshāʾ?", "choices": ["Amr", "Tarajjī", "Istifhām", "Khabar"], "answer": 3, "explanation": "Khabar is the other kind of complete compound.", "ref": "Notes 47; Mir p.28, ḥāshiyah 4"},
-    {"type": "short", "q": "What is the difference between tamannī and tarajjī?", "model_answer": "Tamannī is a demand for something loved without requiring that it be possible; tarajjī is a demand for something loved and possible.", "explanation": "Definitions from the ḥāshiyah.", "ref": "Mir p.28, ḥāshiyah 4"},
-    {"type": "mcq", "q": "'Servant of Zayd' is a:", "choices": ["Complete khabar", "Bound (taqyīdī) incomplete compound", "Unbound incomplete compound", "Inshāʾ"], "answer": 1, "explanation": "'Of Zayd' restricts 'servant'; this is the iḍāfī kind of the bound compound.", "ref": "Notes 47; Mir p.28"},
-    {"type": "truefalse", "q": "'In the house' is a bound (taqyīdī) compound.", "answer": false, "explanation": "A particle with a noun restricts nothing, so it is ghayr taqyīdī. The matn's placement under taqyīdī is a slip (the word 'ghayr' dropped out).", "ref": "Notes 47; Mir p.29, ḥāshiyah 2"},
-    {"type": "short", "q": "Ḥāshiyah: how is 'There is no god but God' a khabar although it cannot be false?", "model_answer": "A khabar admits truth and falsehood by its concept; the wording alone allows both, and fixing one side by what is actually reported does not take this away.", "explanation": "Concept versus matter.", "ref": "Mir p.28, ḥāshiyah 1-2"},
-    {"type": "truefalse", "q": "Ḥāshiyah: a nāqiṣ is unbound when one part is incomplete in signification, like a particle with a noun.", "answer": true, "explanation": "If both parts signify completely and one restricts the other, it is bound.", "ref": "Mir p.29, ḥāshiyah 1"},
-    {"type": "truefalse", "q": "Review (Mirqat 08): A kalimah is a kind of mufrad.", "answer": true, "explanation": "Kalimah is a mufrad with independent meaning and a tense; aḍribu is therefore not a kalimah.", "ref": "Notes 42; Mir p.22-23"}
-  ]
+ "id": "mirqat-09-murakkab-kinds",
+ "title": "The kinds of murakkab",
+ "items": [
+  {
+   "type": "mcq",
+   "q": "A murakkab tāmm is one from which:",
+   "choices": [
+    "The listener gets complete information or a demand",
+    "Both parts are particles",
+    "The speaker is always truthful",
+    "No tense is understood"
+   ],
+   "answer": 0,
+   "explanation": "Complete means silence after it is correct: either information is complete or it is a demand.",
+   "ref": "Notes p.46; Mir p.28 (Mirqat 09)"
+  },
+  {
+   "type": "classify",
+   "q": "Classify each utterance.",
+   "categories": [
+    "khabar",
+    "inshāʾ",
+    "murakkab nāqiṣ"
+   ],
+   "items": [
+    {
+     "text": "Zayd is standing",
+     "category": 0
+    },
+    {
+     "text": "Hit!",
+     "category": 1
+    },
+    {
+     "text": "Servant of Zayd",
+     "category": 2
+    },
+    {
+     "text": "Where is the book?",
+     "category": 1
+    },
+    {
+     "text": "The sky is above us",
+     "category": 0
+    }
+   ],
+   "explanation": "A khabar admits truth or falsehood; an inshāʾ (command, question etc.) does not; an incomplete compound gives no complete information.",
+   "ref": "Notes p.46-47; Mir p.28 (Mirqat 09)"
+  },
+  {
+   "type": "mcq",
+   "q": "Which of these is not a kind of inshāʾ?",
+   "choices": [
+    "Amr",
+    "Tarajjī",
+    "Istifhām",
+    "Khabar"
+   ],
+   "answer": 3,
+   "explanation": "Khabar is the other kind of complete compound.",
+   "ref": "Notes p.47; Mir p.28, ḥāshiyah 4 (Mirqat 09)"
+  },
+  {
+   "type": "short",
+   "q": "What is the difference between tamannī and tarajjī?",
+   "model_answer": "Tamannī is a demand for something loved without requiring that it be possible; tarajjī is a demand for something loved and possible.",
+   "explanation": "Definitions from the ḥāshiyah.",
+   "ref": "Mir p.28, ḥāshiyah 4 (Mirqat 09)"
+  },
+  {
+   "type": "mcq",
+   "q": "'Servant of Zayd' is a:",
+   "choices": [
+    "Complete khabar",
+    "Bound (taqyīdī) incomplete compound",
+    "Unbound incomplete compound",
+    "Inshāʾ"
+   ],
+   "answer": 1,
+   "explanation": "'Of Zayd' restricts 'servant'; this is the iḍāfī kind of the bound compound.",
+   "ref": "Notes p.47; Mir p.28 (Mirqat 09)"
+  },
+  {
+   "type": "truefalse",
+   "q": "'In the house' is a bound (taqyīdī) compound.",
+   "answer": false,
+   "explanation": "A particle with a noun restricts nothing, so it is ghayr taqyīdī. The matn's placement under taqyīdī is a slip (the word 'ghayr' dropped out).",
+   "ref": "Notes p.47; Mir p.29, ḥāshiyah 2 (Mirqat 09)"
+  },
+  {
+   "type": "short",
+   "q": "How is 'There is no god but God' a khabar although it cannot be false?",
+   "model_answer": "A khabar admits truth and falsehood by its concept; the wording alone allows both, and fixing one side by what is actually reported does not take this away.",
+   "explanation": "Concept versus matter.",
+   "ref": "Mir p.28, ḥāshiyah 1-2 (Mirqat 09)"
+  },
+  {
+   "type": "truefalse",
+   "q": "A nāqiṣ is unbound when one part is incomplete in signification, like a particle with a noun.",
+   "answer": true,
+   "explanation": "If both parts signify completely and one restricts the other, it is bound.",
+   "ref": "Mir p.29, ḥāshiyah 1 (Mirqat 09)"
+  },
+  {
+   "type": "truefalse",
+   "q": "A kalimah is a kind of mufrad.",
+   "answer": true,
+   "explanation": "Kalimah is a mufrad with independent meaning and a tense; aḍribu is therefore not a kalimah.",
+   "ref": "Notes p.42; Mir p.22-23 (Mirqat 09)"
+  }
+ ]
 }

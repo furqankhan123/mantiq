@@ -13,29 +13,31 @@
 | جِهَة | jihah | modality (see lesson 19) |
 | حِينِيَّة مُمْكِنَة | ḥīniyyah mumkinah | temporal possible: necessity of the opposite is lifted, at some times of the attribute |
 | حِينِيَّة مُطْلَقَة | ḥīniyyah muṭlaqah | temporal absolute: actual affirmation or negation at some times of the attribute |
-| تَضَادّ | taḍādd | contrariety: two universals of opposite quality (a standard term, not named in Mir or the Notes) |
-| دُخُول تَحْتَ التَّضَادّ | dukhūl taḥt al-taḍādd | subcontrariety: two particulars of opposite quality (standard term, not in the sources) |
-| تَدَاخُل | tadākhul | subalternation: universal and particular of the same quality (standard term, not in the sources) |
+| تَضَادّ | taḍādd | contrariety: two universals of opposite quality |
+| دُخُول تَحْتَ التَّضَادّ | dukhūl taḥt al-taḍādd | subcontrariety: two particulars of opposite quality |
+| تَدَاخُل | tadākhul | subalternation: universal and particular of the same quality |
+
+^[تَضَادّ, دُخُول تَحْتَ التَّضَادّ and تَدَاخُل are standard names for the relations in the square; Mir and the Notes do not name them.]
 
 ## Explanation
-[Taysir 17](../taysir/17-tanaqud-eight-unities.md) taught the definition and the eight unities. The matn (Mir p.64) defines tanāquḍ as the difference of two propositions in affirmation and negation such that, by its own nature (لِذَاتِهِ), the truth of one entails the falsity of the other and the reverse. "زَيْد قَائِم" and "زَيْد لَيْسَ بِقَائِم" is the model pair.
+[Taysir 17](../taysir/17-tanaqud-eight-unities.md) taught the definition and the eight unities. The matn defines تَنَاقُض as the difference of two propositions in affirmation and negation such that, by its own nature (لِذَاتِهِ), the truth of one entails the falsity of the other and the reverse. "زَيْد قَائِم" and "زَيْد لَيْسَ بِقَائِم" is the model pair.^[Mir p.64.] The qualifier "by its own nature" excludes pairs whose link comes through the matter.^[Mir p.64, ḥāshiyah 4.]
 
-**The eight unities.** Between two specific propositions, tanāquḍ requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. The matn gives a Persian verse to memorise them and one example for each failure. For instance: "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject. "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation. Some scholars reduce the eight to two (subject and predicate, since the rest fall under them), and al-Fārābī to one: unity of the judged relation. If the relation is one, the negation falls on the same relation as the affirmation and tanāquḍ is certain.
+**The eight unities.** Between two specific propositions, تَنَاقُض requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. The matn gives a Persian verse to memorise them and one example for each failure. For instance, "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject, and "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation.^[Mir p.65; Notes p.96-97.] Some scholars are content with two unities, subject and predicate, since the rest fall under them; others, al-Fārābī according to the ḥāshiyah, with one, the unity of the relation of judgement, because its unity entails all the others.^[Mir p.65-66; Mir p.65, ḥāshiyah 1-2.]
 
-**Quantified propositions.** Beside the unities, the two must differ in kamm (one universal, one particular), because two universals may both be false ("كُلّ حَيَوَان إِنْسَان" and "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان") and two particulars may both be true ("بَعْض الْحَيَوَان إِنْسَان" and "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان"). The Notes (29) put it as: differ in kam, kayf and jihat.
+**Quantified propositions.** Two quantified propositions must also differ in كَمّ (one universal, one particular). Two universals may both be false ("كُلّ حَيَوَان إِنْسَان" and "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان"), and two particulars may both be true ("بَعْض الْحَيَوَان إِنْسَان" and "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان"), in every matter where the subject is more general.^[Mir p.66.] The Notes put it as: they must differ in quantity, quality and modality.^[Notes p.97.]
 
-**Modal propositions.** They must also differ in modality. The matn gives these contradictories for the simple ones:
+**Modal propositions.** They must also differ in modality. The matn gives these contradictories for the simple ones:^[Mir p.66-67.]
 - ضَرُورِيَّة مُطْلَقَة ↔ مُمْكِنَة عَامَّة
 - دَائِمَة مُطْلَقَة ↔ مُطْلَقَة عَامَّة
 - مَشْرُوطَة عَامَّة ↔ حِينِيَّة مُمْكِنَة
 - عُرْفِيَّة عَامَّة ↔ حِينِيَّة مُطْلَقَة
 
-For a compound, the contradictory is a disjunction between the contradictories of its two parts, and its detail belongs to the longer works.
+For a compound, the contradictory is a vague concept between the contradictories of its two parts, and the detail belongs to the longer works.^[Mir p.67.]
 
-**Conditionals.** Two conditionals contradict when they agree in genus (connected or disjunctive) and species (luzūmiyyah, ʿinād, ittifāq) and differ in quality. The contradictory of an affirmative connected luzūmiyyah is a negative connected luzūmiyyah.
+**Conditionals.** In taking the contradictory of a conditional, genus (connected or disjunctive) and species (luzūmiyyah, ʿinād, ittifāq) must agree and quality must differ. The contradictory of an affirmative connected luzūmiyyah is a negative connected luzūmiyyah.^[Mir p.67.]
 
 ## Diagram
-The four quantified propositions and their relations (the square is not in Mir p.64-67 itself; it summarises the quantity rule and the contrary and subcontrary examples the matn gives):
+The four quantified propositions and their relations. The square summarises the quantity rule and the examples of two universals and two particulars that the matn gives.^[Mir p.66.]
 <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" style="max-width:600px;width:100%">
 <defs><marker id="sq-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor" stroke="none"/></marker></defs>
 <rect x="20" y="20" width="190" height="72" rx="6"/><rect x="390" y="20" width="190" height="72" rx="6"/>
@@ -60,28 +62,28 @@ The four quantified propositions and their relations (the square is not in Mir p
 </svg>
 
 ## Worked examples
-1. "كُلّ إِنْسَان كَاتِب" ↔ "بَعْض الْإِنْسَان لَيْسَ بِكَاتِب": مُوجِبَة كُلِّيَّة and سَالِبَة جُزْئِيَّة, contradictories.
-2. "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان" and "كُلّ حَيَوَان إِنْسَان": contraries, both false, so not contradictories.
-3. "الْخَمْر فِي الدَّنّ مُسْكِر" (in potency) and "الْخَمْر فِي الدَّنّ لَيْسَ بِمُسْكِر" (in act): no tanāquḍ, unity of potency and act is missing.
-4. "كُلّ كَاتِب مُتَحَرِّك الْأَصَابِع بِالضَّرُورَة مَا دَامَ كَاتِبًا": its contradictory is a ḥīniyyah mumkinah of opposite quality.
-5. "الزَّنْجِيّ أَسْوَد" (all of him) and "الزَّنْجِيّ لَيْسَ بِأَسْوَد" (his teeth): unity of part and whole missing.
+1. "كُلّ حَيَوَان إِنْسَان" ↔ "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان": مُوجِبَة كُلِّيَّة and سَالِبَة جُزْئِيَّة, contradictories (the matn gives "some animal is not human" against "every animal is human").^[Mir p.66.]
+2. "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان" and "كُلّ حَيَوَان إِنْسَان": two universals, both false, so not contradictories.^[Mir p.66.]
+3. "الْخَمْر فِي الدَّنّ مُسْكِر" (in potency) and "الْخَمْر فِي الدَّنّ لَيْسَ بِمُسْكِر" (in act): no تَنَاقُض, the unity of potency and act is missing.^[Mir p.65.]
+4. "كُلّ كَاتِب مُتَحَرِّك الْأَصَابِع بِالضَّرُورَة مَا دَامَ كَاتِبًا": its contradictory is a حِينِيَّة مُمْكِنَة of opposite quality.^[Mir p.67, ḥāshiyah 3.]
+5. "الزَّنْجِيّ أَسْوَد" (all of him) and "الزَّنْجِيّ لَيْسَ بِأَسْوَد" (his teeth): unity of part and whole missing.^[Mir p.65.]
 
 ## Common confusions
-- The contradictory of a universal is the particular of opposite quality, not the universal of opposite quality.
-- Contraries (A and E) can both be false but not both true. Subcontraries (I and O) can both be true but not both false. Contradictories do neither.
-- In a modal pair, adding a modality is not enough. The same modality in both would not contradict ("كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" and "لَيْسَ كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" are both true).
+- The contradictory of a universal is the particular of opposite quality, not the universal of opposite quality.^[Mir p.66.]
+- Two universals may both be false and two particulars may both be true; contradictories do neither.^[Mir p.66.]
+- In a modal pair, adding a modality is not enough. The same modality in both would not contradict: "كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" and "لَيْسَ كُلّ إِنْسَان كَاتِب بِالْإِمْكَان" are both true in that matter.^[Mir p.66, ḥāshiyah 2.]
 
 ## From the ḥāshiyah
-- **Why "naqḍ"?** The root sense is "undoing". Each contradictory undoes the other's judgement, so the word is given in the mutual form (تَنَاقُض) (Mir p.64, ḥāshiyah 1).
-- **Why "by its own nature"?** It excludes pairs where the link is through the matter. "زَيْد إِنْسَان" and "زَيْد لَيْسَ بِنَاطِق" look opposed, but only because "not rational" amounts to "not a man" (Mir p.64, ḥāshiyah 3).
-- **Why quantity rather than just non-identity?** Two particulars can be true together because the subject is more general. But the rulings depend on the concept of the proposition, and a particular judges an indeterminate part. So the difference in quantity is required as part of that concept (Mir p.66, ḥāshiyah 1).
-- **Is the contradictory of a compound a real contradictory?** The disjunction is not the true negation. A compound is a set of two opposed propositions, so its true negation is the removal of the set. The disjunction is only a necessary concomitant equal to it (Mir p.67, ḥāshiyah 3).
+- **Why "نَقْض"?** The root sense is "undoing". Each contradictory undoes the other's judgement, so the word is given in the mutual form (تَنَاقُض).^[Mir p.64, ḥāshiyah 2.]
+- **Why "by its own nature"?** It excludes pairs where the link is through the matter. "زَيْد إِنْسَان" and "زَيْد لَيْسَ بِنَاطِق" look opposed, but only because "not rational" amounts to "not a man".^[Mir p.64, ḥāshiyah 4.]
+- **Why a difference in quantity rather than just non-identity?** Two particulars can be true together because the subject is more general. But the rulings depend on the concept of the proposition, and a particular judges an indeterminate part. So the difference in quantity is required as part of that concept.^[Mir p.66, ḥāshiyah 1.]
+- **Is the contradictory of a compound a real contradictory?** The vague concept is not the true negation. A compound is a set of two opposed propositions, so its true negation is the removal of the set; the vague concept is only a necessary concomitant equal to it.^[Mir p.67, ḥāshiyah 3.]
 
 ## Check yourself
 :::question
-Give the contradictory of the مُوجِبَة كُلِّيَّة "كُلّ طَالِب مُجْتَهِد" and say why "لَا طَالِب مُجْتَهِد" is not it.
+Give the contradictory of the مُوجِبَة كُلِّيَّة "كُلّ حَيَوَان إِنْسَان" and say why "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان" is not it.
 
-"بَعْض الطَّالِب لَيْسَ بِمُجْتَهِد". "لَا طَالِب مُجْتَهِد" is its contrary, and both can be false.
+"بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان". "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان" is a universal, and two universals can both be false.
 :::
 
 :::question
@@ -91,4 +93,6 @@ What is the contradictory of the مُطْلَقَة عَامَّة?
 :::
 
 ## Sources
-Notes pp. 95-98 (ch. 29, including 29.9-29.10 on the ḥīniyyah propositions). Mir scan pp. 64-67. Builds on: [Taysir 17](../taysir/17-tanaqud-eight-unities.md).
+- Notes p.95-98 (ch. 29: تَنَاقُض, the eight unities, quantity, quality and modality; 29.9-29.10 on the ḥīniyyah propositions)
+- Mir p.64-67 (matn and ḥāshiyah on تَنَاقُض, its conditions, the modal and conditional contradictories)
+- Builds on: [Taysir 17](../taysir/17-tanaqud-eight-unities.md)

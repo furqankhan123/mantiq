@@ -16,38 +16,38 @@
 | مُشْتَرَك | mushtarak | homonym: set separately for each of several meanings |
 | مَنْقُول | manqūl | transferred word: first set for one meaning, then used for another and the first abandoned |
 | عُرْفِيّ / شَرْعِيّ / اِصْطِلَاحِيّ | ʿurfī / sharʿī / iṣṭilāḥī | transferred by general custom / by the Sharīʿah / by a specific group |
-| حَقِيقَة (literal use) | ḥaqīqah | a word used for the meaning it was set for (the Notes gloss "concrete"; unrelated to ḥaqīqah, reality, of Taysir 08) |
-| مَجَاز | majāz | a word used for another meaning, with a relation to the first (the Notes gloss "abstract") |
+| حَقِيقَة (literal use) | ḥaqīqah | a word used for the meaning it was set for^[The Notes gloss "concrete".] |
+| مَجَاز | majāz | a word used for another meaning, with a relation to the first^[The Notes gloss "abstract".] |
 | مُرْتَجَل | murtajal | improvised: set for one meaning, then moved to a second with no relation |
 | مُرَادِف / مُتَبَايِن | murādif / mutabāyin | synonyms (two words, one meaning) / dissimilar words (two words, two meanings) |
 
 ## Explanation
 [Taysir 06](../taysir/06-mufrad-and-murakkab.md) defined the مُفْرَد as a word no part of which is intended to signify a part of its meaning. Al-Mirqāt now divides it in two ways.
 
-**First division: independence of meaning.** If the meaning of a مُفْرَد is independent, so that understanding it needs nothing added, then it is an اِسْم when no tense is joined to it (زَيْد) and a كَلِمَة when one of the three times is joined (ضَرَبَ, "he hit"). If its meaning is not independent, it is an أَدَاة, called حَرْف by the grammarians (مِنْ, إِلَى). The logicians' كَلِمَة is narrower than the grammarians' فِعْل: أَضْرِبُ is a فِعْل in grammar but a مُرَكَّب in logic, because its parts signify parts of its meaning (the hamzah the speaker, ض ر ب the act). A كَلِمَة must be a مُفْرَد.
+**First division: independence of meaning.** If the meaning of a مُفْرَد is independent, so that understanding it needs nothing added, then it is an اِسْم when none of the three times is joined to it (زَيْد) and a كَلِمَة when one is (ضَرَبَ, "he hit"). If its meaning is not independent, it is an أَدَاة in the logicians' usage and a حَرْف in the grammarians' (مِنْ, إِلَى).^[Mir p.22; Notes p.42.] The logicians' كَلِمَة is narrower than the grammarians' فِعْل: أَضْرِبُ is a فِعْل in grammar but not a كَلِمَة in logic, because the كَلِمَة is a type of مُفْرَد and أَضْرِبُ is a مُرَكَّب, its parts signifying parts of its meaning (the hamzah the speaker, ض ر ب the act).^[Mir p.23 matn; Notes p.42.]
 
-**Second division: unity of meaning.** A مُفْرَد has either one meaning (مُتَّحِدُ الْمَعْنَى) or several (مُتَكَثِّرُ الْمَعْنَى).
+**Second division: unity of meaning.** A مُفْرَد has either one meaning (مُتَّحِدُ الْمَعْنَى) or many (مُتَكَثِّرُ الْمَعْنَى).^[Mir p.23 matn.]
 
 One meaning has three kinds.
-1. عَلَم: the meaning is specific, as in زَيْد or بَغْدَاد.
-2. مُتَوَاطِئ: the meaning is non-specific and applies to all its members equally, as إِنْسَان to Zayd, ʿAmr and Bakr.
-3. مُشَكِّك: the meaning is non-specific but its members are unequal in it, as أَبْيَض: snow is whiter than an elephant's tooth. The mind sees one meaning (like a مُتَوَاطِئ) and an uneven application (like a مُشْتَرَك), so it is in doubt, hence the name.
+1. عَلَم: the meaning is specific, as in زَيْد or بَغْدَاد.^[Mir p.24 matn; Notes p.43.]
+2. مُتَوَاطِئ: the meaning is non-specific and applies equally to all its members, as إِنْسَان to زَيْد, عَمْرو and بَكْر.^[Mir p.24 matn.]
+3. مُشَكِّك: the meaning is non-specific but applies to its members unequally, by priority, primacy, intensity or increase, as البَيَاض to snow and ivory.^[Mir p.24 matn; Notes p.43 has "white" and "black", snow being whiter than an elephant's tooth.] Looking at the shared meaning, the mind takes it for a مُتَوَاطِئ; looking at the difference, for a مُشْتَرَك. So it is in doubt, hence the name.^[Mir p.25, ḥāshiyah 3; Notes p.43-44.]
 
 Several meanings has four kinds.
-1. مُشْتَرَك: set separately for each meaning, as عَيْن (gold, eye, knee).
-2. مَنْقُول: set for one meaning, then used for a second, the first being abandoned. The mover decides the sub-kind: general people (دَابَّة, once anything that crawls, now a four-legged animal), the Sharīʿah (صَلَاة, once supplication, now the prescribed worship) or a group (اِسْم, moved by the grammarians).
-3. حَقِيقَة: the first meaning is not abandoned and the word is used in it, as أَسَد for the predatory animal.
-4. مَجَاز: the same word used in the second meaning, as أَسَد for a brave man.
+1. مُشْتَرَك: set separately for each meaning, as عَيْن (gold, the eye, the knee).^[Mir p.25 matn; Notes p.44.]
+2. مَنْقُول: set first for one meaning, then used for a second because of a relation between them, until the second becomes familiar and the first is abandoned.^[Mir p.25 matn.] By the agent of transfer it is of three kinds: عُرْفِيّ (general custom: دَابَّة, once what crawls on the earth, then the four-legged animal), شَرْعِيّ (the lawgiver: صَلَاة, once supplication, then specific acts of worship) and اِصْطِلَاحِيّ (a specific group: اِسْم, once "height", then the grammarians' word).^[Mir p.25-26 matn; Notes p.45.]
+3. حَقِيقَة: if the second use is not familiar and the first is not abandoned, the word used in the first meaning is حَقِيقَة, as أَسَد for the predatory animal.^[Mir p.26 matn; Notes p.45.]
+4. مَجَاز: the same word used in the second meaning, as أَسَد for a brave man.^[Mir p.26 matn; Notes p.45.]
 
-Finally, by comparing two words: مُرَادِف when they share one meaning (أَسَد، لَيْث) and مُتَبَايِن when their meanings differ (إِنْسَان، حَجَر).
+Finally, by comparing two words: مُرَادِف when several words share one meaning (أَسَد, لَيْث) and مُتَبَايِن when their meanings differ (إِنْسَان, حَجَر).^[Mir p.26 matn; Notes p.45-46.]
 
 ## Worked examples
-- مِنْ: no independent meaning, so أَدَاة.
-- مُحَمَّد: independent, no tense, one specific person: اِسْم and عَلَم.
-- أَسْوَد (black): one meaning, unequal in its members: مُشَكِّك.
-- أَسَد said of a lion and then of a brave man: the first use is حَقِيقَة, the second مَجَاز.
-- جَعْفَر as a person's name, once a small stream: مُرْتَجَل (Mir p.26, ḥāshiyah 5).
-- اِسْم: language gave it the sense of "height" (Mir p.27 matn), then the grammarians moved it, so it is مَنْقُول اِصْطِلَاحِيّ.
+- مِنْ: no independent meaning, so أَدَاة.^[Notes p.42.]
+- زَيْد: independent meaning, no tense, one specific person: اِسْم and عَلَم.^[Notes p.42-43.]
+- أَبْيَض (white): one meaning, unequal in its members, since snow is whiter than an elephant's tooth: مُشَكِّك.^[Notes p.43.]
+- أَسَد said of a lion and then of a brave man: the first use is حَقِيقَة, the second مَجَاز.^[Notes p.45.]
+- جَعْفَر as a person's name, once a small stream: مُرْتَجَل.^[Mir p.25, ḥāshiyah 5.]
+- اِسْم: language gave it the sense of "height", then the grammarians moved it, so it is مَنْقُول اِصْطِلَاحِيّ.^[Mir p.26 matn; Notes p.45.]
 
 ## Diagram
 ```mermaid
@@ -71,29 +71,32 @@ D2 --> E["ʿurfī / sharʿī / iṣṭilāḥī"]
 ```
 
 ## Common confusions
-- The ʿalam is a one-meaning مُفْرَد, and the matn's examples include هَذَا and هُوَ; the ḥāshiyah says this is why it prefers the name "true particular" (Mir p.24, ḥāshiyah 2).
-- مُتَوَاطِئ does not mean "no difference at all": four men exceed one man, but the difference excluded is that of priority, intensity or increase.
-- مُشْتَرَك has several settings, مَنْقُول one setting plus a move, مَجَاز one setting plus an occasional second use.
+- The عَلَم is a one-meaning مُفْرَد, and the matn's examples include هَذَا and هُوَ; the ḥāshiyah says this is why it prefers the name "true particular".^[Mir p.24, ḥāshiyah 2.]
+- مُتَوَاطِئ does not mean "no difference at all": the application to four individuals exceeds that to one, but the difference excluded is that of priority, intensity or increase.^[Mir p.24, ḥāshiyah 3.]
+- مُشْتَرَك has several settings, مَنْقُول one setting plus a move, مَجَاز one setting plus an occasional second use.^[Mir p.25-26 matn.]
 - Do not mix a مُفْرَد's kinds with the مُرَكَّب's (lesson 09).
 
 ## From the ḥāshiyah
-- Why "first" in "joined to a time" matters: the time must be joined primarily by the setting of the word. This excludes verb-nouns such as صَهْ (be silent) and participles, which do not carry time by their own setting (Mir p.22, ḥāshiyah 2).
-- Grammarians look at the wording first and call أَضْرِبُ a فِعْل; logicians look at the meaning first, which is a whole statement with speaker, act and relation, so it is compound. يَضْرِبُ is a كَلِمَة for both (Mir p.23, ḥāshiyah 1-2).
-- A مُشَكِّك puts the mind in doubt because its members share the root of the meaning and differ in priority, intensity or increase. Looking at the agreement it seems a مُتَوَاطِئ, at the difference a مُشْتَرَك (Mir p.25, ḥāshiyah 3).
-- A مَجَاز needs a relation (عَلَاقَة) between the first and second meanings so the mind can pass from one to the other; otherwise one could say "take this horse" while pointing at a book (Mir p.27, ḥāshiyah 2).
+- Why "first" in "joined to a time" matters: the time must be joined primarily by the setting of the word. This excludes verb-nouns such as صَهْ (be silent) and participles, which do not carry time by their own setting.^[Mir p.22, ḥāshiyah 2.]
+- Grammarians look at the wording first and call أَضْرِبُ a فِعْل; logicians look at the meaning first, which is a whole statement with speaker, act and relation, so it is compound. يَضْرِبُ is a كَلِمَة for both.^[Mir p.23, ḥāshiyah 1-2.]
+- A مُشَكِّك puts the mind in doubt because its members share the root of the meaning and differ in priority, intensity or increase. Looking at the agreement it seems a مُتَوَاطِئ, at the difference a مُشْتَرَك.^[Mir p.25, ḥāshiyah 3.]
+- A مَجَاز needs a relation (عَلَاقَة) between the first and second meanings so the mind can pass from one to the other; otherwise one could say "take this horse" while pointing at a book.^[Mir p.27, ḥāshiyah 2.]
 
 ## Check yourself
 :::question
 Name the kind of مُفْرَد for each: إِلَى, ضَرَبَ, زَيْد, عَيْن.
 
-إِلَى is أَدَاة, ضَرَبَ is كَلِمَة, زَيْد is اِسْم and عَلَم, عَيْن is مُشْتَرَك.
+إِلَى is أَدَاة, ضَرَبَ is كَلِمَة, زَيْد is اِسْم and عَلَم, عَيْن is مُشْتَرَك.^[Notes p.42-44.]
 :::
 
 :::question
 How does a مَنْقُول differ from a مَجَاز?
 
-In a مَنْقُول the second meaning becomes familiar and the first is abandoned; in a مَجَاز the first is not abandoned and the word is used now in one meaning, now in the other.
+In a مَنْقُول the second meaning becomes familiar and the first is abandoned; in a مَجَاز the first is not abandoned and the word is used now in one meaning, now in the other.^[Mir p.25-26 matn.]
 :::
 
 ## Sources
-Notes p42-46 (ch. 12); Mir scan p22-27 (matn and ḥāshiyah). Builds on: Taysir 06.
+- Notes p.42-46 (ch. 12: the three kinds of مُفْرَد; one-meaning and many-meaning words; synonyms)
+- Mir p.22-27 (matn and ḥāshiyah on اِسْم, كَلِمَة, أَدَاة, the one- and many-meaning kinds, مَجَاز, synonyms)
+
+Builds on: Taysir 06
