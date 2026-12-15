@@ -20,9 +20,9 @@
 ## Explanation
 Two propositions are in تَنَاقُض when they differ in such a way that, if one is called true, the other must be called false, and if one is called false, the other must be called true. "Zaid is a scholar" and "Zaid is not a scholar" are an example. Each is the نَقِيض of the other, and together they are نَقِيضَيْن. They can never be true together and never false together: Zaid cannot be both a scholar and not a scholar, nor neither.^[Taiseer p.32-33; Tashil p.40-41; Tamreen p.46.]
 
-Tamreen lists the conditions. One proposition must be affirmative (مُوجِبَة) and the other negative (سَالِبَة); two affirmatives or two negatives do not contradict. If both are quantified (مَحْصُورَة), one must be universal (كُلِّيَّة) and the other particular (جُزْئِيَّة). If both are specific (مَخْصُوصَة), they must agree in the eight unities.^[Tamreen p.46.]
+The conditions are as follows. One proposition must be affirmative (مُوجِبَة) and the other negative (سَالِبَة); two affirmatives or two negatives do not contradict. If both are quantified (مَحْصُورَة), one must be universal (كُلِّيَّة) and the other particular (جُزْئِيَّة). If both are specific (مَخْصُوصَة), they must agree in the eight unities.^[Tamreen p.46.]
 
-**The eight unities** (the Persian verse names subject, predicate, place, condition, relation, part and whole, potential and actual, and time).^[Taiseer p.32; Tashil p.41.] Taiseer and Tashil explain them in this order:
+**The eight unities** (the Persian verse names subject, predicate, place, condition, relation, part and whole, potential and actual, and time).^[Taiseer p.32; Tashil p.41.] They are explained in this order:
 
 1. **Subject.** "Zaid is standing" / "Amr is not standing": no contradiction.^[Taiseer p.33.]
 2. **Predicate.** "Zaid is standing" / "Zaid is not sitting": no contradiction.^[Taiseer p.33.]

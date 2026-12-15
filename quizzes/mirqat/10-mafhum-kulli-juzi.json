@@ -47,7 +47,7 @@
      "category": 4
     }
    ],
-   "explanation": "The Notes give six kinds; the Necessary Being is the one with one individual and no other possible.",
+   "explanation": "There are six kinds; the Necessary Being is the one with one individual and no other possible.",
    "ref": "Notes p.50-51; Mir p.30-31 (Mirqat 10)"
   },
   {
@@ -72,14 +72,14 @@
   },
   {
    "type": "short",
-   "q": "Define tashakhkhuṣ and shakhṣ with the Notes' example.",
+   "q": "Define tashakhkhuṣ and shakhṣ with the book's example.",
    "model_answer": "Tashakhkhuṣ is an accident by which individuals of one reality are told apart (tall, short, thin). Shakhṣ is reality plus tashakhkhuṣ: Zayd is ḥayawān nāṭiq (reality) plus being tall.",
    "explanation": "Both are needed for the entity of Zayd.",
    "ref": "Notes p.52-53 (Mirqat 10)"
   },
   {
    "type": "mcq",
-   "q": "In the Notes' example, what is the ḥaqīqah of water?",
+   "q": "In the example given, what is the ḥaqīqah of water?",
    "choices": [
     "Being clear",
     "Hydrogen and oxygen together",

@@ -5,7 +5,7 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| لَفْظ | lafẓ | word, a pronounced expression (the Notes: that which a human articulates) |
+| لَفْظ | lafẓ | word, a pronounced expression (that which a human articulates)^[Notes p.40.] |
 | مُفْرَد | mufrad | simple word: no part of it is intended to signify a part of its meaning |
 | مُرَكَّب | murakkab | compound word: its parts are intended to signify parts of its meaning |
 | مَعْنَى مَقْصُود | maʿnā maqṣūd | the intended meaning |
@@ -20,7 +20,7 @@
 
 **The four conditions of the مُرَكَّب.** The ḥāshiyah sums up the definition in four conditions: the word has a part; that part signifies a meaning; that meaning is a part of the intended meaning of the word; and the part's signification of that part is itself intended.^[Mir p.21, ḥāshiyah 4.] It then lists what falls outside the مُرَكَّب: a word with no part, like the interrogative hamzah; a word whose part signifies nothing, like زَيْد; and a word whose part signifies a meaning that is not part of the intended meaning, like عَبْدُ اللّٰه as a proper name.^[Mir p.21, ḥāshiyah 4.] A fourth case continues on the next page: a word whose part signifies a part of the intended meaning, but not intentionally, like حَيَوَان نَاطِق used as a name. All four belong under the مُفْرَد, though the author was lenient in exhausting the divisions and did not mention the last among the simple words.^[Mir p.22, ḥāshiyah 1.]
 
-**The Notes' list.** The Notes divide the مُفْرَد into five scenarios: a word with no parts (the interrogative hamzah); a word with parts whose intended meaning has none (الله, whose entity has no parts); a word and meaning that both have parts, where no part of the word signifies a part of the meaning (زَيْد); a part that signifies a part of the meaning, but the meaning is not the intended one (عَبْدُ اللّٰه as a name); and a part that signifies a part of the intended meaning without that signification being intended (حَيَوَان نَاطِق as a name).^[Notes p.40-41. The Notes number five scenarios, inserting الله, where the ḥāshiyah's list has four.] The Notes define the مُرَكَّب as a word a part of which signifies a part of the intended meaning, as in زَيْدٌ قَائِمٌ.^[Notes p.41.]
+**The five scenarios.** The مُفْرَد divides into five scenarios: a word with no parts (the interrogative hamzah); a word with parts whose intended meaning has none (الله, whose entity has no parts); a word and meaning that both have parts, where no part of the word signifies a part of the meaning (زَيْد); a part that signifies a part of the meaning, but the meaning is not the intended one (عَبْدُ اللّٰه as a name); and a part that signifies a part of the intended meaning without that signification being intended (حَيَوَان نَاطِق as a name).^[Notes p.40-41. The Notes number five scenarios, inserting الله, where the ḥāshiyah's list has four.] The مُرَكَّب is defined as a word a part of which signifies a part of the intended meaning, as in زَيْدٌ قَائِمٌ.^[Notes p.41.]
 
 ## Matn
 
@@ -55,7 +55,7 @@ flowchart LR
 ## Common confusions
 - Meaningful parts do not make a word compound: the part's signification of a part of the meaning must be intended.
 - A part that matches a part of the meaning is still not enough in the fourth case: the intention is missing.
-- The Notes' extra scenario, الله, is different because it is the meaning that has no parts; do not mix it into the four conditions of the ḥāshiyah.^[Notes p.40.]
+- The extra fifth scenario, الله, is different because it is the meaning that has no parts; do not mix it into the four conditions of the ḥāshiyah.^[Notes p.40.]
 - A name made of two words, like عَبْدُ اللّٰه, is still a مُفْرَد when its parts are not intended to signify parts of the named person.^[Mir p.21.]
 
 ## From the ḥāshiyah

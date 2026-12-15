@@ -15,7 +15,7 @@
 | جُزْئِيّ إِضَافِيّ | juzʾī iḍāfī | relational particular: whatever is more specific and falls under something more general |
 
 ## Explanation
-[Taysir 12](../taysir/12-universal-relations.md) taught the four relations through individuals. Al-Mirqāt states them with the matn's own pairs. The Notes first list the standard realities used in the examples: جَوْهَر (substance), جِسْم (body: what accepts height, breadth and depth), جِسْم نَامِي (any body that grows), حَيَوَان (a growing body that senses and moves by choice), إِنْسَان = حَيَوَان نَاطِق, فَرَس = حَيَوَان صَاهِل, أَسَد = حَيَوَان مُفْتَرِس, حِمَار = حَيَوَان نَاهِق, غَنَم and بَقَر.^[Notes p.53-54.]
+[Taysir 12](../taysir/12-universal-relations.md) taught the four relations through individuals. Al-Mirqāt states them with the matn's own pairs. It first lists the standard realities used in the examples: جَوْهَر (substance), جِسْم (body: what accepts height, breadth and depth), جِسْم نَامِي (any body that grows), حَيَوَان (a growing body that senses and moves by choice), إِنْسَان = حَيَوَان نَاطِق, فَرَس = حَيَوَان صَاهِل, أَسَد = حَيَوَان مُفْتَرِس, حِمَار = حَيَوَان نَاهِق, غَنَم and بَقَر.^[Notes p.53-54.]
 
 **The four relations**, with the matn's tests: take two universals; then either each applies to whatever the other applies to, or one applies to all that the other does and not conversely, or neither applies to anything the other applies to, or some of each applies to some of the other.^[Mir p.32-33 matn; Notes p.54-55.]
 1. تَسَاوِي: each applies to whatever the other applies to (إِنْسَان, نَاطِق: every man is rational and every rational is a man).

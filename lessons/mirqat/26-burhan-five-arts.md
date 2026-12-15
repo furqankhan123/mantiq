@@ -135,7 +135,7 @@ Y --> R["tajribiyyāt — تَجْرِيبِيَّات (repeated trial)"]
 - From the cause: "Zayd is feverish, because he has corrupted humours; every one with corrupted humours is feverish". From the effect: "Zayd has corrupted humours, because he is feverish; every feverish one has corrupted humours".^[Mir p.93, matn.]
 
 ## Common confusions
-- Demonstration is not limited to self-evident premises; theoretical ones that end in self-evident ones also qualify.^[Mir p.88, matn.] The Notes put it more briefly, as a syllogism of the self-evident premises.^[Notes p.115.]
+- Demonstration is not limited to self-evident premises; theoretical ones that end in self-evident ones also qualify.^[Mir p.88, matn.] More briefly, it is a syllogism of the self-evident premises.^[Notes p.115.]
 - Renowned premises resemble primary truths but may be false; primary truths are always true.^[Mir p.94, ḥāshiyah 2; Mir p.95, ḥāshiyah 1.]
 - A compound of two kinds of premise follows the weaker: certain with probable gives rhetoric.^[Mir p.111, ḥāshiyah 1.]
 - Whether a demonstration is from the cause or from the effect depends on whether the middle term is the cause in reality, not on its form.^[Mir p.93, matn and ḥāshiyah 2-3.]

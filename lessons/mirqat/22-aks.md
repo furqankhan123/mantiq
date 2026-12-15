@@ -6,8 +6,8 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | عَكْس | ʿaks | the converse (the result of conversion); the book uses the word for the act of converting (Notes: "switching") |
-| عَكْس مُسْتَوِي | ʿaks mustawī | simple conversion: making the second part of a proposition the first and the first the second, keeping truth and quality (Notes: "equivalent conversion"; also called عَكْس مُسْتَقِيم) |
-| عَكْس نَقِيض | ʿaks naqīḍ | contrapositive conversion: making the negation of the first part second and the negation of the second part first, keeping truth and quality (Notes: "reverse contradiction") |
+| عَكْس مُسْتَوِي | ʿaks mustawī | simple conversion: making the second part of a proposition the first and the first the second, keeping truth and quality (also "equivalent conversion"; also called عَكْس مُسْتَقِيم) |
+| عَكْس نَقِيض | ʿaks naqīḍ | contrapositive conversion: making the negation of the first part second and the negation of the second part first, keeping truth and quality (also "reverse contradiction") |
 | نَقِيض | naqīḍ | contradictory (negation) of a part |
 | صِدْق | ṣidq | truth |
 | كَيْف | kayf | quality: whether a proposition is affirmative or negative |

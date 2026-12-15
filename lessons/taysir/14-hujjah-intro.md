@@ -16,9 +16,9 @@ The first part of the course (lessons 1 to 13) was about تَصَوُّرَات,
 
 A footnote on the heading explains the word: تَصْدِيقَات is the plural of تَصْدِيق, and because the singular is not a rational being, the plural takes the أَلِف-تَاء ending.^[Taiseer p.26, footnote 1 (partly unclear in the digest).]
 
-The answer is the حُجَّة. When two or more known assents are arranged so that an unknown matter is learned from them, the known assents are called حُجَّة or دَلِيل.^[Taiseer p.26.] Tashil states the same and names the unknown assent that is learned the نَتِيجَة, the conclusion.^[Tashil p.32 (printed p.30).]
+The answer is the حُجَّة. When two or more known assents are arranged so that an unknown matter is learned from them, the known assents are called حُجَّة or دَلِيل.^[Taiseer p.26.] The unknown assent that is learned is called the نَتِيجَة, the conclusion.^[Tashil p.32 (printed p.30).]
 
-Taiseer's example: we know that man is a living thing, and we know that every living thing has a body. From these two we learn that man has a body.^[Taiseer p.26.] Tashil words it as "every living thing is body-possessing" and "every human is living"; joined together they yield the previously unknown assent "every human is body-possessing". The first two together are the دَلِيل and حُجَّة for the third, which is the نَتِيجَة.^[Tashil p.32, footnote 1.]
+Example: we know that man is a living thing, and we know that every living thing has a body. From these two we learn that man has a body.^[Taiseer p.26.] It can also be worded as "every living thing is body-possessing" and "every human is living"; joined together they yield the previously unknown assent "every human is body-possessing". The first two together are the دَلِيل and حُجَّة for the third, which is the نَتِيجَة.^[Tashil p.32, footnote 1.]
 
 The parallel with lesson 13 is exact:
 
@@ -30,8 +30,8 @@ The parallel with lesson 13 is exact:
 The plural "known assents" matters: a حُجَّة is built from two or more assents, not one. What the next lessons need first is the raw material, the assents themselves, which are expressed as قَضَايَا (propositions); lesson 15 begins them.^[Taiseer p.26, which moves directly from the حُجَّة to the قَضِيَّة; Tamreen p.37 holds only the section title تَصْدِيقَات.]
 
 ## Worked examples
-1. **Taiseer's argument.** Known: "man is living" and "every living thing has a body". Learned: "man has a body". The two known assents are the حُجَّة; the third is the نَتِيجَة.^[Taiseer p.26.]
-2. **Tashil's wording.** Known: "every living thing is body-possessing" and "every human is living". نَتِيجَة: "every human is body-possessing".^[Tashil p.32.]
+1. **First wording.** Known: "man is living" and "every living thing has a body". Learned: "man has a body". The two known assents are the حُجَّة; the third is the نَتِيجَة.^[Taiseer p.26.]
+2. **Second wording.** Known: "every living thing is body-possessing" and "every human is living". نَتِيجَة: "every human is body-possessing".^[Tashil p.32.]
 3. **Contrast.** Joining حَيَوَان and نَاطِق to learn إِنْسَان is a مُعَرِّف (conceptions), not a حُجَّة (assents).^[Taiseer p.24 (lesson 13) against p.26.]
 
 ## Common confusions

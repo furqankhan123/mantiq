@@ -14,10 +14,10 @@
 | حُجَّة / دَلِيل | ḥujjah / dalīl | proof (two names for it): the arranged form of assents |
 | مُعَرَّف | muʿarraf | the thing defined (the unknown conception) |
 | نَتِيجَة | natījah | conclusion (the unknown assent that is learned) |
-| مَوْضُوع / مَحْمُول | mawḍūʿ / maḥmūl | subject / predicate (the Notes pair these with grammar's mubtadaʾ / khabar) |
+| مَوْضُوع / مَحْمُول | mawḍūʿ / maḥmūl | subject / predicate (paired with grammar's mubtadaʾ / khabar)^[Notes p.32.] |
 
 ## Explanation
-[Taysir 02](../taysir/02-tasawwur-tasdiq-divisions.md) and [Taysir 03](../taysir/03-nazar-fikr-mantiq.md) taught that each of تَصَوُّر and تَصْدِيق is either بَدِيهِيّ (needs no definition or proof) or نَظَرِيّ (needs thought), and that combining known items to reach an unknown is نَظَر or فِكْر. The Notes give four kinds in all. Their examples: a self-evident conception is heat and cold, scent and stench, sweetness and bitterness; a theoretical one is angel, jinn.^[Notes p.30.] Mir's matn gives heat and cold, and jinn and angels.^[Mir p.9.] Mir's matn gives as self-evident assents "the whole is greater than the part" and "two is half of four", and as theoretical assents "the world is originated" and "the maker exists".^[Mir p.9.] The Notes add "fire is hot", "sugar is sweet" (self-evident) and "the universe is not from forever", "a creator is present" (theoretical).^[Notes p.31.]
+[Taysir 02](../taysir/02-tasawwur-tasdiq-divisions.md) and [Taysir 03](../taysir/03-nazar-fikr-mantiq.md) taught that each of تَصَوُّر and تَصْدِيق is either بَدِيهِيّ (needs no definition or proof) or نَظَرِيّ (needs thought), and that combining known items to reach an unknown is نَظَر or فِكْر. There are four kinds in all. Examples: a self-evident conception is heat and cold, scent and stench, sweetness and bitterness; a theoretical one is angel, jinn.^[Notes p.30.] Mir's matn gives heat and cold, and jinn and angels.^[Mir p.9.] Mir's matn gives as self-evident assents "the whole is greater than the part" and "two is half of four", and as theoretical assents "the world is originated" and "the maker exists".^[Mir p.9.] Further examples: "fire is hot", "sugar is sweet" (self-evident) and "the universe is not from forever", "a creator is present" (theoretical).^[Notes p.31.]
 
 **What is a تَصْدِيق made of?** Mir states two views. According to the philosophers (الْحُكَمَاء), تَصْدِيق is the judgement accompanying the conceptions, so the three conceptions are a condition of it but not part of it. Imām al-Rāzī says it is the whole of the judgement together with the conceptions of the sides. For "Zayd is standing" you have three items of knowledge: Zayd, the meaning of "standing", and the linking meaning.^[Mir p.8.] The philosopher says تَصْدِيق is only the perception of the link; the Imām says it is all three.^[Mir p.9; Notes p.31.]
 
@@ -25,7 +25,7 @@
 
 **Why logic is needed.** Not every arrangement is correct. Two reasoners reach contradictory results: one proves the world originated; another claims it is eternal. One of them must be wrong, so human nature alone cannot tell error from truth, and we need a rule that protects against error in thought.^[Mir p.11-12.] That rule is manṭiq.
 
-**Synonymous terms.** The Notes tell us the grammarian's مُبْتَدَأ is the logician's مَوْضُوع, and the grammarian's خَبَر is the مَحْمُول. The link between them is the حُكْم, also called نِسْبَة حُكْمِيَّة or the linking meaning.^[Notes p.32.]
+**Synonymous terms.** The grammarian's مُبْتَدَأ is the logician's مَوْضُوع, and the grammarian's خَبَر is the مَحْمُول. The link between them is the حُكْم, also called نِسْبَة حُكْمِيَّة or the linking meaning.^[Notes p.32.]
 
 ## Matn
 
@@ -70,8 +70,8 @@ flowchart TD
 ## Common confusions
 - بَدِيهِيّ means needing no thought, no definition and no proof.^[Notes p.30-31.]
 - Rāzī held that all conceptions are self-evident, so for him the division of تَصَوُّر into بَدِيهِيّ and نَظَرِيّ is hidden; Mir's author adds the example of jinn and angels to show theoretical conceptions exist.^[Mir p.9, ḥāshiyah 3.]
-- The Notes' tea example illustrates Rāzī's view: knowing only the sugar is not knowing "tea"; one needs all the linked parts.^[Notes p.31.]
-- The Notes' definition of نَظَر says the known matters may be تَصَوُّر or تَصْدِيق: reflection works on both kinds.^[Notes p.31.]
+- The tea example illustrates Rāzī's view: knowing only the sugar is not knowing "tea"; one needs all the linked parts.^[Notes p.31.]
+- The definition of نَظَر says the known matters may be تَصَوُّر or تَصْدِيق: reflection works on both kinds.^[Notes p.31.]
 
 ## From the ḥāshiyah
 - **Why both kinds must exist.** If every item were self-evident we would never need reflection to acquire a science; if every item were theoretical we would fall into circularity or infinite regress, both impossible.^[Mir p.9, ḥāshiyah 2.]

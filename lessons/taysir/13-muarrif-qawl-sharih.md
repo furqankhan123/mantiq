@@ -17,7 +17,7 @@
 | خَاصَّة | khāṣṣah | proprium |
 
 ## Explanation
-Lessons 1 to 12 dealt with single conceptions (تَصَوُّرَات). This lesson closes that part by asking how an unknown conception is learned. The book's answer: when two or more known conceptions are arranged in order and an unknown conception is learned from them, those known conceptions are called the مُعَرِّف or قَوْل شَارِح.^[Taiseer p.24; Tamreen p.34.] The Tashil adds that the unknown conception is the مُعَرَّف, and that مُعَرِّف and قَوْل شَارِح are also called تَعْرِيف.^[Tashil p.30 (printed p.28), footnote 1.]
+Lessons 1 to 12 dealt with single conceptions (تَصَوُّرَات). This lesson closes that part by asking how an unknown conception is learned. The book's answer: when two or more known conceptions are arranged in order and an unknown conception is learned from them, those known conceptions are called the مُعَرِّف or قَوْل شَارِح.^[Taiseer p.24; Tamreen p.34.] The unknown conception is the مُعَرَّف, and مُعَرِّف and قَوْل شَارِح are also called تَعْرِيف.^[Tashil p.30 (printed p.28), footnote 1.]
 
 The book's example: you know حَيَوَان and نَاطِق. Combining them as حَيَوَان نَاطِق gives knowledge of the reality of the unknown إِنْسَان, so حَيَوَان نَاطِق is the مُعَرِّف of إِنْسَان.^[Taiseer p.24; Tashil p.30.]
 

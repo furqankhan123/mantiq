@@ -15,7 +15,7 @@
 | صُغْرَى / كُبْرَى | ṣughrā / kubrā | minor premise / major premise |
 
 ## Explanation
-**The four figures.** Once the premises of a قِيَاس are set out, the position of the حَدّ أَوْسَط (middle term) in the صُغْرَى (minor premise) and the كُبْرَى (major premise) gives the شَكْل (figure), and there are four. In the first, the middle term is the predicate of the صُغْرَى and the subject of the كُبْرَى. In the second it is the predicate in both. In the third it is the subject in both. In the fourth it is the subject of the صُغْرَى and the predicate of the كُبْرَى.^[Taiseer p.40; Tashil p.49-50; Tamreen p.54.] Taiseer adds a simple method for remembering this.^[Taiseer p.40, footnote 1.]
+**The four figures.** Once the premises of a قِيَاس are set out, the position of the حَدّ أَوْسَط (middle term) in the صُغْرَى (minor premise) and the كُبْرَى (major premise) gives the شَكْل (figure), and there are four. In the first, the middle term is the predicate of the صُغْرَى and the subject of the كُبْرَى. In the second it is the predicate in both. In the third it is the subject in both. In the fourth it is the subject of the صُغْرَى and the predicate of the كُبْرَى.^[Taiseer p.40; Tashil p.49-50; Tamreen p.54.] There is a simple method for remembering this.^[Taiseer p.40, footnote 1.]
 
 | Figure | Middle term is | Example (premises → conclusion) |
 |---|---|---|
@@ -24,7 +24,7 @@
 | third | subject in both | every human is living; some humans are writers → some living things are writers^[Taiseer p.40; Tashil p.50; Tamreen p.54.] |
 | fourth | subject in صُغْرَى, predicate in كُبْرَى | every human is living; some writers are human → some living things are writers^[Taiseer p.41; Tashil p.50; Tamreen p.54.] |
 
-Tashil gives a memory aid: the letters of وَخَلَجَ stand for the four figures. وَسَطَيْن (the two middles) is the first figure, آخِرَيْن (the last two) the second, أَوَّلَيْن (the first two) the third and جَانِبَيْن (both sides) the fourth.^[Tashil p.49, footnote 3.] To get the conclusion, remove the middle term from the two premises; what remains is the conclusion.^[Taiseer p.40; Tashil p.49.] The conclusion takes the weaker (lower) of the two premises: if one premise is negative the conclusion is negative, and if one is particular the conclusion is particular.^[Taiseer p.40, footnote 3; Tashil p.50, footnote 1.]
+A memory aid: the letters of وَخَلَجَ stand for the four figures. وَسَطَيْن (the two middles) is the first figure, آخِرَيْن (the last two) the second, أَوَّلَيْن (the first two) the third and جَانِبَيْن (both sides) the fourth.^[Tashil p.49, footnote 3.] To get the conclusion, remove the middle term from the two premises; what remains is the conclusion.^[Taiseer p.40; Tashil p.49.] The conclusion takes the weaker (lower) of the two premises: if one premise is negative the conclusion is negative, and if one is particular the conclusion is particular.^[Taiseer p.40, footnote 3; Tashil p.50, footnote 1.]
 
 **The two kinds of قِيَاس.** A قِيَاس is either اِسْتِثْنَائِيّ or اِقْتِرَانِيّ.^[Taiseer p.41; Tashil p.51; Tamreen p.56.]
 
@@ -33,7 +33,7 @@ Tashil gives a memory aid: the letters of وَخَلَجَ stand for the four fi
 - "If the sun has risen, the day exists; **but** the sun has risen; so the day exists." The conclusion "the day exists" is already stated in the first premise, as its consequent.^[Taiseer p.42; Tashil p.51; Tamreen p.56.]
 - "If the sun has risen, the day exists; **but** the day does not exist; so the sun has not risen." Here the contradictory of the conclusion, "the sun has risen", is stated as the antecedent.^[Tashil p.51 and footnotes 1-2; Tamreen p.56.]
 
-Taiseer gives ten such examples, with connected and disjunctive conditional premises (a number is even or odd; a thing is a stone or a tree), and tells the reader to compare their conclusions one by one.^[Taiseer p.42-43. The digest marks parts of these pages [partly unclear], so this lesson states no further rules from them.]
+Ten such examples are given, with connected and disjunctive conditional premises (a number is even or odd; a thing is a stone or a tree), and tells the reader to compare their conclusions one by one.^[Taiseer p.42-43. The digest marks parts of these pages [partly unclear], so this lesson states no further rules from them.]
 
 **قِيَاس اِقْتِرَانِيّ.** The word "but" is absent, and neither the conclusion nor its contradictory is stated. Example: "every human is living; every living thing is a body; so every human is a body." Human and body both appear, but in separate premises and not as one proposition, joined only by the middle term.^[Taiseer p.44 and footnotes; Tashil p.51, footnote 3; Tamreen p.56.]
 

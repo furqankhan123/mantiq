@@ -51,7 +51,7 @@ The book's exercise propositions, classified by the rules above.^[Taiseer p.28 a
 - طَبْعِيَّة versus مَحْصُورَة: both have a universal subject. طَبْعِيَّة judges the concept ("man is a species"); مَحْصُورَة judges the individuals ("every human is living").
 - مَحْصُورَة versus مُهْمَلَة: only the stated quantity ("every", "some", "no") separates them.
 - مُوجِبَة and سَالِبَة concern affirming or denying, not truth: "Zaid is not learned" is سَالِبَة whether or not it is true.^[Tashil p.32, footnote 2 (truth is a matter of matching external reality).]
-- Tamreen's example of سَالِبَة كُلِّيَّة is printed "all students are not hardworking"; that English wording is ambiguous, so read it as "no student is hardworking".^[Tamreen p.40.]
+- An example of سَالِبَة كُلِّيَّة is printed "all students are not hardworking"; that English wording is ambiguous, so read it as "no student is hardworking".^[Tamreen p.40.]
 
 ## Check yourself
 :::question

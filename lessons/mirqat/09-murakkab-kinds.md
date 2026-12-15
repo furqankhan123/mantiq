@@ -19,7 +19,7 @@
 ## Explanation
 [Taysir 06](../taysir/06-mufrad-and-murakkab.md) defined the مُرَكَّب as an expression whose parts are intended to signify parts of its meaning. Al-Mirqāt now divides it.
 
-**Complete or incomplete.** A مُرَكَّب تَامّ is one after which silence is correct (زَيْدٌ قَائِمٌ).^[Mir p.28 matn.] The Notes add that the listener obtains complete information from it, or it is a demand, as in "Zayd is standing, hit!". A مُرَكَّب نَاقِص is the rest (غُلَام زَيْد).^[Notes p.46-47.]
+**Complete or incomplete.** A مُرَكَّب تَامّ is one after which silence is correct (زَيْدٌ قَائِمٌ).^[Mir p.28 matn.] It is complete when the listener obtains complete information from it, or it is a demand, as in "Zayd is standing, hit!". A مُرَكَّب نَاقِص is the rest (غُلَام زَيْد).^[Notes p.46-47.]
 
 **Two kinds of complete compound.**
 1. خَبَر or قَضِيَّة: it is meant to report, it admits truth and falsehood, and its speaker is called truthful or lying (السَّمَاءُ فَوْقَنَا, الْعَالَمُ حَادِث).^[Mir p.28 matn.]
@@ -74,7 +74,7 @@ Q --> Q2["tawṣīfī — تَوْصِيفِيّ"]
 - Truth and falsehood belong to a خَبَر by its concept; if it is actually true or false, it still counts as admitting both.^[Mir p.28, ḥāshiyah 1-2.]
 - The إِنْشَاء is defined as what is not meant as a report and has no reported object at all. Its six kinds are known by induction.^[Mir p.28, ḥāshiyah 3.]
 - A نَاقِص is bound if both parts are complete in signification and one is taken as a restriction of the other; it is unbound if a part is incomplete in signification, such as a particle with a noun or a verb.^[Mir p.29, ḥāshiyah 1.]
-- The matn's example فِي الدَّار under the bound compound is a copyist's slip: the word "ghayr" dropped out, as the contrast with the إِضَافِيّ and the تَوْصِيفِيّ shows. The Notes have it correctly under the unbound compound.^[Mir p.29, ḥāshiyah 2; Notes p.47.]
+- The matn's example فِي الدَّار under the bound compound is a copyist's slip: the word "ghayr" dropped out, as the contrast with the إِضَافِيّ and the تَوْصِيفِيّ shows. The correct placement is under the unbound compound.^[Mir p.29, ḥāshiyah 2; Notes p.47.]
 
 ## Check yourself
 :::question

@@ -96,9 +96,9 @@
   },
   {
    "type": "truefalse",
-   "q": "The Notes list the same four cases of the mufrad as Mir's matn and ḥāshiyah.",
+   "q": "The mufrad has only the four cases listed in the matn and ḥāshiyah.",
    "answer": false,
-   "explanation": "The Notes list five scenarios, adding the word Allāh, whose meaning has no parts.",
+   "explanation": "A fuller list has five scenarios, adding the word Allāh, whose meaning has no parts.",
    "ref": "Notes p.40 (Mirqat 07)"
   },
   {

@@ -5,7 +5,7 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| عَرَض | ʿaraḍ | accident: that which requires something else to stand and exist (the Notes' example: fever) |
+| عَرَض | ʿaraḍ | accident: that which requires something else to stand and exist (e.g. fever)^[Notes p.32-33.] |
 | مَعْرُوض | maʿrūḍ | the bearer: that which stands and exists on its own (the person who has the fever) |
 | عَوَارِض ذَاتِيَّة | ʿawāriḍ dhātiyyah | essential (intrinsic) accidents: those that reach a thing through itself, through its part, or through an equal external thing |
 | عَوَارِض غَرِيبَة | ʿawāriḍ gharībah | extraneous accidents: those that reach a thing through a more general, more specific or disjoint external thing |
@@ -17,14 +17,14 @@
 ## Explanation
 [Taysir 08](../taysir/08-haqiqah-mahiyyah-awarid.md) used عَوَارِض for whatever lies outside the reality (حَقِيقَة) of a thing, such as being fair or learned. Here Al-Mirqāt uses the idea in a second, technical way that decides what a science may discuss.
 
-The Notes define the pair: عَرَض is what needs something else to stand and exist; مَعْرُوض is what stands on its own. A fever (عَرَض) needs a person (مَعْرُوض) to exist. The عَوَارِض then divide into two.^[Notes p.32-33.]
+The pair is defined thus: عَرَض is what needs something else to stand and exist; مَعْرُوض is what stands on its own. A fever (عَرَض) needs a person (مَعْرُوض) to exist. The عَوَارِض then divide into two.^[Notes p.32-33.]
 
 **عَوَارِض ذَاتِيَّة (essential accidents)** have three kinds:^[Notes p.33.]
-1. بِالذَّات: reaching the thing directly. The Notes' example is surprise (تَعَجُّب) in a human being.
-2. بِالْجُزْء: reaching it through a part of it. The Notes' example is movement, which comes to a person by means of an animal or transport.
-3. أَمْر خَارِجِيّ: reaching it through an external thing. The Notes' example is laughter, which comes when something outside affects him. The ḥāshiyah adds that this external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
+1. بِالذَّات: reaching the thing directly. Example: surprise (تَعَجُّب) in a human being.^[Notes p.32-33.]
+2. بِالْجُزْء: reaching it through a part of it. Example: movement, which comes to a person by means of an animal or transport.^[Notes p.32-33.]
+3. أَمْر خَارِجِيّ: reaching it through an external thing. Example: laughter, which comes when something outside affects him.^[Notes p.32-33.] The ḥāshiyah adds that this external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
 
-**عَوَارِض غَرِيبَة (extraneous accidents)** are the cases where the thing reaches the subject through an external thing that is not equal to it. The Notes list three, with their examples: an external thing more general (أَعَمّ), as with movement affecting a white ox; one more specific (أَخَصّ), as with laughter coming to a human; one disjoint (مُبَايِن), as with heat reaching water through fire. The Notes add that logicians do not generally discuss the غَرِيبَة.^[Notes p.33.]
+**عَوَارِض غَرِيبَة (extraneous accidents)** are the cases where the thing reaches the subject through an external thing that is not equal to it. Three kinds, with examples: an external thing more general (أَعَمّ), as with movement affecting a white ox; one more specific (أَخَصّ), as with laughter coming to a human; one disjoint (مُبَايِن), as with heat reaching water through fire. Logicians do not generally discuss the غَرِيبَة.^[Notes p.33.]
 
 The ḥāshiyah states the principle behind this: something can befall a thing intrinsically, to itself or to its part, or through an external thing; the external thing may be equal, more general, more specific or disjoint. The first three routes (itself, part, equal external) give essential accidents; the last three give extraneous ones. A science investigates the essential accidents of its subject.^[Mir p.15, ḥāshiyah 3.]
 
@@ -41,7 +41,7 @@ The ḥāshiyah states the principle behind this: something can befall a thing i
 - The subject of medicine is the human body; it studies the body's essential accidents.^[Mir p.15, matn.]
 
 ## Common confusions
-- The Notes use "laughter" both for the essential accident through an external thing and, under the extraneous kinds, for the more specific external thing. The Notes do not explain the route in each case, so do not memorise the example alone; test the route (equal, more general, more specific or disjoint) as the ḥāshiyah states it.^[Notes p.33; Mir p.15, ḥāshiyah 3.]
+- The example "laughter" is used both for the essential accident through an external thing and, under the extraneous kinds, for the more specific external thing. The route is not explained in each case, so do not memorise the example alone; test the route (equal, more general, more specific or disjoint) as the ḥāshiyah states it.^[Notes p.33; Mir p.15, ḥāshiyah 3.]
 - This is a different question from Taysir 08's "inside or outside the reality". There the question is whether something is part of a thing's حَقِيقَة; here it is about the route by which an accident reaches the thing, and about what a science studies.^[Derived from the two lessons, not stated in the book.]
 
 ## From the ḥāshiyah
@@ -51,7 +51,7 @@ The ḥāshiyah states the principle behind this: something can befall a thing i
 
 ## Check yourself
 :::question
-Name the three kinds of essential accident (ʿawāriḍ dhātiyyah) in the Notes, with an example of each.
+Name the three kinds of essential accident (ʿawāriḍ dhātiyyah), with an example of each.
 
 Through the thing itself (surprise in a human); through a part (movement, through the animal in him); through an external thing (laughter).^[Notes p.33.]
 :::

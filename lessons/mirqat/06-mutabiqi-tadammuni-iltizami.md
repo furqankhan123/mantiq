@@ -17,7 +17,7 @@
 ## Explanation
 [Taysir 05](../taysir/05-three-kinds-of-verbal-dalalah.md) taught: correspondence signifies the whole, inclusion a part, implication a لَازِم. إِنْسَان signifies حَيَوَان نَاطِق (whole), حَيَوَان alone or نَاطِق alone (part), and قَابِلُ الْعِلْم or صَنْعَةُ الْكِتَابَة (a concomitant).
 
-Al-Mirqāt gives the same three,^[Mir p.18-19; Notes p.39.] and the Notes' example for implication is the word شَمْس (sun) and its light: light is not a part of the star, but when the meaning of شَمْس is understood, so is its light.^[Notes p.39.]
+Al-Mirqāt gives the same three,^[Mir p.18-19; Notes p.39.] and the example for implication is the word شَمْس (sun) and its light: light is not a part of the star, but when the meaning of شَمْس is understood, so is its light.^[Notes p.39.]
 
 **Why exactly three.** The ḥāshiyah says the restriction is rational: when a word signifies a meaning by convention, that meaning is either exactly what it is set for, or part of it, or outside it. No other possibility exists.^[Mir p.18, ḥāshiyah 5.]
 

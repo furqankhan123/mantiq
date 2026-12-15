@@ -14,15 +14,15 @@
 | دَالّ / مَدْلُول | dāl / madlūl | signifier / signified |
 
 ## Explanation
-[Lesson 04](04-dalalah-wad-kinds.md) divided دَلَالَة into six kinds. Taiseer explains only one of them in detail, verbal-conventional دَلَالَة, because the other kinds give less benefit.^[Taiseer p.14, footnote 1. The syllabus lists this lesson at Taiseer p.12, but those pages hold the six-way division of Lesson 04; the three-way division is on p.14-15.] Here a word (the دَالّ) leads the mind to a meaning because the word was set (وَضْع) for that meaning. The question this lesson asks is how much of the meaning the word reaches. There are three answers.^[Taiseer p.14; Tashil p.17.]
+[Lesson 04](04-dalalah-wad-kinds.md) divided دَلَالَة into six kinds. Only one of them is explained in detail, verbal-conventional دَلَالَة, because the other kinds give less benefit.^[Taiseer p.14, footnote 1. The syllabus lists this lesson at Taiseer p.12, but those pages hold the six-way division of Lesson 04; the three-way division is on p.14-15.] Here a word (the دَالّ) leads the mind to a meaning because the word was set (وَضْع) for that meaning. The question this lesson asks is how much of the meaning the word reaches. There are three answers.^[Taiseer p.14; Tashil p.17.]
 
 **مُطَابَقِيّ.** The word signifies its whole مَوْضُوع لَهُ. Take إِنْسَان (human). Its مَوْضُوع لَهُ is حَيَوَان نَاطِق (rational animal). When إِنْسَان brings the whole "rational animal" to mind, that is مُطَابَقِيّ.^[Taiseer p.14; Tashil p.17, footnotes 2-3.]
 
 **تَضَمُّنِيّ.** The word signifies a part of its مَوْضُوع لَهُ. إِنْسَان signifying only حَيَوَان, or only نَاطِق, is تَضَمُّنِيّ. The part is understood because the whole cannot be understood without its parts; the whole remains the real aim.^[Taiseer p.14, footnotes 2-3; Tashil p.17, footnote 4.]
 
-**اِلْتِزَامِيّ.** The word signifies a لَازِم of its مَوْضُوع لَهُ, something outside the meaning but inseparable from it. إِنْسَان signifying قَابِلِيَّةُ الْعِلْم (the capacity for knowledge) is اِلْتِزَامِيّ. Tashil explains the link: whatever is living and rational must be able to learn, so the capacity comes with the concept of human.^[Taiseer p.14; Tashil p.18, footnote 1.]
+**اِلْتِزَامِيّ.** The word signifies a لَازِم of its مَوْضُوع لَهُ, something outside the meaning but inseparable from it. إِنْسَان signifying قَابِلِيَّةُ الْعِلْم (the capacity for knowledge) is اِلْتِزَامِيّ. The link is this: whatever is living and rational must be able to learn, so the capacity comes with the concept of human.^[Taiseer p.14; Tashil p.18, footnote 1.]
 
-Tamreen adds usage examples in which the speaker intends each kind: "I bought a bicycle" (the whole bicycle, مُطَابَقِيّ), "the tree fell" meaning its branch (تَضَمُّنِيّ), and "Khalid is a lion" meaning he is brave (اِلْتِزَامِيّ).^[Tamreen p.20. Tamreen ties each kind to the speaker's intended meaning, a looser wording than Taiseer's definitions; for the exercises this lesson follows Taiseer's: whole, part, concomitant of the مَوْضُوع لَهُ.] Its footnote adds that شَيْطَان signifying "mischievous" and فَرِشْتَة (angel) signifying "innocent" are اِلْتِزَامِيّ, since those meanings lie outside what the words were set for.^[Tamreen p.20, footnote 1.]
+Usage examples show the speaker intending each kind: "I bought a bicycle" (the whole bicycle, مُطَابَقِيّ), "the tree fell" meaning its branch (تَضَمُّنِيّ), and "Khalid is a lion" meaning he is brave (اِلْتِزَامِيّ).^[Tamreen p.20. Tamreen ties each kind to the speaker's intended meaning, a looser wording than Taiseer's definitions; for the exercises this lesson follows Taiseer's: whole, part, concomitant of the مَوْضُوع لَهُ.] Further, شَيْطَان signifying "mischievous" and فَرِشْتَة (angel) signifying "innocent" are اِلْتِزَامِيّ, since those meanings lie outside what the words were set for.^[Tamreen p.20, footnote 1.]
 
 ## Worked examples
 1. Word: إِنْسَان. Meaning in view: حَيَوَان نَاطِق. Whole مَوْضُوع لَهُ, so مُطَابَقِيّ.^[Taiseer p.14; Tashil p.17.]
@@ -36,7 +36,7 @@ Tamreen adds usage examples in which the speaker intends each kind: "I bought a 
 - تَضَمُّن is about a part of the مَوْضُوع لَهُ, not a part of the word's letters.^[Taiseer p.14.]
 - اِلْتِزَام is not a part. A لَازِم lies outside the مَوْضُوع لَهُ.^[Taiseer p.14, footnote 5; Tashil p.18.]
 - The kind depends on the word's مَوْضُوع لَهُ. Where a word is used as a name, only the name is used and the parts are not intended.^[Taiseer p.15, footnote 4.]
-- Taiseer's footnote on the exercises says the first item is the دَالّ and the second the مَدْلُول.^[Taiseer p.15, footnote 1.]
+- In the exercises, the first item is the دَالّ and the second the مَدْلُول.^[Taiseer p.15, footnote 1.]
 
 ## Check yourself
 :::question

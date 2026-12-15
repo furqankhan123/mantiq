@@ -28,7 +28,7 @@ It has two kinds.
 
 **Kinds of مُتَّصِلَة.**
 - **لُزُومِيَّة:** the مُقَدَّم necessitates the تَالِي. "If the sun rises, it will be day."^[Taiseer p.30; Tashil p.37.]
-- **اتِّفَاقِيَّة:** there is no necessary connection; the two simply hold together by coincidence. "If man is living, then stone is lifeless."^[Taiseer p.30.] Tashil gives "if the student is in the classroom, the servant is in the mosque," and adds that in the لُزُومِيَّة the connection (عَلَاقَة) is either causal or correlative. Causal has three forms: the antecedent causes the consequent (sunrise and day); the consequent causes the antecedent ("if it is day, the sun has risen"); or both are effects of one cause ("if it is day, the world is lit"). Correlative: "if Zaid is Amr's father, Amr is his son."^[Tashil p.37. A footnote on Tashil p.36 says these definitions are simplified for beginners and are stated differently in later books.]
+- **اتِّفَاقِيَّة:** there is no necessary connection; the two simply hold together by coincidence. "If man is living, then stone is lifeless." Another example is "if the student is in the classroom, the servant is in the mosque."^[Taiseer p.30; Tashil p.37.] In the لُزُومِيَّة the connection (عَلَاقَة) is either causal or correlative. Causal has three forms: the antecedent causes the consequent (sunrise and day); the consequent causes the antecedent ("if it is day, the sun has risen"); or both are effects of one cause ("if it is day, the world is lit"). Correlative: "if Zaid is Amr's father, Amr is his son."^[Tashil p.37. A footnote on Tashil p.36 says these definitions are simplified for beginners and are stated differently in later books.]
 
 **Kinds of مُنْفَصِلَة.** There are two divisions.
 1. By the nature of the separation:

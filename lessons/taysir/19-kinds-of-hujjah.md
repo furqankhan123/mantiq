@@ -19,7 +19,7 @@
 ## Explanation
 A حُجَّة is made when known assents (تَصْدِيقَات) are joined so as to obtain unknown assents. It has three kinds: قِيَاس, اِسْتِقْرَاء and تَمْثِيل.^[Taiseer p.39; Tashil p.48; Tamreen p.53.] This lesson covers قِيَاس.
 
-A قِيَاس is a statement made of two or more propositions such that, if they are accepted, another proposition must also be accepted. That further proposition is the نَتِيجَة, and the propositions that make up the قِيَاس are the مُقَدِّمَات (premises).^[Taiseer p.39; Tashil p.48.] Taiseer's footnotes add that this holds whether or not the premises are actually true: if false premises are accepted, the conclusion still follows. "Every man is a donkey; every donkey is a stone" gives "every man is a stone".^[Taiseer p.39, footnotes 1-2.]
+A قِيَاس is a statement made of two or more propositions such that, if they are accepted, another proposition must also be accepted. That further proposition is the نَتِيجَة, and the propositions that make up the قِيَاس are the مُقَدِّمَات (premises).^[Taiseer p.39; Tashil p.48.] This holds whether or not the premises are actually true: if false premises are accepted, the conclusion still follows. "Every man is a donkey; every donkey is a stone" gives "every man is a stone".^[Taiseer p.39, footnotes 1-2.]
 
 Take the book's standard example:
 
@@ -31,7 +31,7 @@ The subject of the نَتِيجَة (human) is the أَصْغَر, and its predi
 
 **How to get the conclusion.** Delete the حَدّ أَوْسَط from the places where it occurs in the two premises. What remains is the نَتِيجَة: removing "living" leaves "every human is a body".^[Taiseer p.40; Tashil p.49.]
 
-Tashil adds a question: why is "every" (كُلّ) not the middle term, since it is separate from the أَصْغَر and أَكْبَر and occurs twice? Because the middle term must be a subject or predicate, and "every" is a quantifier (سُور), which is neither.^[Tashil p.49.]
+Why is "every" (كُلّ) not the middle term, since it is separate from the أَصْغَر and أَكْبَر and occurs twice? Because the middle term must be a subject or predicate, and "every" is a quantifier (سُور), which is neither.^[Tashil p.49.]
 
 ## Worked examples
 - "Every human is rational; every rational thing is a body." أَصْغَر: human. أَكْبَر: body. حَدّ أَوْسَط: rational. نَتِيجَة: every human is a body.^[Taiseer p.41, exercise 1; the terms follow the rules above.]

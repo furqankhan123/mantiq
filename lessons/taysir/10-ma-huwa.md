@@ -23,7 +23,7 @@ Logicians set the usage (and it is also an idiom) that the word "مَا هُوَ
 The answer changes as the group changes.
 
 - Human, cow, goat: حَيَوَان.
-- Add a tree (Taiseer's example is the pomegranate tree): جِسْم نَامِي, because the shared parts are now body and growing, and جِسْم نَامِي contains both.^[Taiseer p.20; Tashil p.26 and footnote 1.]
+- Add a tree (e.g. the pomegranate tree): جِسْم نَامِي, because the shared parts are now body and growing, and جِسْم نَامِي contains both.^[Taiseer p.20; Tashil p.26 and footnote 1.]
 - Add a stone as well: جِسْم, the only shared part.^[Taiseer p.21; Tashil p.26 and footnote 2; Tamreen p.28.]
 - If something immaterial, such as intellect (عَقْل), is added, the answer is جَوْهَر.^[Tamreen p.28.]
 

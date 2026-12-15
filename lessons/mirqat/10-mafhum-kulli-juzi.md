@@ -20,7 +20,7 @@
 
 **The wording of the definitions.** The مَفْهُوم is what is in the mind. It is of two kinds. The جُزْئِيّ is what the mere conception of it prevents from applying to many (زَيْد, عَمْرو, هَذَا الْفَرَس, هَذَا الْجِدَار). The كُلِّيّ is what the mere conception of it does not prevent from being shared and from applying to many (الْإِنْسَان, الْفَرَس).^[Mir p.29 matn; Notes p.50.] The phrase "mere conception" matters: some universals are prevented from being shared by an external proof, like the Necessary Existent, but when the intellect considers the concept alone, nothing prevents its application to many.^[Mir p.29, ḥāshiyah 6.] A second wording: the كُلِّيّ is what the intellect allows to be many, as far as its conception goes; the جُزْئِيّ is not like that.^[Mir p.30 matn; Notes p.50.]
 
-**Six kinds of كُلِّيّ**, by how many individuals exist outside the mind. The matn gives four groups, the last splitting into finite and infinite; the ḥāshiyah and the Notes spell out six:^[Mir p.30-31 matn; Mir p.31, ḥāshiyah 3; Notes p.50-51.]
+**Six kinds of كُلِّيّ**, by how many individuals exist outside the mind. The matn gives four groups, the last splitting into finite and infinite; the ḥāshiyah and the commentary spell out six:^[Mir p.30-31 matn; Mir p.31, ḥāshiyah 3; Notes p.50-51.]
 1. none is possible (a partner of Allah);
 2. possible but none exists (the عَنْقَاء, the phoenix);
 3. possible, only one exists, and another is impossible (the Necessary Being);
@@ -30,7 +30,7 @@
 
 **The objection of the egg.** The image formed from one particular egg, a figure seen from afar, and what a child senses at birth are all جُزْئِيّ, yet the definition of كُلِّيّ seems to apply to them, since supposing that they apply to many is not impossible.^[Mir p.31 matn.] The answer: the applicability meant in the definition of كُلِّيّ is applicability "in the mode of collective sharing". These images apply to many only by substitution, not together, because unity is taken in such an image, being drawn from a particular determinate matter.^[Mir p.31 matn; Notes p.51-52.]
 
-**Key terminology.** The حَقِيقَة (or مَاهِيَّة) is the parts that make a thing up; if one is absent, the thing is not found. The Notes' example is water, made of hydrogen and oxygen. The عَوَارِض are not part of the reality: being dark or white is not part of the reality of the human being, who is حَيَوَان نَاطِق. A عَارِض by which individuals of one reality are told apart is تَشَخُّص (fat, short, tall, thin), which distinguishes زَيْد, عَمْرو and بَكْر. Reality plus تَشَخُّص is the شَخْص: the reality of زَيْد is حَيَوَان نَاطِق and his تَشَخُّص is being tall. Finally, what comes into the mind is the مَفْهُوم.^[Notes p.52-53.]
+**Key terminology.** The حَقِيقَة (or مَاهِيَّة) is the parts that make a thing up; if one is absent, the thing is not found. An example is water, made of hydrogen and oxygen. The عَوَارِض are not part of the reality: being dark or white is not part of the reality of the human being, who is حَيَوَان نَاطِق. A عَارِض by which individuals of one reality are told apart is تَشَخُّص (fat, short, tall, thin), which distinguishes زَيْد, عَمْرو and بَكْر. Reality plus تَشَخُّص is the شَخْص: the reality of زَيْد is حَيَوَان نَاطِق and his تَشَخُّص is being tall. Finally, what comes into the mind is the مَفْهُوم.^[Notes p.52-53.]
 
 ## Matn
 

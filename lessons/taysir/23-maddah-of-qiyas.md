@@ -31,12 +31,12 @@ Every قِيَاس has a **form** (صُورَة) and a **matter** (مَادَّ�
 4. **شِعْرِيّ** (poetic): the premises are imaginative, true or false in fact. Example: Zayd is a moon; every moon is bright; so Zayd is bright.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
 5. **سَفْسَطِيّ** (sophistical): the premises are delusive and false, or false things that resemble true ones. Examples: every existent can be pointed to; whatever can be pointed to is a body; so every existent is a body. Or: this is a horse (a picture of a horse); every horse neighs; so this neighs. In the second, "horse" has two senses: a picture in the minor premise, a real animal in the major.^[Taiseer p.50; Tashil p.58 and footnotes 3-4; Tamreen p.61.]
 
-Only بُرْهَان is reliable: Taiseer says it alone gives certainty, and Tashil says only the بُرْهَانِيّ قِيَاس is valid in debate (مُنَاظَرَة).^[Taiseer p.50, footnote 1; Tashil p.58, note.]
+Only بُرْهَان is reliable: it alone gives certainty, and only the بُرْهَانِيّ قِيَاس is valid in debate (مُنَاظَرَة).^[Taiseer p.50, footnote 1 (certainty); Tashil p.58, note (debate).]
 
 **The six self-evident (بَدِيهِيّ) premises.**^[Taiseer p.48-49; Tashil p.55-57; Tamreen p.62.]
 - **أَوَّلِيَّات:** accepted as soon as subject and predicate are understood, with no proof needed. Example: the whole is greater than its part.
 - **فِطْرِيَّات:** the proof is never absent from the mind once the proposition is conceived. Example: four is even, because it divides into two equal halves; three is odd.
-- **حَدْسِيَّات:** the mind moves to the proof in one instant, without joining premises. Taiseer's example: a learned mufti is asked how many buckets must be drawn from a well in which a rat has fallen, and replies at once that three must be drawn.
+- **حَدْسِيَّات:** the mind moves to the proof in one instant, without joining premises. Example: a learned mufti is asked how many buckets must be drawn from a well in which a rat has fallen, and replies at once that three must be drawn.^[Taiseer p.49.]
 - **مُشَاهَدَات:** known through the outer or inner senses. Examples: the sun is bright (sight); one feels hunger or thirst (inner sense).
 - **تَجْرِيبِيَّات:** known after repeated observation. Example: the violet flower (گُلِ بَنَفْشَة) helps colds.
 - **مُتَوَاتِرَات:** known from reports by so many people that their agreement on a falsehood is impossible. Example: Muhammad (peace be upon him) is the last prophet.
@@ -50,8 +50,8 @@ Only بُرْهَان is reliable: Taiseer says it alone gives certainty, and Ta
 
 ## Common confusions
 - **Form vs matter.** The same form (for example the first figure) can carry any of the five matters; certainty depends on the matter.^[Taiseer p.47-48; Tashil p.55.]
-- **The sources give different examples for the same type.** For حَدْسِيَّات, Taiseer uses the mufti and the rat in the well, Tashil uses the grammarians' verdict that Zayd in "Zayd came" is nominative because he is the agent, and Tamreen uses a grammar expert saying that مَسَاجِد is a plural of a plural. For مُتَوَاتِرَات, Taiseer uses "Calcutta is a big city", Tashil uses the finality of prophethood and "Karachi is a large city", and Tamreen uses the Qurʾān being the word of Allah. The types, not the examples, are the definitions.^[Taiseer p.49; Tashil p.56-57; Tamreen p.62.]
-- **فِطْرِيَّات wording.** Taiseer says the evidence never leaves the mind; Tashil says the proposition is accepted with a proof, but the proof comes to mind along with it. They agree in substance.^[Taiseer p.48; Tashil p.55.]
+- **The same type has different examples.** For حَدْسِيَّات, one example is the mufti and the rat in the well; another is the grammarians' verdict that Zayd in "Zayd came" is nominative because he is the agent; another is a grammar expert saying that مَسَاجِد is a plural of a plural. For مُتَوَاتِرَات, examples include "Calcutta is a big city", the finality of prophethood with "Karachi is a large city", and the Qurʾān being the word of Allah. The types, not the examples, are the definitions.^[Taiseer p.49 (mufti; Calcutta); Tashil p.56-57 (grammarians' verdict; prophethood and Karachi); Tamreen p.62 (grammar expert; the Qurʾān).]
+- **فِطْرِيَّات wording.** The evidence never leaves the mind; put another way, the proposition is accepted with a proof, but the proof comes to mind along with it. These agree in substance.^[Taiseer p.48 gives the first wording; Tashil p.55 the second.]
 - **Observed truths have two sub-kinds.** What is known through the outer senses (the sun is bright) is called حِسِّيَّات, and what is known through the inner senses (I am thirsty) is called وِجْدَانِيَّات.^[Tashil p.56, footnotes 4-7.]
 
 ## Check yourself

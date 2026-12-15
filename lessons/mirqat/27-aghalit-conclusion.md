@@ -16,7 +16,7 @@
 | مَبَادِئ | mabādiʾ | principles: what the questions are built on (conceptual or assentive) |
 | مَسَائِل | masāʾil | questions: what the science contains and tries to establish by proof |
 | الرُّؤُوس الثَّمَانِيَة | al-ruʾūs al-thamāniyah | the eight heads: eight points mentioned at the start of a book |
-| غَرَض / فَائِدَة / غَايَة | gharaḍ / fāʾidah / ghāyah | purpose / benefit / end (the Notes distinguish them; see Common confusions) |
+| غَرَض / فَائِدَة / غَايَة | gharaḍ / fāʾidah / ghāyah | purpose / benefit / end (the three are distinguished; see Common confusions) |
 
 ## Explanation
 [Taysir 23](../taysir/23-maddah-of-qiyas.md) listed the sophistical art. Al-Mirqāt now explains how errors arise.
@@ -33,7 +33,7 @@
 
 **Conclusion.** Every science has three matters. The subject is what is investigated in it for its essential accidents. The principles are what the questions are built on, either conceptual or assentive. The questions are what the science contains and tries to establish by proof.^[Mir p.111, matn; Mir p.112, matn; Mir p.113, matn; Notes p.129.] The eight heads are: purpose, benefit, name, author, rank, which science it belongs to, division, and modes of teaching, namely division, analysis, definition and demonstration.^[Mir p.113, matn; Mir p.114, matn; Notes p.130.]
 
-**Appendices.** The Notes end with short distinctions between pairs of terms.^[Notes p.131-133.]
+**Appendices.** The book ends with short distinctions between pairs of terms.^[Notes p.131-133.]
 
 ## Diagram
 ```mermaid

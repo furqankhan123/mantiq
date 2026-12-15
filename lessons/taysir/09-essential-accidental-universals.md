@@ -34,7 +34,7 @@ The accidental universal has two kinds.
 
 Together this gives five kinds of universal: جِنْس, نَوْع, فَصْل, خَاصَّة, عَرَض عَامّ. The first three are ذَاتِيّ, the last two عَرَضِيّ.^[Taiseer p.19; Tashil p.23-24 and footnote 1 on p.24.]
 
-Taiseer's exercise on this lesson gives two items in each line and asks, for the first, whether the second is its genus, species, differentia, proprium or common accident.^[Taiseer p.19-20, exercises; Tashil p.24, exercise 6. Tashil p.24, footnote 4 notes that the question should be worded "of these two items, which is genus, species ... for the other", since in most lines the second item is the genus, differentia or other kind for the first.]
+The exercise on this lesson gives two items in each line and asks, for the first, whether the second is its genus, species, differentia, proprium or common accident. A better wording of the question is "of these two items, which is genus, species ... for the other", since in most lines the second item is the genus, differentia or other kind for the first.^[Taiseer p.19-20, exercises; Tashil p.24, exercise 6. The rewording is given in Tashil p.24, footnote 4.]
 
 ## Worked examples
 - حَيَوَان for فَرَس (horse): the realities of human, horse and ox differ, and حَيَوَان is part of each, so it is a جِنْس.^[Taiseer p.19, exercise 1; Tashil p.24, exercise 6. No answer key is printed; derived from the definition of جِنْس on p.18.]

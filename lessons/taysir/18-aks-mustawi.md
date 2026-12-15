@@ -32,7 +32,7 @@ The four cases:
 | سَالِبَة كُلِّيَّة | سَالِبَة كُلِّيَّة | no human is a stone → no stone is a human^[Taiseer p.37.] |
 | سَالِبَة جُزْئِيَّة | no converse that holds necessarily | some living things are not human → "some humans are not living" is false^[Taiseer p.38; Tashil p.47; Tamreen p.51.] |
 
-For the سَالِبَة جُزْئِيَّة, the books say that the converse does not hold necessarily, not that it is always false. Tashil explains the word "necessarily": in some cases the converse happens to come out true. "Some living things are not white" gives "some white things are not living", which is true. But a rule must work in every case, and the example about humans shows that this one does not.^[Tashil p.47, footnote 2; Taiseer p.38, footnote 1: a converse that comes out true by chance does not count.]
+For the سَالِبَة جُزْئِيَّة, the books say that the converse does not hold necessarily, not that it is always false. The word "necessarily" matters: in some cases the converse happens to come out true. "Some living things are not white" gives "some white things are not living", which is true. But a rule must work in every case, and the example about humans shows that this one does not.^[Tashil p.47, footnote 2; Taiseer p.38, footnote 1: a converse that comes out true by chance does not count.]
 
 ## Worked examples
 - "Every contented person is honoured" (مُوجِبَة كُلِّيَّة) → "some honoured people are contented".^[Taiseer p.38, exercise 5; the answer follows the rule above.]

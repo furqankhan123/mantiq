@@ -11,25 +11,25 @@
 | جُزْئِيَّات / أَفْرَاد | juzʾiyyāt / afrād | particulars / individuals: the things a كُلِّيّ applies to |
 
 ## Explanation
-When we hear a word, a thought arises in the mind. That is its **مَفْهُوم**.^[Taiseer p.16; Tashil p.20; Tamreen p.22.] Taiseer divides every مَفْهُوم into two kinds.
+When we hear a word, a thought arises in the mind. That is its **مَفْهُوم**.^[Taiseer p.16; Tashil p.20; Tamreen p.22.] Every مَفْهُوم divides into two kinds.
 
 A **كُلِّيّ** is a مَفْهُوم in which sharing is possible: it applies to more than one thing. Example: آدَمِي (man). It applies to Zayd, ʿAmr, Bakr and so on, and it is correct to call each of them آدَمِي. The things a كُلِّيّ applies to are its **جُزْئِيَّات** or **أَفْرَاد**. The أَفْرَاد of آدَمِي are Zayd, ʿAmr and Bakr; the جُزْئِيَّات of حَيَوَان (animal) are human, goat and ox.^[Taiseer p.16; Tashil p.21 and footnote 1; Tamreen p.22.]
 
-A **جُزْئِيّ** is a مَفْهُوم in which sharing is not possible: it applies to one specific thing only. Example: Zayd, the name of one particular person. Tashil and Tamreen add "this book".^[Taiseer p.16; Tashil p.20; Tamreen p.22.]
+A **جُزْئِيّ** is a مَفْهُوم in which sharing is not possible: it applies to one specific thing only. Example: Zayd, the name of one particular person. Another example is "this book".^[Taiseer p.16; Tashil p.20; Tamreen p.22.]
 
-Making a كُلِّيّ specific turns it into a جُزْئِيّ. Taiseer's footnote says that when a كُلِّيّ is made specific to one thing, by adding "this" or by attaching it to a particular, it becomes جُزْئِيّ at that point.^[Taiseer p.17, footnote 1.] So "goat" is كُلِّيّ, while "my goat" is جُزْئِيّ; "pen" is كُلِّيّ and "my pen" is جُزْئِيّ.^[Taiseer p.17, exercise 7; Tamreen p.27. The books print no answer key; the classification applies the footnote's rule.]
+Making a كُلِّيّ specific turns it into a جُزْئِيّ. When a كُلِّيّ is made specific to one thing, by adding "this" or by attaching it to a particular, it becomes جُزْئِيّ at that point.^[Taiseer p.17, footnote 1.] So "goat" is كُلِّيّ, while "my goat" is جُزْئِيّ; "pen" is كُلِّيّ and "my pen" is جُزْئِيّ.^[Taiseer p.17, exercise 7; Tamreen p.27. The books print no answer key; the classification applies the footnote's rule.]
 
-Taiseer adds a footnote on the كُلِّيّ: it may apply to things that exist or not. "A mountain of gold" is a كُلِّيّ: it could apply to many things, though nothing is actually an instance.^[Taiseer p.16, footnote 3.]
+A كُلِّيّ may apply to things that exist or not. "A mountain of gold" is a كُلِّيّ: it could apply to many things, though nothing is actually an instance.^[Taiseer p.16, footnote 3.]
 
-Tashil explains the stricter wording used in the standard logic books. The كُلِّيّ is that whose concept does not prevent sharing, and the جُزْئِيّ is that whose concept does prevent it. In short, a كُلِّيّ is a concept which in the mind applies to several things, even if outside the mind it applies to only one. On this definition "the mountain of gold" and "the sun" are both كُلِّيّ, since many gold mountains and many suns can be conceived. A جُزْئِيّ is a concept which in thought applies to no more than one thing: Zayd, whose concept "rational animal with individuation" cannot apply to many. Tashil concludes that a كُلِّيّ need not have many individuals outside the mind, but whatever has several individuals outside the mind is necessarily a كُلِّيّ. The simple definitions given first are, in Tashil's words, for the ease of beginners.^[Tashil p.20, footnote 1.]
+The standard logic books use a stricter wording. The كُلِّيّ is that whose concept does not prevent sharing, and the جُزْئِيّ is that whose concept does prevent it. In short, a كُلِّيّ is a concept which in the mind applies to several things, even if outside the mind it applies to only one. On this definition "the mountain of gold" and "the sun" are both كُلِّيّ, since many gold mountains and many suns can be conceived. A جُزْئِيّ is a concept which in thought applies to no more than one thing: Zayd, whose concept "rational animal with individuation" cannot apply to many. So a كُلِّيّ need not have many individuals outside the mind, but whatever has several individuals outside the mind is necessarily a كُلِّيّ. The simple definitions given first are meant for the ease of beginners.^[Tashil p.20, footnote 1.]
 
 ## Worked examples
 1. Horse: كُلِّيّ. It applies to every horse.^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4. No answer key is printed.]
 2. "Zayd's slave": جُزْئِيّ, since it is attached to a particular owner and so points to one slave.^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4. No answer key is printed; derived from the footnote's rule that attaching a كُلِّيّ to a particular makes it جُزْئِيّ (Taiseer p.17, footnote 1).]
 3. "This water", "this mosque", "my pen": جُزْئِيّ (made specific).^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4; Tamreen p.27. No answer key is printed; derived from Taiseer p.17, footnote 1.]
 4. Star, wall, white sheet: كُلِّيّ.^[Taiseer p.17, exercise 7; Tashil p.21, exercise 4. No answer key is printed.]
-5. Sun: كُلِّيّ under Tashil's definition (many suns can be conceived); "this sun" is جُزْئِيّ.^[Tashil p.20, footnote 1; "this sun" is Taiseer p.17, exercise 7, with the classification derived from Taiseer p.17, footnote 1.]
-6. Tamreen's list: book, mosque, pen, wall, cap are كُلِّيّ; my book, this mosque, my pen, my watch, Shahid's cap are جُزْئِيّ.^[Tamreen p.27, exercise on lesson 10. No answer key is printed; the classification applies the rule above.]
+5. Sun: كُلِّيّ under the stricter definition (many suns can be conceived); "this sun" is جُزْئِيّ.^[Tashil p.20, footnote 1; "this sun" is Taiseer p.17, exercise 7, with the classification derived from Taiseer p.17, footnote 1.]
+6. More examples: book, mosque, pen, wall, cap are كُلِّيّ; my book, this mosque, my pen, my watch, Shahid's cap are جُزْئِيّ.^[Tamreen p.27, exercise on lesson 10. No answer key is printed; the classification applies the rule above.]
 
 ## Common confusions
 - A كُلِّيّ does not need many real individuals. Whether sharing is possible in thought is what counts.
@@ -46,7 +46,7 @@ Name two جُزْئِيَّات of حَيَوَان and two أَفْرَاد of 
 :::
 
 :::question
-Is "sun" كُلِّيّ or جُزْئِيّ according to Tashil's footnote, and why?
+Under the stricter definition (a كُلِّيّ is a concept whose conception does not prevent sharing), is "sun" كُلِّيّ or جُزْئِيّ, and why?
 
 كُلِّيّ. Its concept does not prevent sharing: in thought many suns can be conceived, even though only one exists outside the mind.^[Tashil p.20, footnote 1.]
 :::

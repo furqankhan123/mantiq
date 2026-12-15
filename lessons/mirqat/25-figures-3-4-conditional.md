@@ -22,7 +22,7 @@
 
 **Fourth figure.** The matn says the conditions of the fourth figure are many and of little use, so they are left to the longer books. It then states that the fourth figure produces under one of two conditions: both premises affirmative with a universal minor, or the premises differing in quality with one of them universal. Its productive moods are eight, shown by reductio, by reversing the order of the premises and then converting the conclusion, or by converting both premises.^[Mir p.80, matn; Notes p.109.] The eight, as the ḥāshiyah's table gives them, are AA, AI, AE, AO, IE, EI, EA and OA (minor first, then major).^[Mir p.80, ḥāshiyah 3, table of the fourth figure, as printed.]
 
-**Benefit: what the conclusion follows.** The matn says the conclusion follows the weaker of the two premises in quality and quantity: a negative is weaker in quality and a particular in quantity. So an affirmative and a negative premise yield a negative; a universal and a particular yield a particular; two universals may yield either.^[Mir p.81, matn.] Al-Bushra notes that Ibn Sīnā, in al-Ishārāt, showed this is not absolute: in quantity the conclusion follows the minor, and in quality and modality it follows the major, with two exceptions.^[Mir p.81, ḥāshiyah 1.]
+**Benefit: what the conclusion follows.** The matn says the conclusion follows the weaker of the two premises in quality and quantity: a negative is weaker in quality and a particular in quantity. So an affirmative and a negative premise yield a negative; a universal and a particular yield a particular; two universals may yield either.^[Mir p.81, matn.] The ḥāshiyah notes that Ibn Sīnā, in al-Ishārāt, showed this is not absolute: in quantity the conclusion follows the minor, and in quality and modality it follows the major, with two exceptions.^[Mir p.81, ḥāshiyah 1.]
 
 **Conjunctive conditional syllogisms.** Their figures, productive moods and conditions are the same as those of the conjunctive syllogisms of categorical propositions.^[Mir p.81, matn.] They are of five kinds: two connected premises; two disjunctive premises; a connected and a categorical premise; a disjunctive and a categorical premise; a connected and a disjunctive premise. The matn gives examples of the first three figures for the first kind, and only the first figure for the second and third.^[Mir p.82, matn and ḥāshiyah 1; Mir p.81, ḥāshiyah 3.]
 
@@ -40,7 +40,7 @@ Third figure (minor first, then major; conclusions always particular)^[Notes p.1
 | 5 | A | I | I | every human is an animal; some human is a writer, so some animal is a writer |
 | 6 | A | O | O | every human is an animal; some human is not a writer, so some animal is not a writer |
 
-Fourth figure (the eight moods as the matn and the Notes list them)^[Notes p.110-111; Mir p.80, ḥāshiyah 3.]:
+Fourth figure (the eight moods as listed)^[Notes p.110-111; Mir p.80, ḥāshiyah 3.]:
 
 | Minor | Major | Conclusion | Example |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Fourth figure (the eight moods as the matn and the Notes list them)^[Notes p.110
 | A | O | O | every human is an animal; some black thing is not human, so some animal is not black |
 | I | E | O | some human is black; no stone is human, so some black thing is not a stone |
 | E | A | E | no human is a donkey; every rational thing is human, so no donkey is rational |
-| E | I | O | (example garbled in the Notes) |
+| E | I | O | (example garbled in the source) |
 | O | A | O | some animal is not black; every human is an animal, so some black thing is not human |
 
 ## Matn

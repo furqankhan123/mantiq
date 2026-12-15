@@ -6,7 +6,7 @@
 | Arabic | Transliteration | Meaning |
 |---|---|---|
 | كُلِّيَّات خَمْس | kulliyyāt khams | the five universals |
-| جِنْس | jins | genus: a universal said of many differing in reality, in answer to "what is it?" (Notes: part of the reality of its members) |
+| جِنْس | jins | genus: a universal said of many differing in reality, in answer to "what is it?" (a part of the reality of its members) |
 | نَوْع | nawʿ | species: a universal said of many agreeing in reality, in answer to "what is it?" |
 | فَصْل | faṣl | differentia: a universal said of a thing in answer to "what is it in its essence?" |
 | خَاصَّة | khāṣṣah | proprium: outside the reality of its individuals, said only of individuals of one reality^[The Notes gloss "particular accident".] |
@@ -17,11 +17,11 @@
 ## Explanation
 [Taysir 09](../taysir/09-essential-accidental-universals.md) split the كُلِّيّ into essential (جِنْس, نَوْع, فَصْل) and accidental (خَاصَّة, عَرَض عَامّ). Al-Mirqāt gives each a tighter definition, built so that every phrase shuts out a neighbour.
 
-**جِنْس.** "A universal said of many differing in reality in answer to *what is it?*", like حَيَوَان, said of إِنْسَان, فَرَس and غَنَم: asked "what are man and horse?", the answer is حَيَوَان.^[Mir p.34 matn.] The Notes restate it from the inside: it is a part of the reality of its members.^[Notes p.55.]
+**جِنْس.** "A universal said of many differing in reality in answer to *what is it?*", like حَيَوَان, said of إِنْسَان, فَرَس and غَنَم: asked "what are man and horse?", the answer is حَيَوَان.^[Mir p.34 matn.] Restated from the inside, it is a part of the reality of its members.^[Notes p.55.]
 
-**نَوْع.** "A universal said of many agreeing in reality in answer to *what is it?*": إِنْسَان is the very reality of زَيْد, عَمْرو and بَكْر.^[Mir p.34 matn and ḥāshiyah 3.] The Notes: equal to the reality of its members.^[Notes p.55.]
+**نَوْع.** "A universal said of many agreeing in reality in answer to *what is it?*": إِنْسَان is the very reality of زَيْد, عَمْرو and بَكْر.^[Mir p.34 matn and ḥāshiyah 3.] Put differently, it is equal to the reality of its members.^[Notes p.55.]
 
-**فَصْل.** "A universal said of a thing in answer to *what is it in its essence?*": if man is asked about in his essence, the answer is نَاطِق.^[Mir p.38 matn.] In the Notes it is a part of the reality that distinguishes one species from the rest: نَاطِق distinguishes إِنْسَان from فَرَس, and صَاهِل distinguishes فَرَس from إِنْسَان.^[Notes p.56.]
+**فَصْل.** "A universal said of a thing in answer to *what is it in its essence?*": if man is asked about in his essence, the answer is نَاطِق.^[Mir p.38 matn.] In terms of the reality, it is a part of the reality that distinguishes one species from the rest: نَاطِق distinguishes إِنْسَان from فَرَس, and صَاهِل distinguishes فَرَس from إِنْسَان.^[Notes p.56.]
 
 **خَاصَّة.** "A universal outside the reality of its individuals, said only of individuals under one reality": ضَاحِك and كَاتِب for إِنْسَان.^[Mir p.40 matn.] A complete one is found in all its individuals (كَاتِب بِالْقُوَّة, able to write); an incomplete one is not (كَاتِب بِالْفِعْل, actually writing).^[Notes p.56; Mir p.40, ḥāshiyah 2.]
 
@@ -74,7 +74,7 @@ H --> H1["shāmilah / ghayr shāmilah"]
 
 ## Common confusions
 - فَصْل versus خَاصَّة: both distinguish, but only the فَصْل is in the essence; the خَاصَّة distinguishes the thing only in its accident.^[Mir p.38, ḥāshiyah 3.]
-- The Notes' phrase "part of the reality" (جِنْس) and the matn's "differing in reality" (جِنْس) are two statements of the same genus: the matn by the question, the Notes by the relation to the reality.^[Mir p.34 matn; Notes p.55.]
+- "Part of the reality" (جِنْس) and the matn's "differing in reality" (جِنْس) are two statements of the same genus: the matn by the question, the other by the relation to the reality.^[Mir p.34 matn; Notes p.55.]
 - Whether the first three are called "dhātī" depends on the sense of the word, and the species may be left out (see below).^[Mir p.41 matn and ḥāshiyah 2.]
 
 ## From the ḥāshiyah

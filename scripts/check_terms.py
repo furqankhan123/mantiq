@@ -6,6 +6,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 tm = json.loads((root / "scripts" / "term_map.json").read_text(encoding="utf-8"))
 allow = re.compile(tm.get("allow") or r"(?!x)x", re.I)  # everyday-English uses of a banned word
 bans = [(t["ar"], re.compile(t["ban"], re.I)) for t in tm["terms"] if t["ban"]]
+BOOKS = re.compile(r"\b(Tamreen|Tashil|Taiseer|(?:al-)?Bushra|Notes|Explanatory Notes)\b")  # "Taysir NN" (lesson track) stays allowed
 FN = re.compile(r"\^\[(?:[^\[\]]|\[[^\]]*\])*\]")
 files = [pathlib.Path(f).resolve() for f in sys.argv[1:]] or sorted((root / "lessons").glob("*/*.md")) + sorted((root / "quizzes").glob("*/[0-9]*.json"))
 hits = 0
@@ -19,6 +20,11 @@ for f in files:
             for m in rx.finditer(line):
                 hits += 1
                 print(f"{f.relative_to(root)}:{n}: '{m.group(0)}' ({ar})")
+        # commentary books are cited in footnotes and refs, never named in the prose
+        if '"ref"' not in line:
+            for m in BOOKS.finditer(line):
+                hits += 1
+                print(f"{f.relative_to(root)}:{n}: '{m.group(0)}' (book named in prose; cite it in a footnote)")
 # Reader JSON: English `translation` and `gloss` fields (skipped when explicit files are given)
 def reader_texts(d):
     for sc in d.get("sections", []):

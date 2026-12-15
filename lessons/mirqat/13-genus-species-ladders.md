@@ -26,7 +26,7 @@
 - جِنْس مُتَوَسِّط: جِسْم مُطْلَق and جِسْم نَامِي, each with one above and one below.^[Mir p.35, matn; Notes p.60.]
 - جِنْس سَافِل: nothing below it but species: حَيَوَان, under which stands إِنْسَان.^[Mir p.35, matn; Notes p.60.]
 
-**Ten highest genera.** There are ten, called the ten categories: جَوْهَر and nine of عَرَض (quantity, quality, relation, where, having, action, passion, when, position; see the table below). Nothing in the world lies outside them.^[Mir p.36, matn.] The Notes say the detailed study is philosophy, not logic (the ḥāshiyah: not part of logic), and the logician mentions them so the student has the basic picture.^[Notes p.58; Mir p.36, ḥāshiyah 2.]
+**Ten highest genera.** There are ten, called the ten categories: جَوْهَر and nine of عَرَض (quantity, quality, relation, where, having, action, passion, when, position; see the table below). Nothing in the world lies outside them.^[Mir p.36, matn.] The detailed study is philosophy, not logic (the ḥāshiyah: not part of logic), and the logician mentions them so the student has the basic picture.^[Notes p.58; Mir p.36, ḥāshiyah 2.]
 
 **Two senses of نَوْع.** The real species is the نَوْع of lesson 12: said of individuals agreeing in reality (إِنْسَان). The relational species is a reality that, taken with another reality, is answered "genus" to "what are they?": ask about إِنْسَان and فَرَس, the answer is حَيَوَان, so both are relational species; ask about حَيَوَان and شَجَر, the answer is جِسْم نَامِي, so both are relational species too, yet حَيَوَان is not a real species.^[Notes p.62.] The matn states the relation between the two senses: general and specific in one respect. They meet in إِنْسَان; the real applies without the relational in the نُقْطَة (point); the relational applies without the real in حَيَوَان.^[Mir p.35, matn.]
 
@@ -63,7 +63,7 @@
 فصل في ترتيب الأنواع: اعلم أن الأنواع قد ترتب متنازلة؛ فالنوع قد يكون تحته نوع، ولا يكون فوقه نوع فهو النوع العالي. وقد يكون تحته نوع وفوقه نوع، ... <!-- p038 --> وهو النوع المتوسط. وقد لا يكون تحته نوع، ويكون فوقه نوع، وهو النوع السافل، ويقال له: نوع الأنواع أيضا.
 
 ## Worked examples
-The two ladders for the Notes' chain:^[Notes p.61-62; Mir p.35-38.]
+The two ladders for the chain:^[Notes p.61-62; Mir p.35-38.]
 
 | Rung | Genus ladder | Species ladder |
 |---|---|---|
@@ -73,7 +73,7 @@ The two ladders for the Notes' chain:^[Notes p.61-62; Mir p.35-38.]
 | حَيَوَان | جِنْس سَافِل | نَوْع مُتَوَسِّط |
 | إِنْسَان | (a species) | نَوْع سَافِل |
 
-The nine accidental categories as the Notes and the ḥāshiyah describe them:^[Notes p.59-60; Mir p.36-37, ḥāshiyah 3-7.]
+The nine accidental categories as the ḥāshiyah describes them:^[Notes p.59-60; Mir p.36-37, ḥāshiyah 3-7.]
 
 | Category | Meaning |
 |---|---|

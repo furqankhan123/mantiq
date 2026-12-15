@@ -1058,13 +1058,13 @@
  "مَوْضُوع / مَحْمُول": {
   "arabic": "مَوْضُوع / مَحْمُول",
   "translit": "mawḍūʿ / maḥmūl",
-  "meaning": "subject / predicate (the Notes pair these with grammar's mubtadaʾ / khabar)",
+  "meaning": "subject / predicate (paired with grammar's mubtadaʾ / khabar)",
   "lesson": "03-tasawwur-tasdiq-nazar-fikr"
  },
  "عَرَض": {
   "arabic": "عَرَض",
   "translit": "ʿaraḍ",
-  "meaning": "accident: that which requires something else to stand and exist (the Notes' example: fever)",
+  "meaning": "accident: that which requires something else to stand and exist (e.g. fever)",
   "lesson": "04-awarid-and-their-kinds"
  },
  "مَعْرُوض": {
@@ -1454,7 +1454,7 @@
  "عَرَض مُفَارِق": {
   "arabic": "عَرَض مُفَارِق",
   "translit": "ʿaraḍ mufāriq",
-  "meaning": "separable (the Notes: disengaging) accident: it can be separated from the thing",
+  "meaning": "separable (or disengaging) accident: it can be separated from the thing",
   "lesson": "15-accidents-lazim-mufariq"
  },
  "لَازِم الْمَاهِيَّة": {
@@ -1718,7 +1718,7 @@
  "عَكْس نَقِيض": {
   "arabic": "عَكْس نَقِيض",
   "translit": "ʿaks naqīḍ",
-  "meaning": "contrapositive conversion: making the negation of the first part second and the negation of the second part first, keeping truth and quality (Notes: \"reverse contradiction\")",
+  "meaning": "contrapositive conversion: making the negation of the first part second and the negation of the second part first, keeping truth and quality (also \"reverse contradiction\")",
   "lesson": "22-aks"
  },
  "خُلْف": {
@@ -1952,7 +1952,7 @@
  "غَرَض / فَائِدَة / غَايَة": {
   "arabic": "غَرَض / فَائِدَة / غَايَة",
   "translit": "gharaḍ / fāʾidah / ghāyah",
-  "meaning": "purpose / benefit / end (the Notes distinguish them; see Common confusions)",
+  "meaning": "purpose / benefit / end (the three are distinguished; see Common confusions)",
   "lesson": "27-aghalit-conclusion"
  }
 }
