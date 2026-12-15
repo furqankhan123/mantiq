@@ -35,6 +35,16 @@ The Notes explain the four دَوَالّ. Lines on roads and car parks; knots (
 
 **Only one is the logician's concern.** After listing the six the matn says the logician studies only the verbal-conventional kind, since giving and taking benefit through it is easy, whereas through the others it is not without difficulty.^[Mir p.18.] The Notes put it in capitals: the only type discussed by logicians is the first, لَفْظِيَّة وَضْعِيَّة.^[Notes p.38.]
 
+## Matn
+
+<!-- p016b -->
+فصل: لا شغل للمنطقي من حيث إنه منطقي ببحث الألفاظ، كيف؟ وهذا البحث بمعزل عن غرضه وغايته، ومع ذلك فلا بد له من بحث الألفاظ الدالة على المعاني؛ لأن الإفادة والاستفادة موقوفة عليه، ولذلك يقدم بحث الدلالة والألفاظ في كتب المنطق.
+
+فصل في الدلالة: الدلالة لغة هو الإرشاد أي راهنمون، وفي الاصطلاح: كون الشيء بحيث يلزم من العلم به العلم بشيء آخر. والدلالة قسمان: لفظية وغير لفظية، واللفظية: <!-- p017 --> ما يكون الدال فيه اللفظ، وغير اللفظية: ما لا يكون الدال فيه اللفظ، وكل منهما على ثلاثة أنحاء: أحدها: اللفظية الوضعية، كدلالة لفظ زيد على مسمّاه، وثانيها: اللفظية الطبعية، كدلالة لفظ "أُح أُح" – بضم الهمزة وسكون الحاء المهملة، وقيل: بفتحها – على وجع الصدر؛ فإن الطبيعة تضطر بإحداث هذا اللفظ عند عروض الوجع في الصدر، وثالثها: اللفظية العقلية، كدلالة لفظ "دَيز" المسموع من وراء الجدار على وجود اللافظ، ورابعها: غير اللفظية الوضعية، كدلالة الدوال الأربع على مدلولاتها، وخامسها: غير اللفظية الطبعية، كدلالة صهيل الفرس على طلب الماء والكلأ، وسادسها: الغير اللفظية العقلية، كدلالة الدخان على النار.
+
+<!-- p018 -->
+فهذه ست دلالات، والمنطقي إنما يبحث عن الدلالة اللفظية الوضعية؛ لأن الإفادة للغير والاستفادة من الغير إنما يتيسر بها بسهولة، بخلاف غيرها؛ فإن الإفادة والاستفادة بها لا يخلو عن صعوبة، هذا.
+
 ## Worked examples
 - Smoke → fire: دَالّ is smoke, مَدْلُول is fire; not a word; the cause is the mind's grasp that when a fire is lit, smoke is seen: غَيْر لَفْظِيَّة عَقْلِيَّة.^[Notes p.38; Mir p.17.]
 - "Uḥ, uḥ" → chest pain: a sound, the cause is nature compelling the sound: لَفْظِيَّة طَبْعِيَّة.^[Mir p.17; Notes p.36. Checked against the page image: the matn gives أُحْ with undotted حاء; ḥāshiyah 2 adds that the pain sense belongs to the dotted, doubled khāʾ, and fatḥa gives lament, and that the matn's author slipped here (تسامح). The lesson keeps the matn's example (chest pain). Ḥāshiyah numbers follow page order, counting a carry-over note at the top of a page as 1.]

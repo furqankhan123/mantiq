@@ -32,6 +32,14 @@ On the base lesson's definitions: تَصَوُّر is الْإِدْرَاكُ �
 
 The Notes spell out the two relations. نِسْبَة إِيجَابِيَّة establishes: "Zayd is standing" establishes standing for Zayd. نِسْبَة سَلْبِيَّة negates: "Zayd is not standing" negates standing from him. The Notes' summary: knowing Zayd alone is تَصَوُّر. Once standing, or not standing, is attributed to him, it is تَصْدِيق, and the link between Zayd and standing is the حُكْم.^[Notes p.29.]
 
+## Matn
+
+<!-- p006 -->
+مقدمة: اعلم أن العلم يطلق على معانٍ: أحدها: حصول صورة الشيء في العقل، ثانيها: الصورة الحاصلة من الشيء عند العقل، ثالثها: الحاضر عند المدرك، رابعها: قبول النفس لتلك الصورة، خامسها: الإضافة الحاصلة بين العالم والمعلوم.
+
+<!-- p007 -->
+وينقسم على قسمين، أحدهما: يقال له التصور، وثانيهما: يعبر عنه بالتصديق. أما التصور فهو الإدراك الخالي عن الحكم، والمراد بالحكم نسبة أمر إلى أمر آخر إيجابا أو سلبا، وإن شئت قلت: إيقاعا أو انتزاعا، وقد يفسر الحكم بوقوع النسبة أو لا وقوعها، كما إذا تصورت زيدا وحده أو قائما وحده من دون أن تثبت القيام لزيد أو تسلبه عنه.
+
 ## Worked examples
 - "Zayd" alone: تَصَوُّر. "Standing" alone: تَصَوُّر.^[Mir p.7, matn.]
 - "Zayd is intelligent": positive relation, تَصْدِيق. "Zayd is not intelligent": negative relation, تَصْدِيق.^[Notes p.29.]

@@ -25,6 +25,13 @@ Al-Mirqāt gives the same three,^[Mir p.18-19; Notes p.39.] and the Notes' examp
 
 **How the three depend on each other.** Inclusion and implication cannot exist without correspondence, for a part cannot be conceived without the whole, nor a lāzim without its malzūm. Correspondence can exist without them, because a word may be set for a simple meaning with no part and no lāzim.^[Mir p.20.] Between inclusion and implication there is no necessary connection: a simple meaning with a mental lāzim gives implication without inclusion; a compound meaning with no mental lāzim gives inclusion without implication.^[Mir p.20, ḥāshiyah 4.]
 
+## Matn
+
+<!-- p018b -->
+فصل: وينبغي أن يعلم أن الدلالة اللفظية الوضعية التي لها العبرة في المحاورات والعلوم على ثلاثة أنحاء: أحدها: المطابقية، وهي أن يدل اللفظ على تمام ما وضع .... <!-- p019 --> ذلك اللفظ له، كدلالة الإنسان على مجموع الحيوان والناطق، وثانيها: التضمنية، وهي أن يدل اللفظ على جزء المعنى الموضوع له كدلالته على الحيوان فقط، وثالثها: الدلالة الالتزامية، وهي أن لا يدل اللفظ على الموضوع له ولا على جزئه، بل على معنى خارج لازم للموضوع له. واللازم هو ما ينتقل الذهن من الموضوع له إليه، ..... <!-- p020 --> كدلالة الإنسان على قابل العلم وصنعة الكتابة، وكدلالة لفظ العمى على البصر.
+
+فصل: الدلالة التضمنية والالتزامية لا توجدان بدون المطابقة؛ وذلك لأن الجزء لا يتصور بدون الكل، وكذا اللازم بدون الملزوم، والتابع لا يوجد بدون المتبوع، والمطابقة قد توجد بدونهما؛ لجواز أن يوضع اللفظ لمعنىً بسيط لا جزء له ولا لازم له. فإن قلت: لا نسلم أن يوجد معنىً لا لازم له؛ فإن لكل معنىً لازما ألبتة، وأقله أنه ليس غيره؟ قلنا: المراد باللازم هو اللازم البيّن الذي ينتقل الذهن من الملزوم إليه، <!-- p021 --> وقولك: "ليس غيره" ليس من اللوازم البينة؛ لأنا كثيرا ما نتصور المعاني ولا يخطر ببالنا معنى الغير فضلا عن كونه ليس غيره.
+
 ## Worked examples
 - إِنْسَان for حَيَوَان نَاطِق as a whole: مُطَابَقِيّ. For حَيَوَان only: تَضَمُّنِيّ.^[Notes p.39.] For قَابِلُ الْعِلْم: الْتِزَامِيّ.^[Mir p.19.]
 - شَمْس for its light: الْتِزَامِيّ.^[Notes p.39.]

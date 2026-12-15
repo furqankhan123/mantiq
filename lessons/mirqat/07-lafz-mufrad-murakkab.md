@@ -22,6 +22,11 @@
 
 **The Notes' list.** The Notes divide the مُفْرَد into five scenarios: a word with no parts (the interrogative hamzah); a word with parts whose intended meaning has none (الله, whose entity has no parts); a word and meaning that both have parts, where no part of the word signifies a part of the meaning (زَيْد); a part that signifies a part of the meaning, but the meaning is not the intended one (عَبْدُ اللّٰه as a name); and a part that signifies a part of the intended meaning without that signification being intended (حَيَوَان نَاطِق as a name).^[Notes p.40-41. The Notes number five scenarios, inserting الله, where the ḥāshiyah's list has four.] The Notes define the مُرَكَّب as a word a part of which signifies a part of the intended meaning, as in زَيْدٌ قَائِمٌ.^[Notes p.41.]
 
+## Matn
+
+<!-- p021b -->
+فصل: اللفظ الدال إما مفرد، وإما مركب، فالمفرد ما لا يقصد بجزئه الدلالة على جزء معناه، كدلالة همزة الاستفهام على معناه، ودلالة زيد على مسمّاه، ودلالة عبد الله على المعنى العلمي. والمركب ما يقصد بجزئه الدلالة على جزء معناه، ..... <!-- p022 --> كدلالة "زيد قائم" على معناه، ودلالة "رامي السهم" على فحواه.
+
 ## Worked examples
 - أ (the interrogative hamzah): no parts, so مُفْرَد.^[Mir p.21; Notes p.40.]
 - زَيْد: its parts signify nothing, so مُفْرَد.^[Mir p.21, ḥāshiyah 4; Notes p.41.]

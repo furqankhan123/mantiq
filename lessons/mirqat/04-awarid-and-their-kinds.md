@@ -28,6 +28,11 @@ The Notes define the pair: عَرَض is what needs something else to stand and 
 
 The ḥāshiyah states the principle behind this: something can befall a thing intrinsically, to itself or to its part, or through an external thing; the external thing may be equal, more general, more specific or disjoint. The first three routes (itself, part, equal external) give essential accidents; the last three give extraneous ones. A science investigates the essential accidents of its subject.^[Mir p.15, ḥāshiyah 3.]
 
+## Matn
+
+<!-- p112 -->
+وينبغي أن يعلم أنه لا يبحث عن وجود الموضوع ولا يبحث عن ماهيته في العلم الذي هو موضوع له، فلا يبحث الطبيب عن بدن الإنسان من حيث إنه موجود، أو جسم، أو حيوان ناطق، ولا النحوي عن حقيقة الكلمة والكلام. ومن ثَمّ لما كان موضوع علم الطبعي الجسم المطلق، وكان صاحب هذا الفن يورد مباحث الهيولى والصورة في الطبعيات أشكل عليه أن الهيولى والصورة من أجزاء الجسم ومقوّماته، فكيف يورد هذه المباحث في الطبعيات؟ واعتذر من قِبله أن هذه المباحث استطرادية.
+
 ## Worked examples
 - A fever and its bearer: the fever is the عَرَض, the person the مَعْرُوض.^[Notes p.32.]
 - Surprise in a human: ذَاتِيَّة, بِالذَّات.^[Notes p.33.]
