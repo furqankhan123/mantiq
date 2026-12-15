@@ -1,1 +1,174 @@
-[]
+[
+ {
+  "id": "03-tasawwur-tasdiq-nazar-fikr",
+  "replace": [
+   "the judgemental relation",
+   "the relation of judgement"
+  ]
+ },
+ {
+  "id": "15-accidents-lazim-mufariq",
+  "replace": [
+   "judgment",
+   "judgement"
+  ]
+ },
+ {
+  "id": "20-qadiyyah-shartiyyah-taqadir",
+  "replace": [
+   "judgment",
+   "judgement"
+  ]
+ },
+ {
+  "id": "26-burhan-five-arts",
+  "replace": [
+   "whose truthfulness the miracle indicates",
+   "whose truthfulness the miracle attests"
+  ]
+ },
+ {
+  "id": "26-burhan-five-arts",
+  "replace": [
+   "indicated",
+   "attested"
+  ]
+ },
+ {
+  "id": "04-awarid-and-their-kinds",
+  "ar": "قِبَلِهِ",
+  "n": 1,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "The source writes قِبَلِهِ; the vowelled form is kept as written without correction."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "05-dalalah-wad-six-kinds",
+  "ar": "وَالِاسْتِفَادَةُ",
+  "n": 1,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "The source-style reading is marfūʿ as mubtadaʾ with its khabar suppressed."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "20-qadiyyah-shartiyyah-taqadir",
+  "ar": "كَمَا",
+  "n": 2,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "kāf is ḥarf jarr and mā is ism mawṣūl in the position of jarr, with تَقُولُ as ṣila and its ʿāʾid suppressed (كَالَّذِي تَقُولُهُ)."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "20-qadiyyah-shartiyyah-taqadir",
+  "ar": "صِدْقًا",
+  "n": 1,
+  "set": {},
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "20-qadiyyah-shartiyyah-taqadir",
+  "ar": "كَذِبًا",
+  "n": 1,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "The explanation that follows (the combination is not impossible) suggests that the negation is judged in truth, so the text may be abridged or reordered here."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "23-qiyas-istiqra-tamthil",
+  "ar": "يُسَمَّى",
+  "n": 2,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "The source keeps the alif, where a majzūm jawāb would read يُسَمَّ; kept as written."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "27-aghalit-conclusion",
+  "ar": "رُتِّبَ",
+  "n": 1,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "It could be active رَتَّبَ, with a suppressed fāʿil هُوَ (the arranger) and الْمَعَانِي as mafʿūl bihi."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "27-aghalit-conclusion",
+  "ar": "إِذْ",
+  "n": 1,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "It could be ẓarf li-mā maḍā, mabnī in the position of naṣb, muḍāf to the following sentence."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ },
+ {
+  "id": "27-aghalit-conclusion",
+  "ar": "يَكْذِبُ",
+  "n": 1,
+  "set": {
+   "note": [
+    {
+     "kind": "remark",
+     "msg": "It could be يُكَذِّبُ, with a suppressed fāʿil هُوَ referring to الْقَيْدُ and الصُّغْرَى as mafʿūl bihi."
+    }
+   ]
+  },
+  "unset": [
+   "flag"
+  ]
+ }
+]

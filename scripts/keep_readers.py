@@ -20,7 +20,17 @@ for f in sorted(glob.glob(os.path.join(ROOT, "sources", "readers-out", "mirqat",
             if not w.get("punct"): words.append(w)
     # resolve every target on the unmodified words first, so an earlier fix cannot shift a later occurrence
     plan = []
-    for fx in (x for x in fixes if x["id"] == rid):
+    for fx in (x for x in fixes if x["id"] == rid and "replace" in x):
+        # text fix: {"id", "replace": [old, new]} rewrites every section translation and word gloss containing old
+        old, new = fx["replace"]
+        k = 0
+        for s in d.get("sections", []):
+            if old in s.get("translation", ""): s["translation"] = s["translation"].replace(old, new); k += 1
+            for w in s.get("words", []):
+                if old in w.get("gloss", ""): w["gloss"] = w["gloss"].replace(old, new); k += 1
+        if not k: missing.append(f"{rid} replace {old!r}")
+        applied += k
+    for fx in (x for x in fixes if x["id"] == rid and "replace" not in x):
         hits = [w for w in words if w.get("ar") == fx["ar"]]
         hits = hits if fx["n"] == "all" else hits[fx["n"] - 1:fx["n"]]
         if not hits: missing.append(f"{rid} {fx['ar']} #{fx['n']}")
