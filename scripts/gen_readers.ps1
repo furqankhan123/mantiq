@@ -17,7 +17,7 @@ Get-ChildItem (Join-Path $nahw "sources\matn-text\mirqat") -Filter '*.txt' | Whe
   $ctx = (python (Join-Path $nahw "scripts\reader_context.py") $_.FullName) -join " "
   "=== $id  $(Get-Date -Format s)  $ctx" | Tee-Object -Append $log
   Push-Location $gen
-  node generate.js $_.FullName -o (Join-Path $out "$id.html") --quality $Quality --context $ctx *>&1 | Tee-Object -Append $log
+  node generate.js $_.FullName -o (Join-Path $out "$id.html") --quality $Quality --context $ctx --terms (Join-Path $nahw "scripts\term_map.json") *>&1 | Tee-Object -Append $log
   "exit $LASTEXITCODE" | Tee-Object -Append $log
   Pop-Location
 }
