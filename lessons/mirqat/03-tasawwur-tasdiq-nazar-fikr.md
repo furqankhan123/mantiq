@@ -19,13 +19,21 @@
 ## Explanation
 [Taysir 02](../taysir/02-tasawwur-tasdiq-divisions.md) and [Taysir 03](../taysir/03-nazar-fikr-mantiq.md) taught that each of تَصَوُّر and تَصْدِيق is either بَدِيهِيّ (needs no definition or proof) or نَظَرِيّ (needs thought), and that combining known items to reach an unknown is نَظَر or فِكْر. There are four kinds in all. Examples: a self-evident conception is heat and cold, scent and stench, sweetness and bitterness; a theoretical one is angel, jinn.^[Notes p.30.] Mir's matn gives heat and cold, and jinn and angels.^[Mir p.9.] Mir's matn gives as self-evident assents "the whole is greater than the part" and "two is half of four", and as theoretical assents "the world is originated" and "the maker exists".^[Mir p.9.] Further examples: "fire is hot", "sugar is sweet" (self-evident) and "the universe is not from forever", "a creator is present" (theoretical).^[Notes p.31.]
 
-**What is a تَصْدِيق made of?** Mir states two views. According to the philosophers (الْحُكَمَاء), تَصْدِيق is the judgement accompanying the conceptions, so the three conceptions are a condition of it but not part of it. Imām al-Rāzī says it is the whole of the judgement together with the conceptions of the sides. For "Zayd is standing" you have three items of knowledge: Zayd, the meaning of "standing", and the linking meaning.^[Mir p.8.] The philosopher says تَصْدِيق is only the perception of the link; the Imām says it is all three.^[Mir p.9; Notes p.31.]
+### What is a تَصْدِيق made of?
 
-**Reflection.** The matn defines نَظَر as تَرْتِيبُ أُمُورٍ مَعْلُومَةٍ لِيَتَأَدَّى إِلَى تَحْصِيلِ الْمَجْهُول: arranging known matters so that they lead to the unknown.^[Mir p.10.] The arranged form of conceptions is the مُعَرِّف, also called قَوْل شَارِح; the arranged form of assents is the حُجَّة or دَلِيل.^[Notes p.31.] Mir's example: "the world changes" and "whatever changes is originated" lead to "the world is originated".^[Mir p.10.]
+Mir states two views. According to the philosophers (الْحُكَمَاء), تَصْدِيق is the judgement accompanying the conceptions, so the three conceptions are a condition of it but not part of it. Imām al-Rāzī says it is the whole of the judgement together with the conceptions of the sides. For "Zayd is standing" you have three items of knowledge: Zayd, the meaning of "standing", and the linking meaning.^[Mir p.8.] The philosopher says تَصْدِيق is only the perception of the link; the Imām says it is all three.^[Mir p.9; Notes p.31.]
 
-**Why logic is needed.** Not every arrangement is correct. Two reasoners reach contradictory results: one proves the world originated; another claims it is eternal. One of them must be wrong, so human nature alone cannot tell error from truth, and we need a rule that protects against error in thought.^[Mir p.11-12.] That rule is manṭiq.
+### Reflection
 
-**Synonymous terms.** The grammarian's مُبْتَدَأ is the logician's مَوْضُوع, and the grammarian's خَبَر is the مَحْمُول. The link between them is the حُكْم, also called نِسْبَة حُكْمِيَّة or the linking meaning.^[Notes p.32.]
+The matn defines نَظَر as تَرْتِيبُ أُمُورٍ مَعْلُومَةٍ لِيَتَأَدَّى إِلَى تَحْصِيلِ الْمَجْهُول: arranging known matters so that they lead to the unknown.^[Mir p.10.] The arranged form of conceptions is the مُعَرِّف, also called قَوْل شَارِح; the arranged form of assents is the حُجَّة or دَلِيل.^[Notes p.31.] Mir's example: "the world changes" and "whatever changes is originated" lead to "the world is originated".^[Mir p.10.]
+
+### Why logic is needed
+
+Not every arrangement is correct. Two reasoners reach contradictory results: one proves the world originated; another claims it is eternal. One of them must be wrong, so human nature alone cannot tell error from truth, and we need a rule that protects against error in thought.^[Mir p.11-12.] That rule is manṭiq.
+
+### Synonymous terms
+
+The grammarian's مُبْتَدَأ is the logician's مَوْضُوع, and the grammarian's خَبَر is the مَحْمُول. The link between them is the حُكْم, also called نِسْبَة حُكْمِيَّة or the linking meaning.^[Notes p.32.]
 
 ## Matn
 

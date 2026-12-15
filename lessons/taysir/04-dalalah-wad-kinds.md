@@ -15,9 +15,13 @@
 | وَضْعِيَّة / طَبْعِيَّة / عَقْلِيَّة | waḍʿiyyah / ṭabʿiyyah / ʿaqliyyah | by convention / by nature / by reason |
 
 ## Explanation
+### دَلَالَة and وَضْع
+
 **دَلَالَة**: a thing being such, by its own nature, by nature's arrangement, or by someone's setting, that knowing it yields knowledge of another thing.^[Taiseer p.11.] In Arabic: كَوْنُ الشَّيْءِ بِحَالَةٍ يَلْزَمُ مِنَ الْعِلْمِ بِهِ الْعِلْمُ بِشَيْءٍ آخَرَ.^[Tashil p.13.] The first thing is the **دَالّ**, the second the **مَدْلُول**. Seeing smoke, we know fire: smoke is the دَالّ, fire the مَدْلُول, and the link is دَلَالَة.^[Taiseer p.11; Tashil p.14; Tamreen p.17.]
 
 **وَضْع**: setting one thing for another so that knowledge of the first yields knowledge of the second. The first is the مَوْضُوع, the second the مَوْضُوع لَهُ.^[Taiseer p.11; Tashil p.14.] For example, the word "chāqū" (knife) was set for the whole made of handle and blade; hearing the word, that object comes to mind and nothing else.^[Taiseer p.11.] Another example is the word "pen" (قَلَم), set for the writing instrument.^[Tamreen p.17.] The first is "uttered or perceived" (أُطْلِقَ أَوْ أُحِسَّ): uttered gives verbal وَضْع, perceived (such as the word written on a board and read) gives non-verbal وَضْع.^[Tashil p.14, fā'idah.] Also, دَلَالَة is wider (عَامّ) than وَضْع (خَاصّ): smoke signifies fire by nature, with no وَضْع.^[Tashil p.13.]
+
+### The six kinds of دَلَالَة
 
 دَلَالَة divides first into two. **لَفْظِيَّة** (verbal): the دَالّ is a word, as the word "Zayd" signifying the person Zayd. **غَيْر لَفْظِيَّة** (non-verbal): the دَالّ is not a word, as smoke signifying fire.^[Taiseer p.12; Tashil p.15; Tamreen p.18.]
 
@@ -32,6 +36,8 @@ Non-verbal:
 4. وَضْعِيَّة: written letters signifying the words they stand for; the English text gives a red traffic sign stopping traffic.^[Taiseer p.13; English text, Lesson 4.]
 5. طَبْعِيَّة: a horse's neighing signifying its demand for grass or grain; the English text gives flowing tears signifying sadness.^[Taiseer p.13; English text, Lesson 4.]
 6. عَقْلِيَّة: smoke signifying fire.^[Taiseer p.13.]
+
+### What مَنْطِق studies
 
 The English text adds that مَنْطِق is concerned only with verbal conventional دَلَالَة, since giving and gaining benefit happen through it.^[English text, Lesson 4.]
 

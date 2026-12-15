@@ -17,6 +17,8 @@
 ## Explanation
 [Taysir 09](../taysir/09-essential-accidental-universals.md) split the كُلِّيّ into essential (جِنْس, نَوْع, فَصْل) and accidental (خَاصَّة, عَرَض عَامّ). Al-Mirqāt gives each a tighter definition, built so that every phrase shuts out a neighbour.
 
+### The five definitions
+
 **جِنْس.** "A universal said of many differing in reality in answer to *what is it?*", like حَيَوَان, said of إِنْسَان, فَرَس and غَنَم: asked "what are man and horse?", the answer is حَيَوَان.^[Mir p.34 matn.] Restated from the inside, it is a part of the reality of its members.^[Notes p.55.]
 
 **نَوْع.** "A universal said of many agreeing in reality in answer to *what is it?*": إِنْسَان is the very reality of زَيْد, عَمْرو and بَكْر.^[Mir p.34 matn and ḥāshiyah 3.] Put differently, it is equal to the reality of its members.^[Notes p.55.]
@@ -27,9 +29,13 @@
 
 **عَرَض عَامّ.** "An outside universal said of individuals of one reality and of others": مَاشِي, said of individuals of إِنْسَان and فَرَس.^[Mir p.40 matn.]
 
-**Why exactly five?** A universal either is the very reality of the individuals under it (نَوْع), or lies inside them, or lies outside them. If inside, it is either the whole shared part between that reality and another reality (جِنْس) or not (فَصْل). If outside, it is خَاصَّة when peculiar to one reality and عَرَض عَامّ when it is not.^[Mir p.34, ḥāshiyah 1; repeated at Mir p.41, ḥāshiyah 1.]
+### Why exactly five?
 
-**Which question?** جِنْس and نَوْع are said in answer to "what is it?". فَصْل is said in answer to "what is it in its essence?"; in ordinary language أَيّ asks for any distinguisher, but logicians use it by convention for a distinguisher that is not given in answer to "what is it?".^[Mir p.38, ḥāshiyah 3.] The خَاصَّة distinguishes a thing only in its accident, not in its essence, and the عَرَض عَامّ is not said in the answer at all.^[Mir p.38, ḥāshiyah 3.]
+A universal either is the very reality of the individuals under it (نَوْع), or lies inside them, or lies outside them. If inside, it is either the whole shared part between that reality and another reality (جِنْس) or not (فَصْل). If outside, it is خَاصَّة when peculiar to one reality and عَرَض عَامّ when it is not.^[Mir p.34, ḥāshiyah 1; repeated at Mir p.41, ḥāshiyah 1.]
+
+### Which question?
+
+جِنْس and نَوْع are said in answer to "what is it?". فَصْل is said in answer to "what is it in its essence?"; in ordinary language أَيّ asks for any distinguisher, but logicians use it by convention for a distinguisher that is not given in answer to "what is it?".^[Mir p.38, ḥāshiyah 3.] The خَاصَّة distinguishes a thing only in its accident, not in its essence, and the عَرَض عَامّ is not said in the answer at all.^[Mir p.38, ḥāshiyah 3.]
 
 ## Matn
 

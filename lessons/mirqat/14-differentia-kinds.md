@@ -17,13 +17,17 @@
 ## Explanation
 [Taysir 11](../taysir/11-proximate-remote-genus-differentia.md) already gave the proximate and remote differentia. Al-Mirqāt adds a second way to view the same word.
 
-**Proximate and remote.** The فَصْل قَرِيب distinguishes from those that share the proximate genus; the فَصْل بَعِيد distinguishes from those that share the remote genus. نَاطِق is proximate for إِنْسَان and حَسَّاس is remote: نَاطِق separates إِنْسَان from فَرَس، غَنَم، بَقَر, all under حَيَوَان, while حَسَّاس separates it only from what shares جِسْم نَامِي, such as the tree; every animal is sensitive.^[Mir p.39, matn and ḥāshiyah 2; Notes p.63.]
+### Proximate and remote
 
-**Two names by the direction of looking.** The فَصْل has a relation to the species and a relation to the genus.^[Mir p.39, matn and ḥāshiyah 3.]
+The فَصْل قَرِيب distinguishes from those that share the proximate genus; the فَصْل بَعِيد distinguishes from those that share the remote genus. نَاطِق is proximate for إِنْسَان and حَسَّاس is remote: نَاطِق separates إِنْسَان from فَرَس، غَنَم، بَقَر, all under حَيَوَان, while حَسَّاس separates it only from what shares جِسْم نَامِي, such as the tree; every animal is sensitive.^[Mir p.39, matn and ḥāshiyah 2; Notes p.63.]
+
+### Two names by direction of looking
+
+The فَصْل has a relation to the species and a relation to the genus.^[Mir p.39, matn and ḥāshiyah 3.]
 - Towards the species it is مُقَوِّم, "constitutive", since it enters the constitution and reality of the species: نَاطِق is مُقَوِّم for إِنْسَان, because the human is the rational animal.
 - Towards the genus it is مُقَسِّم, "dividing", since it divides the genus and yields a part of it: by نَاطِق, حَيَوَان has two parts, the rational animal and the non-rational animal.
 
-**Two rulings.**
+### Two rulings
 1. Every constitutive of a higher term is constitutive of the lower. قَابِل لِلْأَبْعَاد constitutes جِسْم مُطْلَق, and so it constitutes جِسْم نَامِي, حَيَوَان and إِنْسَان. نَامِي constitutes جِسْم نَامِي and also حَيَوَان and إِنْسَان; حَسَّاس and مُتَحَرِّك بِالْإِرَادَة constitute حَيَوَان and likewise إِنْسَان. But not every constitutive of the lower constitutes the higher: نَاطِق constitutes إِنْسَان and not حَيَوَان.^[Mir p.39-40, matn; Notes p.64.]
 2. Every differentia that divides the lower genus divides the higher. نَاطِق divides حَيَوَان, and in the same way it divides جِسْم مُطْلَق. But not every divider of the higher divides the lower: حَسَّاس divides جِسْم نَامِي into the sensitive and the non-sensitive growing body, yet does not divide حَيَوَان, because every animal is sensitive and there is no non-sensitive animal.^[Mir p.40, matn; Notes p.64.]
 

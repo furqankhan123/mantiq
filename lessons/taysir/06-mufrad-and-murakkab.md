@@ -12,9 +12,15 @@
 | مَوْضُوع لَهُ | mawḍūʿ lahu | the meaning a word is set for |
 
 ## Explanation
+### مُفْرَد and مُرَكَّب
+
 Lesson 05 asked how far a word reaches into its meaning. This lesson classifies the word itself. A **مُفْرَد** is a word for which no part is intended to signify a part of its meaning. An example is the word Zayd: the letter z, taken by itself, does not signify any part of the person.^[Taiseer p.15.] The **مُرَكَّب** is the opposite: a word whose parts are intended to signify parts of its meaning. Example: "Zayd is standing", where "Zayd" signifies the self, "standing" signifies an attribute and "is" signifies affirmation, and this signification is intended.^[Taiseer p.15-16; Tamreen p.21.]
 
+### Why "intended" matters
+
 The key word is "intended" (مَقْصُود). A part may be meaningful, and may even signify a part of the meaning, but if the speaker does not intend that part to signify, the expression is still مُفْرَد.
+
+### The four kinds of مُفْرَد
 
 There are four kinds of مُفْرَد:^[Taiseer p.15. Tamreen p.21 gives the same four. Tashil p.18-19 lists five: it adds, as its second form, a word that has a part while its meaning has none (the word Allāh, whose meaning is simple), and its third form is the example of إِنْسَان. The four of Taiseer are the base list here; Tashil's extra form is a refinement, not a conflict in the definition.]
 1. The word has no part. Examples: the Urdu word for "that", or the interrogative هَمْزَة (أ).^[Taiseer p.15, with its footnote 2 (the letter in this word is the single original letter, as printed; the digest marks the example partly unclear and the page image shows the Urdu conjunction); Tashil p.18; Tamreen p.21.]

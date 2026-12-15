@@ -21,17 +21,25 @@
 ## Explanation
 [Taysir 23](../taysir/23-maddah-of-qiyas.md) listed the sophistical art. Al-Mirqāt now explains how errors arise.
 
-**Two causes.** However many the causes of error are, they go back to two: incorrect understanding, and the confusion of falsehoods with truths. The first arises when the soul is immersed in the darkness of the estimative faculty, so that falsehoods are taken as certain, even necessary.^[Mir p.99, matn; Mir p.100, matn; Notes p.123.] Some verifiers reduce both to one: failing to tell a thing from its semblance.^[Mir p.100, matn.] This failure concerns either words or meanings.^[Mir p.100, matn; Notes p.123.]
+### Two causes
 
-**Errors of words.** A word may be a homonym, or literal in one use and figurative in another. An error can also come from morphology, from lack of dots and vowels, or from composition: a pronoun with different referents, a compound taken as a single word, or a single word taken as a compound.^[Mir p.100, matn; Mir p.101, matn; Mir p.102, matn; Notes p.124.]
+However many the causes of error are, they go back to two: incorrect understanding, and the confusion of falsehoods with truths. The first arises when the soul is immersed in the darkness of the estimative faculty, so that falsehoods are taken as certain, even necessary.^[Mir p.99, matn; Mir p.100, matn; Notes p.123.] Some verifiers reduce both to one: failing to tell a thing from its semblance.^[Mir p.100, matn.] This failure concerns either words or meanings.^[Mir p.100, matn; Notes p.123.]
+
+### Errors of words and meaning
+
+A word may be a homonym, or literal in one use and figurative in another. An error can also come from morphology, from lack of dots and vowels, or from composition: a pronoun with different referents, a compound taken as a single word, or a single word taken as a compound.^[Mir p.100, matn; Mir p.101, matn; Mir p.102, matn; Notes p.124.]
 
 **Errors of meaning.** An error of matter arises when the meanings, arranged one way, are true but form no syllogism, and arranged another way form a syllogism but are not true. An error of form arises when the syllogism is built in a shape that gives no conclusion.^[Mir p.102, matn; Notes p.125.]
 
-**Formal fallacies.** Among them: begging the question; taking the accidental for the essential; the middle term not repeated in full; the middle term differing between potency and actuality; doubt whether a qualifier belongs to the subject or to the predicate; a major that is not universal; confusion in the placing of the copula, the negation and the modality; and taking mental considerations as external realities.^[Mir p.103, matn; Mir p.104, matn; Mir p.105, matn; Notes p.126-127.]
+### Formal fallacies
+
+Among them: begging the question; taking the accidental for the essential; the middle term not repeated in full; the middle term differing between potency and actuality; doubt whether a qualifier belongs to the subject or to the predicate; a major that is not universal; confusion in the placing of the copula, the negation and the modality; and taking mental considerations as external realities.^[Mir p.103, matn; Mir p.104, matn; Mir p.105, matn; Notes p.126-127.]
 
 **Material fallacies.** They include: taking the image of a thing for the thing; taking part of the cause for the cause; applying priority where the cases differ; carelessness about the aspect under which a predicate applies; "the similar of a similar is similar"; and taking a privation for a contrary or contradictory.^[Mir p.105, matn; Mir p.106, matn; Mir p.107, matn; Mir p.108, matn; Notes p.127-128.] A famous fallacy is "the unknown cannot be obtained". It is answered thus: the sought thing is known in one respect and unknown in another, like a runaway slave whose person is known but whose place is not.^[Mir p.108, matn and ḥāshiyah 3; Notes p.128.]
 
-**Conclusion.** Every science has three matters. The subject is what is investigated in it for its essential accidents. The principles are what the questions are built on, either conceptual or assentive. The questions are what the science contains and tries to establish by proof.^[Mir p.111, matn; Mir p.112, matn; Mir p.113, matn; Notes p.129.] The eight heads are: purpose, benefit, name, author, rank, which science it belongs to, division, and modes of teaching, namely division, analysis, definition and demonstration.^[Mir p.113, matn; Mir p.114, matn; Notes p.130.]
+### Conclusion
+
+Every science has three matters. The subject is what is investigated in it for its essential accidents. The principles are what the questions are built on, either conceptual or assentive. The questions are what the science contains and tries to establish by proof.^[Mir p.111, matn; Mir p.112, matn; Mir p.113, matn; Notes p.129.] The eight heads are: purpose, benefit, name, author, rank, which science it belongs to, division, and modes of teaching, namely division, analysis, definition and demonstration.^[Mir p.113, matn; Mir p.114, matn; Notes p.130.]
 
 **Appendices.** The book ends with short distinctions between pairs of terms.^[Notes p.131-133.]
 

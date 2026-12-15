@@ -22,11 +22,17 @@
 ## Explanation
 [Taysir 17](../taysir/17-tanaqud-eight-unities.md) taught the definition and the eight unities. The matn defines تَنَاقُض as the difference of two propositions in affirmation and negation such that, by its own nature (لِذَاتِهِ), the truth of one entails the falsity of the other and the reverse. "زَيْد قَائِم" and "زَيْد لَيْسَ بِقَائِم" is the model pair.^[Mir p.64.] The qualifier "by its own nature" excludes pairs whose link comes through the matter.^[Mir p.64, ḥāshiyah 4.]
 
-**The eight unities.** Between two specific propositions, تَنَاقُض requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. The matn gives a Persian verse to memorise them and one example for each failure. For instance, "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject, and "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation.^[Mir p.65; Notes p.96-97.] Some scholars are content with two unities, subject and predicate, since the rest fall under them; others, al-Fārābī according to the ḥāshiyah, with one, the unity of the relation of judgement, because its unity entails all the others.^[Mir p.65-66; Mir p.65, ḥāshiyah 1-2.]
+### The eight unities
 
-**Quantified propositions.** Two quantified propositions must also differ in كَمّ (one universal, one particular). Two universals may both be false ("كُلّ حَيَوَان إِنْسَان" and "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان"), and two particulars may both be true ("بَعْض الْحَيَوَان إِنْسَان" and "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان"), in every matter where the subject is more general.^[Mir p.66.] Put another way, they must differ in quantity, quality and modality.^[Notes p.97.]
+Between two specific propositions, تَنَاقُض requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. The matn gives a Persian verse to memorise them and one example for each failure. For instance, "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject, and "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation.^[Mir p.65; Notes p.96-97.] Some scholars are content with two unities, subject and predicate, since the rest fall under them; others, al-Fārābī according to the ḥāshiyah, with one, the unity of the relation of judgement, because its unity entails all the others.^[Mir p.65-66; Mir p.65, ḥāshiyah 1-2.]
 
-**Modal propositions.** They must also differ in modality. The matn gives these contradictories for the simple ones:^[Mir p.66-67.]
+### Quantified propositions
+
+Two quantified propositions must also differ in كَمّ (one universal, one particular). Two universals may both be false ("كُلّ حَيَوَان إِنْسَان" and "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان"), and two particulars may both be true ("بَعْض الْحَيَوَان إِنْسَان" and "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان"), in every matter where the subject is more general.^[Mir p.66.] Put another way, they must differ in quantity, quality and modality.^[Notes p.97.]
+
+### Modal propositions
+
+They must also differ in modality. The matn gives these contradictories for the simple ones:^[Mir p.66-67.]
 - ضَرُورِيَّة مُطْلَقَة ↔ مُمْكِنَة عَامَّة
 - دَائِمَة مُطْلَقَة ↔ مُطْلَقَة عَامَّة
 - مَشْرُوطَة عَامَّة ↔ حِينِيَّة مُمْكِنَة
@@ -34,7 +40,9 @@
 
 For a compound, the contradictory is a vague concept between the contradictories of its two parts, and the detail belongs to the longer works.^[Mir p.67.]
 
-**Conditionals.** In taking the contradictory of a conditional, genus (connected or disjunctive) and species (luzūmiyyah, ʿinād, ittifāq) must agree and quality must differ. The contradictory of an affirmative connected luzūmiyyah is a negative connected luzūmiyyah.^[Mir p.67.]
+### Conditionals
+
+In taking the contradictory of a conditional, genus (connected or disjunctive) and species (luzūmiyyah, ʿinād, ittifāq) must agree and quality must differ. The contradictory of an affirmative connected luzūmiyyah is a negative connected luzūmiyyah.^[Mir p.67.]
 
 ## Diagram
 The four quantified propositions and their relations. The square summarises the quantity rule and the examples of two universals and two particulars that the matn gives.^[Mir p.66.]

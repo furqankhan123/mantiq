@@ -14,9 +14,13 @@
 ## Explanation
 Lesson 07 divided concepts into كُلِّيّ and جُزْئِيّ. Now the كُلِّيّ is divided, and for that we need the idea of a thing's reality.
 
+### حَقِيقَة and عَوَارِض
+
 The **حَقِيقَة** (or **مَاهِيَّة**) of a thing is the things from which it is composed. If one of them is absent, the thing does not exist. The example: the حَقِيقَة of إِنْسَان (human) is حَيَوَان نَاطِق. Animal without rational is not a human, and rational without animal is not a human; both together make a human.^[Taiseer p.17 and footnote 3; Tashil p.22, footnote 2; Tamreen p.22. Taiseer's Arabic footnote 2 on p.17 also distinguishes the two words (in context حَقِيقَة is the compound, مَاهِيَّة is general to simple and compound); the digest marks it partly legible and the lesson does not depend on it.]
 
 Everything outside the حَقِيقَة is called عَوَارِض (accidents). A human may be fair or dark, learned or ignorant. These are عَوَارِض because human existence does not depend on them: a person is still a human if ignorant.^[Taiseer p.17; Tashil p.22, footnote 3; Tamreen p.22.] A further point explains why logicians pick only حَيَوَان and نَاطِق: when they extracted the reality of things they took the parts without which the thing would not remain. Other parts, such as the external organs (hand, nose, eye, mouth, leg), belong to the thing but do not determine it, and logic deals with what exists in the mind and is grasped by reason.^[Tamreen p.23, footnote 2.]
+
+### كُلِّيّ ذَاتِيّ and كُلِّيّ عَرَضِيّ
 
 From here the كُلِّيّ splits into two kinds, depending on how it stands to its individuals:
 - **كُلِّيّ ذَاتِيّ**: a كُلِّيّ that is the whole reality of its individuals, or a part of their reality. إِنْسَان is the whole reality of Zayd, ʿAmr and Bakr, who are all حَيَوَان نَاطِق. حَيَوَان is a part of the reality of human, ox and goat.^[Taiseer p.18; Tashil p.22 and footnotes 1-2; Tamreen p.23.]

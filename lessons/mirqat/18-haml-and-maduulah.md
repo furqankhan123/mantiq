@@ -18,11 +18,17 @@
 ## Explanation
 [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) gave the parts of the categorical, and lesson 17 its kinds by subject. This lesson goes deeper into the relation itself.
 
-**حَمْل.** In the logicians' usage it is "the unity of two things that differ in concept, in respect of existence".^[Mir p.50.] In "زَيْد كَاتِب" the concept of "Zayd" differs from that of "writer", yet both exist with one existence; there is one understood existence but two things fathomed.^[Mir p.50; Notes p.77.] If the sentence uses "فِي", "ذُو" or "اللَّام" ("زَيْد فِي الدَّار", "الْمَال لِزَيْد", "خَالِد ذُو مَال"), it is حَمْل بِالِاشْتِقَاق.^[Mir p.50.] If one thing is predicated of another with none of these ("عَمْرو طَبِيب", "بَكْر فَصِيح"), it is حَمْل بِالْمُوَاطَأَة.^[Mir p.51.]
+### حَمْل
 
-**By the existence of the subject.** A حَمْلِيَّة خَارِجِيَّة has a subject existing outside the mind and a judgement about it there ("الْإِنْسَان كَاتِب"). A حَمْلِيَّة ذِهْنِيَّة has a subject in the mind and a judgement about its existence there ("الْإِنْسَان كُلِّيّ"). A حَمْلِيَّة حَقِيقِيَّة sets aside both places and judges the fact itself ("الْأَرْبَعَة زَوْج").^[Mir p.51; Notes p.78-79.]
+In the logicians' usage it is "the unity of two things that differ in concept, in respect of existence".^[Mir p.50.] In "زَيْد كَاتِب" the concept of "Zayd" differs from that of "writer", yet both exist with one existence; there is one understood existence but two things fathomed.^[Mir p.50; Notes p.77.] If the sentence uses "فِي", "ذُو" or "اللَّام" ("زَيْد فِي الدَّار", "الْمَال لِزَيْد", "خَالِد ذُو مَال"), it is حَمْل بِالِاشْتِقَاق.^[Mir p.50.] If one thing is predicated of another with none of these ("عَمْرو طَبِيب", "بَكْر فَصِيح"), it is حَمْل بِالْمُوَاطَأَة.^[Mir p.51.]
 
-**Another division: the مَعْدُولَة.** Affirmative and negative propositions each divide into altered and non-altered. In the altered proposition the negative word is part of the subject, the predicate or both: "اللَّاحَيّ جَمَاد" (subject), "زَيْد لَا عَالِم" (predicate), "اللَّاحَيّ لَا عَالِم" (both).^[Mir p.52.] They are named مَعْدُولَة الْمَوْضُوع, مَعْدُولَة الْمَحْمُول and مَعْدُولَة الطَّرَفَيْن, after the part that carries the negative word, as a whole is named after one of its parts.^[Mir p.52, ḥāshiyah 1; Notes p.80.] The non-altered affirmative is called مُحَصَّلَة and the non-altered negative بَسِيطَة.^[Mir p.52.]
+### By the existence of the subject
+
+A حَمْلِيَّة خَارِجِيَّة has a subject existing outside the mind and a judgement about it there ("الْإِنْسَان كَاتِب"). A حَمْلِيَّة ذِهْنِيَّة has a subject in the mind and a judgement about its existence there ("الْإِنْسَان كُلِّيّ"). A حَمْلِيَّة حَقِيقِيَّة sets aside both places and judges the fact itself ("الْأَرْبَعَة زَوْج").^[Mir p.51; Notes p.78-79.]
+
+### The مَعْدُولَة
+
+Affirmative and negative propositions each divide into altered and non-altered. In the altered proposition the negative word is part of the subject, the predicate or both: "اللَّاحَيّ جَمَاد" (subject), "زَيْد لَا عَالِم" (predicate), "اللَّاحَيّ لَا عَالِم" (both).^[Mir p.52.] They are named مَعْدُولَة الْمَوْضُوع, مَعْدُولَة الْمَحْمُول and مَعْدُولَة الطَّرَفَيْن, after the part that carries the negative word, as a whole is named after one of its parts.^[Mir p.52, ḥāshiyah 1; Notes p.80.] The non-altered affirmative is called مُحَصَّلَة and the non-altered negative بَسِيطَة.^[Mir p.52.]
 
 The affirmation or negation of a proposition rests on the linking relation. The negative word exists to remove that relation; when it moves into one of the sides, the relation is still affirmed, and the proposition stays affirmative until another negative word removes it.^[Notes p.79.]
 

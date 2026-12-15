@@ -18,9 +18,13 @@ When we accept the two premises of a قِيَاس, we come to know the conclusio
 
 The question this lesson asks is a further one. Is the middle term only the reason for our knowing, or is it also the reason in reality for the major term holding of the minor term?
 
-**دَلِيل لِمِّيّ.** The middle term is the cause of our knowledge of the conclusion and also the real cause of the major term holding of the minor term. Example: the earth is sunlit; every sunlit thing is bright; so the earth is bright. Sunlight makes the earth bright, so the middle term "sunlit" names the real cause.^[Taiseer p.46; Tashil p.54 and footnote 3.]
+### دَلِيل لِمِّيّ and دَلِيل إِنِّيّ
+
+The middle term is the cause of our knowledge of the conclusion and also the real cause of the major term holding of the minor term. Example: the earth is sunlit; every sunlit thing is bright; so the earth is bright. Sunlight makes the earth bright, so the middle term "sunlit" names the real cause.^[Taiseer p.46; Tashil p.54 and footnote 3.]
 
 **دَلِيل إِنِّيّ.** The middle term is the cause of our knowledge only, and not the cause in reality. Example: the earth is bright; every bright thing is sunlit; so the earth is sunlit. We know the earth is sunlit from its brightness, but brightness is not the cause of the sunlight. The reverse holds: sunlight causes brightness.^[Taiseer p.47 and footnote 1; Tashil p.54 and footnote 4.]
+
+### Cause and effect
 
 The pair can also be put in terms of cause and effect. The دَلِيل لِمِّيّ understands the existence of an effect from its cause: from the existence of fire to the existence of heat, and from ice to coolness. The دَلِيل إِنِّيّ understands the existence of a thing from its signs: from a person's weeping to his being grieved, and from smoke to fire.^[Tamreen p.60, Lesson 36.]
 

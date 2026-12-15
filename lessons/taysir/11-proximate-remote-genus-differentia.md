@@ -17,17 +17,25 @@
 ## Explanation
 Lesson 10 taught the مَا هُوَ question; this lesson uses it to sort genera. جِنْس has two kinds, قَرِيب and بَعِيد.
 
+### Proximate and remote genus
+
 **جِنْس قَرِيب.** Take a genus of a reality and ask مَا هُوَ about two or more of its individuals. If the answer is that same genus, it is proximate. حَيَوَان is the proximate genus of إِنْسَان: asked about إِنْسَان and فَرَس, the answer is حَيَوَان, and so it is when asked about إِنْسَان, غَنَم, فَرَس, بَقَر, ذُبَاب and حِمَار together.^[Taiseer p.21 (definition and footnote 3); Tashil p.27, footnote 1. Tamreen p.29 words it as a genus "predicated in answer about each of its individuals", the same test in other words.]
 
 **جِنْس بَعِيد.** If the answer is sometimes that genus and sometimes another, it is remote. جِسْم نَامِي is the remote genus of إِنْسَان: asked about إِنْسَان and a tree, the answer is جِسْم نَامِي; asked about إِنْسَان and فَرَس alone, it is حَيَوَان.^[Taiseer p.21-22; Tashil p.27, footnote 2.]
 
-**The chain of genera.** To find which genus is which, write the chain upward from the species: إِنْسَان, then حَيَوَان, جِسْم نَامِي, absolute body (جِسْم مُطْلَق), جَوْهَر (substance). All of these above the species are genera. A genus that is the genus of a thing directly, with nothing between, is proximate; one that is its genus only through an intermediate is remote.^[Tashil p.26 (printed p.24), footnote 3, and the passage that continues on Tashil p.27.]
+### The chain of genera
+
+To find which genus is which, write the chain upward from the species: إِنْسَان, then حَيَوَان, جِسْم نَامِي, absolute body (جِسْم مُطْلَق), جَوْهَر (substance). All of these above the species are genera. A genus that is the genus of a thing directly, with nothing between, is proximate; one that is its genus only through an intermediate is remote.^[Tashil p.26 (printed p.24), footnote 3, and the passage that continues on Tashil p.27.]
+
+### Proximate and remote differentia
 
 **فَصْل قَرِيب.** The differentia that separates a reality from the other individuals sharing its proximate genus. إِنْسَان, بَقَر, غَنَم, حِمَار and فَرَس all share حَيَوَان; نَاطِق separates إِنْسَان from the rest, so it is the فَصْل قَرِيب of إِنْسَان.^[Taiseer p.22; Tashil p.27, footnotes 3-4.]
 
 **فَصْل بَعِيد.** The differentia that separates a reality from the individuals sharing its remote genus. حَسَّاس is the فَصْل بَعِيد of إِنْسَان: among things sharing جِسْم نَامِي with humans (trees, for example) it distinguishes humans, but among the animals sharing حَيَوَان it does not.^[Taiseer p.22; Tashil p.27-28 and p.28, footnotes 1-2. Taiseer adds that it does not separate from those sharing the proximate genus; Tashil states only that it separates from those sharing the remote genus. Both give the example حَسَّاس.]
 
-**Genus by rank.** A further division by position in the chain: جِنْس عَالِي has genera below it and none above (example جَوْهَر), جِنْس سَافِل has a genus above it and none below (example حَيَوَان), and جِنْس مُتَوَسِّط has genera both above and below (example جِسْم). Species are ranked in parallel, with إِنْسَان the lowest species.^[Tamreen p.32. The digest lists جِسْم as the highest species and جِسْم نَامِي and حَيَوَان as intermediate species, which does not match Tashil's chain exactly, so treat the rank terms as secondary to the main content.]
+### Genus by rank
+
+A further division by position in the chain: جِنْس عَالِي has genera below it and none above (example جَوْهَر), جِنْس سَافِل has a genus above it and none below (example حَيَوَان), and جِنْس مُتَوَسِّط has genera both above and below (example جِسْم). Species are ranked in parallel, with إِنْسَان the lowest species.^[Tamreen p.32. The digest lists جِسْم as the highest species and جِسْم نَامِي and حَيَوَان as intermediate species, which does not match Tashil's chain exactly, so treat the rank terms as secondary to the main content.]
 
 ## Worked examples
 1. إِنْسَان: جِنْس قَرِيب حَيَوَان, جِنْس بَعِيد جِسْم نَامِي, فَصْل قَرِيب نَاطِق, فَصْل بَعِيد حَسَّاس.^[Taiseer p.21-22; Tashil p.27-28.]

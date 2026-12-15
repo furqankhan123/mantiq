@@ -17,14 +17,22 @@
 ## Explanation
 [Taysir 08](../taysir/08-haqiqah-mahiyyah-awarid.md) used عَوَارِض for whatever lies outside the reality (حَقِيقَة) of a thing, such as being fair or learned. Here Al-Mirqāt uses the idea in a second, technical way that decides what a science may discuss.
 
+### عَرَض and مَعْرُوض
+
 The pair is defined thus: عَرَض is what needs something else to stand and exist; مَعْرُوض is what stands on its own. A fever (عَرَض) needs a person (مَعْرُوض) to exist. The عَوَارِض then divide into two.^[Notes p.32-33.]
+
+### Essential accidents
 
 **عَوَارِض ذَاتِيَّة (essential accidents)** have three kinds:^[Notes p.33.]
 1. بِالذَّات: reaching the thing directly. Example: surprise (تَعَجُّب) in a human being.^[Notes p.32-33.]
 2. بِالْجُزْء: reaching it through a part of it. Example: movement, which comes to a person by means of an animal or transport.^[Notes p.32-33.]
 3. أَمْر خَارِجِيّ: reaching it through an external thing. Example: laughter, which comes when something outside affects him.^[Notes p.32-33.] The ḥāshiyah adds that this external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
 
+### Extraneous accidents
+
 **عَوَارِض غَرِيبَة (extraneous accidents)** are the cases where the thing reaches the subject through an external thing that is not equal to it. Three kinds, with examples: an external thing more general (أَعَمّ), as with movement affecting a white ox; one more specific (أَخَصّ), as with laughter coming to a human; one disjoint (مُبَايِن), as with heat reaching water through fire. Logicians do not generally discuss the غَرِيبَة.^[Notes p.33.]
+
+### The principle behind the division
 
 The ḥāshiyah states the principle behind this: something can befall a thing intrinsically, to itself or to its part, or through an external thing; the external thing may be equal, more general, more specific or disjoint. The first three routes (itself, part, equal external) give essential accidents; the last three give extraneous ones. A science investigates the essential accidents of its subject.^[Mir p.15, ḥāshiyah 3.]
 

@@ -20,9 +20,13 @@
 ## Explanation
 Two propositions are in تَنَاقُض when they differ in such a way that, if one is called true, the other must be called false, and if one is called false, the other must be called true. "Zaid is a scholar" and "Zaid is not a scholar" are an example. Each is the نَقِيض of the other, and together they are نَقِيضَيْن. They can never be true together and never false together: Zaid cannot be both a scholar and not a scholar, nor neither.^[Taiseer p.32-33; Tashil p.40-41; Tamreen p.46.]
 
+### Conditions for تَنَاقُض
+
 The conditions are as follows. One proposition must be affirmative (مُوجِبَة) and the other negative (سَالِبَة); two affirmatives or two negatives do not contradict. If both are quantified (مَحْصُورَة), one must be universal (كُلِّيَّة) and the other particular (جُزْئِيَّة). If both are specific (مَخْصُوصَة), they must agree in the eight unities.^[Tamreen p.46.]
 
-**The eight unities** (the Persian verse names subject, predicate, place, condition, relation, part and whole, potential and actual, and time).^[Taiseer p.32; Tashil p.41.] They are explained in this order:
+### The eight unities
+
+(the Persian verse names subject, predicate, place, condition, relation, part and whole, potential and actual, and time).^[Taiseer p.32; Tashil p.41.] They are explained in this order:
 
 1. **Subject.** "Zaid is standing" / "Amr is not standing": no contradiction.^[Taiseer p.33.]
 2. **Predicate.** "Zaid is standing" / "Zaid is not sitting": no contradiction.^[Taiseer p.33.]
@@ -32,6 +36,8 @@ The conditions are as follows. One proposition must be affirmative (مُوجِب
 6. **Condition.** "Zaid's fingers move if he writes" / "Zaid's fingers do not move if he does not write": the conditions differ, so no contradiction.^[Tashil p.43. Taiseer p.35 has "thin" for "move".]
 7. **Whole and part.** "The Abyssinian is black" (meaning in part) / "the Abyssinian is not black" (meaning as a whole): no contradiction.^[Tashil p.44.]
 8. **Relation.** "Zaid is Amr's father" / "Zaid is not Bakr's father": both can be true, so no contradiction.^[Taiseer p.35-36; Tashil p.44-45.]
+
+### Quantified propositions
 
 **Quantified propositions (مَحْصُورَة).** Besides the eight unities, one proposition must be universal and the other particular, with opposite quality. So the naqīḍ of a مُوجِبَة كُلِّيَّة is a سَالِبَة جُزْئِيَّة ("every human is living" / "some humans are not living"), and the naqīḍ of a سَالِبَة كُلِّيَّة is a مُوجِبَة جُزْئِيَّة ("no human is a stone" / "some humans are stones"). The book gives only these two; once they are given, the naqīḍ of the other two follows, since each pairing works in both directions.^[Taiseer p.36, footnote 3; Tashil p.45; Tamreen p.50.]
 

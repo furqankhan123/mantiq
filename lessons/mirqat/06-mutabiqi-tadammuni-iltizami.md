@@ -19,11 +19,17 @@
 
 Al-Mirqāt gives the same three,^[Mir p.18-19; Notes p.39.] and the example for implication is the word شَمْس (sun) and its light: light is not a part of the star, but when the meaning of شَمْس is understood, so is its light.^[Notes p.39.]
 
-**Why exactly three.** The ḥāshiyah says the restriction is rational: when a word signifies a meaning by convention, that meaning is either exactly what it is set for, or part of it, or outside it. No other possibility exists.^[Mir p.18, ḥāshiyah 5.]
+### Why exactly three
 
-**The conditions that guard each definition.** For correspondence, the matn says "the whole of what the word is set for", and the ḥāshiyah adds that the definition should read "insofar as it is set for it". Without that qualifier, a word like شَمْس set for the luminous body, with light as its lāzim, would seem to signify its light completely too.^[Mir p.19, ḥāshiyah 1.] For inclusion, the logicians require only understanding, not intention, of the part. The grammarians require intention, so for them such signification is not inclusion; the ḥāshiyah calls the logicians' view the truth.^[Mir p.19, ḥāshiyah 2.] For implication, the lāzim must be a mental one, so that conceiving the signified brings the external thing to mind; otherwise the word does not signify it.^[Mir p.19, ḥāshiyah 3.]
+The ḥāshiyah says the restriction is rational: when a word signifies a meaning by convention, that meaning is either exactly what it is set for, or part of it, or outside it. No other possibility exists.^[Mir p.18, ḥāshiyah 5.]
 
-**How the three depend on each other.** Inclusion and implication cannot exist without correspondence, for a part cannot be conceived without the whole, nor a lāzim without its malzūm. Correspondence can exist without them, because a word may be set for a simple meaning with no part and no lāzim.^[Mir p.20.] Between inclusion and implication there is no necessary connection: a simple meaning with a mental lāzim gives implication without inclusion; a compound meaning with no mental lāzim gives inclusion without implication.^[Mir p.20, ḥāshiyah 4.]
+### The conditions that guard each definition
+
+For correspondence, the matn says "the whole of what the word is set for", and the ḥāshiyah adds that the definition should read "insofar as it is set for it". Without that qualifier, a word like شَمْس set for the luminous body, with light as its lāzim, would seem to signify its light completely too.^[Mir p.19, ḥāshiyah 1.] For inclusion, the logicians require only understanding, not intention, of the part. The grammarians require intention, so for them such signification is not inclusion; the ḥāshiyah calls the logicians' view the truth.^[Mir p.19, ḥāshiyah 2.] For implication, the lāzim must be a mental one, so that conceiving the signified brings the external thing to mind; otherwise the word does not signify it.^[Mir p.19, ḥāshiyah 3.]
+
+### How the three depend on each other
+
+Inclusion and implication cannot exist without correspondence, for a part cannot be conceived without the whole, nor a lāzim without its malzūm. Correspondence can exist without them, because a word may be set for a simple meaning with no part and no lāzim.^[Mir p.20.] Between inclusion and implication there is no necessary connection: a simple meaning with a mental lāzim gives implication without inclusion; a compound meaning with no mental lāzim gives inclusion without implication.^[Mir p.20, ḥāshiyah 4.]
 
 ## Matn
 

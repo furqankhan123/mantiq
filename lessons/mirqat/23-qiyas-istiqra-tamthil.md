@@ -24,19 +24,29 @@
 ## Explanation
 [Taysir 19](../taysir/19-kinds-of-hujjah.md) and [Taysir 21](../taysir/21-istiqra-and-tamthil.md) gave the three kinds of proof and their basic examples. Al-Mirqāt adds the reasons and the finer points.
 
-**Why three, and why syllogism first.** With the conversions finished, the book turns to the proof, which is the highest aim of the discipline, since it is the mainstay for obtaining assent. It is of three kinds, because proof moves either from the universal to the particular or from the particular to the universal: syllogism, induction and analogy.^[Mir p.72, matn and ḥāshiyah 2-3.] The syllogism is the mainstay and the one that gives certainty, so induction and analogy are treated as its attachments.^[Mir p.72, ḥāshiyah 3.]
+### Why three, and why syllogism first
 
-**The definition.** A syllogism is "composed of propositions from which another statement follows once those propositions are granted". "Propositions" means two or more, so one proposition entailing its converse is not a syllogism. "Follows" means essential entailment, which excludes the syllogism of equals (A equals B, B equals C, so A equals C), where the conclusion comes through an outside rule that the equal of an equal is equal. "Once granted" means the premises need not be true in themselves.^[Mir p.73, ḥāshiyah 2-4.] Their example is "man is a stone; every stone is lifeless", which yields "man is lifeless".^[Mir p.73, ḥāshiyah 4.]
+With the conversions finished, the book turns to the proof, which is the highest aim of the discipline, since it is the mainstay for obtaining assent. It is of three kinds, because proof moves either from the universal to the particular or from the particular to the universal: syllogism, induction and analogy.^[Mir p.72, matn and ḥāshiyah 2-3.] The syllogism is the mainstay and the one that gives certainty, so induction and analogy are treated as its attachments.^[Mir p.72, ḥāshiyah 3.]
+
+### The definition
+
+A syllogism is "composed of propositions from which another statement follows once those propositions are granted". "Propositions" means two or more, so one proposition entailing its converse is not a syllogism. "Follows" means essential entailment, which excludes the syllogism of equals (A equals B, B equals C, so A equals C), where the conclusion comes through an outside rule that the equal of an equal is equal. "Once granted" means the premises need not be true in themselves.^[Mir p.73, ḥāshiyah 2-4.] Their example is "man is a stone; every stone is lifeless", which yields "man is lifeless".^[Mir p.73, ḥāshiyah 4.]
 
 **Two kinds.** If the conclusion or its contradictory is stated in it, it is exceptive, as in "if Zayd is human he is an animal, but he is human", so "he is an animal". If neither is stated, it is conjunctive, as in "Zayd is human and every human is an animal", so "Zayd is an animal".^[Mir p.73.] The conjunctive syllogism is either categorical or conditional, and a conditional one is not composed of two categorical propositions.^[Mir p.73, ḥāshiyah 6; Notes p.103.] The categorical one has three terms: the subject and predicate of the aim, and the term repeated between the premises.^[Mir p.73, ḥāshiyah 5.]
 
 **Parts.** The subject of the conclusion is called the minor term because it usually has fewer members; its predicate is the major term because it usually has more. The premise holding the minor term is the minor premise, and the one holding the major term is the major premise. The repeated part is the middle term.^[Mir p.74, matn.] Dropping the middle term from the two premises leaves the conclusion.^[Notes p.101.]
 
-**Induction.** Induction is judging a whole by following most of its particulars. It does not give certainty, only a dominant conjecture, because not all members of the universal may be in the same state, as the crocodile moves its upper jaw.^[Mir pp.83-84, matn.] Complete induction covers all the particulars and gives certainty; it is the divided syllogism.^[Mir p.83, ḥāshiyah 4.]
+### Induction
 
-**Analogy.** Analogy establishes a ruling in one particular because it exists in another, through a shared meaning. The two main ways to show that the shared meaning is the cause are concomitant variation (دَوَرَان) and testing and division (سَبْر وَتَقْسِيم). Both are weak.^[Mir p.84, matn and ḥāshiyah 4.]
+Induction is judging a whole by following most of its particulars. It does not give certainty, only a dominant conjecture, because not all members of the universal may be in the same state, as the crocodile moves its upper jaw.^[Mir pp.83-84, matn.] Complete induction covers all the particulars and gives certainty; it is the divided syllogism.^[Mir p.83, ḥāshiyah 4.]
 
-**Reductio.** The reductio syllogism reduces to two syllogisms: a conjunctive one of two connected conditionals, and an exceptive one in which the consequent is denied.^[Mir p.85, matn; Mir p.86, matn.]
+### Analogy
+
+Analogy establishes a ruling in one particular because it exists in another, through a shared meaning. The two main ways to show that the shared meaning is the cause are concomitant variation (دَوَرَان) and testing and division (سَبْر وَتَقْسِيم). Both are weak.^[Mir p.84, matn and ḥāshiyah 4.]
+
+### Reductio
+
+The reductio syllogism reduces to two syllogisms: a conjunctive one of two connected conditionals, and an exceptive one in which the consequent is denied.^[Mir p.85, matn; Mir p.86, matn.]
 
 ## Diagram
 ```mermaid

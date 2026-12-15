@@ -18,10 +18,16 @@
 ## Explanation
 عَكْس مُسْتَوِي makes the first part of a proposition (the subject, مَوْضُوع) the second and the second part (the predicate, مَحْمُول) the first, turning it over completely. The conversion is valid only if two things are kept.^[Taiseer p.37; Tashil p.46; Tamreen p.51.]
 
+### The two conditions of the converse
+
 1. **Truth (صِدْق).** If the original is true, the converse must also come out true.
 2. **Quality (كَيْف).** An affirmative original gives an affirmative converse, and a negative original gives a negative converse.^[Tashil p.46, footnotes 1-2.]
 
+### Why "every" becomes "some"
+
 Because truth must be kept, "every" sometimes has to give way to "some". Take "every human is living". Keeping "every" would give "every living thing is human", which is false, since many living things (cows, bulls, goats, horses, donkeys) are not human. So the converse is "some living things are human", which is true. This is why the converse of a مُوجِبَة كُلِّيَّة is a مُوجِبَة جُزْئِيَّة, not a مُوجِبَة كُلِّيَّة.^[Taiseer p.37, footnote 2; Tashil p.47.]
+
+### The four cases
 
 The four cases:
 

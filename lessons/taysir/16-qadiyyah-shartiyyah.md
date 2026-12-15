@@ -22,15 +22,20 @@ A قَضِيَّة شَرْطِيَّة is a proposition made by joining two pro
 
 It has two kinds.
 
-**مُتَّصِلَة.** One proposition is accepted as a condition for the affirmation or negation of the other. If the judgement is an affirmation, it is مُتَّصِلَة مُوجِبَة ("if Zaid is human, he is also living"). If it is a negation, it is مُتَّصِلَة سَالِبَة ("if Zaid is human, he is not a horse").^[Taiseer p.29. Tamreen p.41 words the negative as "if Zaid is human, it can never be that he is a horse."]
+### مُتَّصِلَة and مُنْفَصِلَة
+
+One proposition is accepted as a condition for the affirmation or negation of the other. If the judgement is an affirmation, it is مُتَّصِلَة مُوجِبَة ("if Zaid is human, he is also living"). If it is a negation, it is مُتَّصِلَة سَالِبَة ("if Zaid is human, he is not a horse").^[Taiseer p.29. Tamreen p.41 words the negative as "if Zaid is human, it can never be that he is a horse."]
 
 **مُنْفَصِلَة.** It judges that separation between the two is affirmed or denied. If separation is affirmed it is مُنْفَصِلَة مُوجِبَة ("this thing is either a tree or a stone"). If separation is denied it is مُنْفَصِلَة سَالِبَة: the book's example is "either the sun has risen or it is day", where the two can be together, so separation is denied.^[Taiseer p.29. The digest marks some of the footnotes on this example as [unclear].]
 
-**Kinds of مُتَّصِلَة.**
+### Kinds of مُتَّصِلَة
+
 - **لُزُومِيَّة:** the مُقَدَّم necessitates the تَالِي. "If the sun rises, it will be day."^[Taiseer p.30; Tashil p.37.]
 - **اتِّفَاقِيَّة:** there is no necessary connection; the two simply hold together by coincidence. "If man is living, then stone is lifeless." Another example is "if the student is in the classroom, the servant is in the mosque."^[Taiseer p.30; Tashil p.37.] In the لُزُومِيَّة the connection (عَلَاقَة) is either causal or correlative. Causal has three forms: the antecedent causes the consequent (sunrise and day); the consequent causes the antecedent ("if it is day, the sun has risen"); or both are effects of one cause ("if it is day, the world is lit"). Correlative: "if Zaid is Amr's father, Amr is his son."^[Tashil p.37. A footnote on Tashil p.36 says these definitions are simplified for beginners and are stated differently in later books.]
 
-**Kinds of مُنْفَصِلَة.** There are two divisions.
+### Kinds of مُنْفَصِلَة
+
+There are two divisions.
 1. By the nature of the separation:
    - **عِنَادِيَّة:** the natures of the two themselves demand separation. "This number is either odd or even."^[Taiseer p.30; Tashil p.38.]
    - **اتِّفَاقِيَّة:** separation is by coincidence. "Zaid is a poet or a writer"; both can be in one person.^[Taiseer p.30; Tashil p.38.]

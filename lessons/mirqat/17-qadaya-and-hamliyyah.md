@@ -22,9 +22,15 @@
 ## Explanation
 [Taysir 15](../taysir/15-qadaya-hamliyyah-mahsurah.md) introduced the proposition and its quantified forms. The matn here opens Part 2 on the ḥujjah: a ḥujjah is made of qaḍāyā, so their kinds shape the result.^[Mir p.45, matn and ḥāshiyah 1; Notes p.71.] A قَضِيَّة is a statement that admits truth or falsity, or, in the second wording, one of which the speaker can be called truthful or lying. The first wording makes truth an attribute of the proposition, the second of the speaker.^[Mir p.45, matn and ḥāshiyah 3.]
 
+### Two kinds of قَضِيَّة
+
 The two kinds are told apart by how they dissolve. A **حَمْلِيَّة** judges that something is affirmed of another or denied of it ("زَيْد قَائِم", "زَيْد لَيْسَ بِقَائِم"). It does not resolve into two propositions, only into two simple terms, or into a simple term and a proposition ("زَيْد أَبُوهُ قَائِم").^[Mir p.45-46, matn; Notes p.71-72.] A **شَرْطِيَّة** can be split into two propositions: "إِنْ كَانَتِ الشَّمْس طَالِعَة فَالنَّهَار مَوْجُود" yields "الشَّمْس طَالِعَة" and "النَّهَار مَوْجُود" once the particles are removed.^[Mir p.45, matn.] The categorical is affirmative or negative, and has three parts: مَوْضُوع, مَحْمُول and رَابِطَة (the "هُوَ" in "زَيْد هُوَ قَائِم", which may be dropped in speech but not in meaning).^[Mir p.46-47, matn; Notes p.72-73.] The conditional has three too: the first part is the مُقَدَّم, the second the تَالِي, and the judgement between them is the رَابِطَة.^[Mir p.47, matn; Notes p.73-74.]
 
+### Four kinds by the subject
+
 By the state of the subject there are four kinds. If the subject is a specific individual, the proposition is مَخْصُوصَة or شَخْصِيَّة ("زَيْد قَائِم"). If the subject is a universal and the judgement falls on the nature itself ("الْإِنْسَان نَوْع", "الْحَيَوَان جِنْس"), it is طَبْعِيَّة. If it falls on the individuals and states how many, it is مَحْصُورَة. If it falls on the individuals but states no quantity ("الْإِنْسَان فِي خُسْر"), it is مُهْمَلَة.^[Mir p.47-48, matn; Notes p.74-75.]
+
+### The four مَحْصُورَة forms and their quantifiers
 
 The maḥṣūrāt are four: مُوجِبَة كُلِّيَّة, مُوجِبَة جُزْئِيَّة, سَالِبَة كُلِّيَّة, سَالِبَة جُزْئِيَّة. The word that gives the quantity is the سُور, from "سُور الْبَلَد" (the city wall), because it encloses the individuals.^[Mir p.48, matn and ḥāshiyah 4; Notes p.76.] The quantifiers are:^[Mir p.48-49, matn; Notes p.76.]
 

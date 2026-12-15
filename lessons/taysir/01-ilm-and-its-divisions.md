@@ -13,9 +13,15 @@
 | نِسْبَة تَامَّة | nisbah tāmmah | complete relation |
 
 ## Explanation
+### The definition of عِلْم
+
 The lesson opens with the definition of عِلْم: the form (صُورَة) of a thing coming into the mind.^[Taiseer p.7.] In Arabic it is حُصُولُ صُورَةِ الشَّيْءِ فِي الْعَقْلِ, "the acquisition of the form of a thing in the intellect".^[Tashil p.8 (scan; printed p.6).] If someone says "Zayd" and his image comes to your mind, that is the عِلْم of Zayd.^[Taiseer p.7; Tamreen p.8.] The mirror serves as an analogy: whatever is placed before a mirror is imprinted on it, and in the same way the form of each thing is imprinted on the mind.^[Taiseer p.7, footnote 1.] The five senses (sight, hearing, taste, smell, touch) are routes by which these forms arrive, and intelligibles (مَعْقُولَات) are added to the list.^[Taiseer p.7, footnote 1; Tashil p.8 adds the intelligibles.]
 
+### The two divisions of عِلْم
+
 عِلْم has two divisions. **تَصْدِيق** is knowledge that a thing is so-and-so: you know that Zayd is the father of ʿAmr, or that he is not.^[Taiseer p.7, footnotes 3-4; Tashil p.9.] This is a declarative sentence (جُمْلَة خَبَرِيَّة) expressing certainty (يَقِين).^[Taiseer p.7, footnote 2.] More fully, تَصْدِيق is the establishing of one thing for another, or the negating of one from another, with certainty: "the apple is sweet" or "the apple is not sweet".^[Tamreen p.8.] **تَصَوُّر** is knowledge with no such judgement: only "Zayd", or only "Zayd's slave", with no claim made.^[Taiseer p.8; Tashil p.9.]
+
+### Forms of تَصَوُّر
 
 تَصَوُّر can take these forms: (1) knowledge of a single thing; (2) two or more things with no relation between them (Zayd, ʿAmr, Bakr); (3) a relation that is not complete (نِسْبَة نَاقِصَة), such as "Zayd's slave" or "a good cap"; (4) a complete relation that is not declarative but an order or request (إِنْشَائِيّ), such as "Bring water"; (5) a complete declarative relation without certainty, only doubt (شَكّ), such as someone doubtfully saying "Zayd will be standing".^[Tashil p.9, footnote 2; Tamreen p.8, footnote 1.] In sum, تَصْدِيق is the certainty of a complete declarative relation (نِسْبَة تَامَّة خَبَرِيَّة); every other form is تَصَوُّر.^[Tamreen p.8.]
 

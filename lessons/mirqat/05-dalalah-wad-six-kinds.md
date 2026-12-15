@@ -19,11 +19,17 @@
 ## Explanation
 [Taysir 04](../taysir/04-dalalah-wad-kinds.md) gave the six kinds of دَلَالَة. Al-Mirqāt adds the reasons.
 
-**Why study words at all?** The matn says the logician, as a logician, has no business with words, since his aim is the definition and the proof and how to arrange them to lead to an unknown. Yet he must study the words that signify meanings, because giving and gaining benefit between people depend on them. So signification comes first in logic books.^[Mir p.16.]
+### Why study words at all?
 
-**Definition.** Lexically, دَلَالَة is guidance (إِرْشَاد). Technically it is كَوْنُ الشَّيْءِ بِحَيْثُ يَلْزَمُ مِنَ الْعِلْمِ بِهِ الْعِلْمُ بِشَيْءٍ آخَر.^[Mir p.16; Notes p.35.] The first thing is the دَالّ, the second the مَدْلُول. If the دَالّ is a word the دَلَالَة is لَفْظِيَّة; otherwise غَيْر لَفْظِيَّة. وَضْع is the specification of one thing for another so that knowing the first necessarily yields knowledge of the second. Zayd names his son ʿAmr: "ʿAmr" is the مَوْضُوع and the boy is the مَوْضُوع لَهُ.^[Notes p.35.]
+The matn says the logician, as a logician, has no business with words, since his aim is the definition and the proof and how to arrange them to lead to an unknown. Yet he must study the words that signify meanings, because giving and gaining benefit between people depend on them. So signification comes first in logic books.^[Mir p.16.]
 
-**The six.** The matn gives each kind an example,^[Mir p.17.] and further examples are added:^[Notes p.36-38.]
+### Definition of دَلَالَة
+
+Lexically, دَلَالَة is guidance (إِرْشَاد). Technically it is كَوْنُ الشَّيْءِ بِحَيْثُ يَلْزَمُ مِنَ الْعِلْمِ بِهِ الْعِلْمُ بِشَيْءٍ آخَر.^[Mir p.16; Notes p.35.] The first thing is the دَالّ, the second the مَدْلُول. If the دَالّ is a word the دَلَالَة is لَفْظِيَّة; otherwise غَيْر لَفْظِيَّة. وَضْع is the specification of one thing for another so that knowing the first necessarily yields knowledge of the second. Zayd names his son ʿAmr: "ʿAmr" is the مَوْضُوع and the boy is the مَوْضُوع لَهُ.^[Notes p.35.]
+
+### The six kinds
+
+The matn gives each kind an example,^[Mir p.17.] and further examples are added:^[Notes p.36-38.]
 - لَفْظِيَّة وَضْعِيَّة: the word زَيْد for its bearer.
 - لَفْظِيَّة طَبْعِيَّة: the sound "أُحْ" for chest pain.
 - لَفْظِيَّة عَقْلِيَّة: a word like "دَيْز" heard from behind a wall, signifying that a speaker is there.
@@ -33,7 +39,9 @@
 
 The four دَوَالّ are as follows. Lines on roads and car parks; knots (عُقُود), by which Arab traders signalled a price on their fingers; signs (نُصُب), such as a stop sign; and gestures (إِشَارَات), such as a finger on the lips for "be quiet".^[Notes p.37-38.]
 
-**Only one is the logician's concern.** After listing the six the matn says the logician studies only the verbal-conventional kind, since giving and taking benefit through it is easy, whereas through the others it is not without difficulty.^[Mir p.18.] The only type discussed by logicians is, emphatically, the first, لَفْظِيَّة وَضْعِيَّة.^[Notes p.38.]
+### Only one is the logician's concern
+
+After listing the six the matn says the logician studies only the verbal-conventional kind, since giving and taking benefit through it is easy, whereas through the others it is not without difficulty.^[Mir p.18.] The only type discussed by logicians is, emphatically, the first, لَفْظِيَّة وَضْعِيَّة.^[Notes p.38.]
 
 ## Matn
 

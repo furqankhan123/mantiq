@@ -16,16 +16,22 @@
 ## Explanation
 Lesson 08 gave the reality (حَقِيقَة, مَاهِيَّة) of a thing: what it is composed of, so that without any one part the thing does not exist. The reality of إِنْسَان (human) is حَيَوَان نَاطِق (rational animal). Anything outside the reality is an عَارِض (accident), such as being fair or dark, learned or ignorant.^[Taiseer p.17; Tashil p.21-22; Tamreen p.22.]
 
+### Two kinds of كُلِّيّ
+
 A universal (كُلِّيّ) is compared with the reality of its individuals, and there are two cases.
 
 1. كُلِّيّ ذَاتِيّ: the universal is either the whole reality of its individuals (إِنْسَان for Zayd, ʿAmr, Bakr) or a part of it (حَيَوَان is a part of the reality of human, ox, goat).^[Taiseer p.18; Tashil p.22; Tamreen p.23.]
 2. كُلِّيّ عَرَضِيّ: the universal is neither, and lies outside the reality (ضَاحِك, laughing, for man).^[Taiseer p.18; Tashil p.22; Tamreen p.23.]
+
+### The three essential kinds
 
 The essential universal has three kinds.
 
 - **جِنْس (genus).** Said of individuals whose realities differ. حَيَوَان is said of human, ox and goat, and their realities differ: the reality of the ox and of the goat are each an animal with a distinguishing cry, and the reality of human is حَيَوَان نَاطِق.^[Taiseer p.18 and footnotes 2, 6; Tashil p.23 and footnote 2; Tamreen p.25. The names of the ox's and goat's realities are partly illegible in the digests of Taiseer and Tashil; Tamreen p.24 prints them as حَيَوَان ذُو خُوَار (ox) and حَيَوَان ذُو رُغَاء (goat).]
 - **نَوْع (species).** Said of individuals whose reality is one. إِنْسَان is said of Zayd, ʿAmr and Bakr, who share one reality.^[Taiseer p.19; Tashil p.23 and footnote 3; Tamreen p.25.]
 - **فَصْل (differentia).** Said of individuals whose reality is one, and it separates that reality from other realities. نَاطِق is said of Zayd, ʿAmr and Bakr and separates the reality of human from ox and goat, which share the genus with it.^[Taiseer p.19; Tashil p.23 and footnote 4; Tamreen p.25, footnote 3.]
+
+### The two accidental kinds
 
 The accidental universal has two kinds.
 

@@ -18,17 +18,27 @@
 ## Explanation
 [Taysir 03](../taysir/03-nazar-fikr-mantiq.md) gave the working definition: مَنْطِق is the science that guards the mind from error in reflection (نَظَر وَفِكْر); its subject is the known conceptions and assents that lead to unknown ones; its aim is correct reflection. Al-Mirqāt states the same three things, and the commentary and the ḥāshiyah explain why each is worded as it is.
 
-**History.** The first two Islamic centuries had no manṭiq as we know it. In the third century, as Islam met Greek logicians who used logic to attack Islam and the being and attributes of Allāh, scholars felt a need to understand their logic and answer them with it. The subject gained prominence at the end of the sixth and start of the seventh century, and Imām Ghazālī worked to keep what was sound in it and refute the errors of the philosophers.^[Notes p.21.]
+### History
 
-**The four teachers.** Aristotle, who codified it (the first teacher); Abū Naṣr al-Fārābī, who brought the Greek books into Arabic and added to them (second); Ibn Sīnā, who rewrote the subject after Fārābī's books were lost (third); and ʿAllāmah Muḥammad Faḍl Khayrābādī (d. 1278 AH), son of Shaykh Faḍl Imām Khayrābādī (d. 1240 AH), the author of al-Mirqāt, fourth.^[Notes p.25-26. The Notes' wording leaves it unclear whether the fourth teacher or his father wrote al-Mirqāt; the Mir cover gives the author as Faḍl Imām al-Khayrābādī, d. 1240 AH, so the fourth teacher is read as his son.] The matn says Aristotle codified it at the command of Alexander, Fārābī refined it, and Ibn Sīnā set it out in detail.^[Mir p.14.]
+The first two Islamic centuries had no manṭiq as we know it. In the third century, as Islam met Greek logicians who used logic to attack Islam and the being and attributes of Allāh, scholars felt a need to understand their logic and answer them with it. The subject gained prominence at the end of the sixth and start of the seventh century, and Imām Ghazālī worked to keep what was sound in it and refute the errors of the philosophers.^[Notes p.21.]
 
-**Definition.** مَنْطِق is عِلْم بِقَوَانِين تَعْصِمُ مُرَاعَاتُهَا الذِّهْنَ عَنِ الْخَطَأِ فِي الْفِكْر: knowledge of rules whose observance protects the mind from error in thought.^[Mir p.15.] **Subject:** الْمَعْلُومَات التَّصَوُّرِيَّة وَالتَّصْدِيقِيَّة, but not absolutely; only as they lead to the unknown conception or assent. **Aim:** الْإِصَابَة فِي الْفِكْر, correctness in thought.^[Mir p.15-16; Notes p.24. The syllabus row lists Mir 4-6, but those scan pages are the preface and the five senses of ʿilm; the material used here is on scan 12-16.]
+### The four teachers
 
-**The name.** It is called مَنْطِق because it affects a person's outer speech and inner speech. The matn says the one who knows it can speak where the ignorant cannot, and perceives things better.^[Notes p.24; Mir p.13.] It is also عِلْمُ الْمِيزَان (the intellect weighs thoughts by it) and عِلْم آلِيّ (it is an instrument for other sciences).^[Notes p.25.]
+Aristotle, who codified it (the first teacher); Abū Naṣr al-Fārābī, who brought the Greek books into Arabic and added to them (second); Ibn Sīnā, who rewrote the subject after Fārābī's books were lost (third); and ʿAllāmah Muḥammad Faḍl Khayrābādī (d. 1278 AH), son of Shaykh Faḍl Imām Khayrābādī (d. 1240 AH), the author of al-Mirqāt, fourth.^[Notes p.25-26. The Notes' wording leaves it unclear whether the fourth teacher or his father wrote al-Mirqāt; the Mir cover gives the author as Faḍl Imām al-Khayrābādī, d. 1240 AH, so the fourth teacher is read as his son.] The matn says Aristotle codified it at the command of Alexander, Fārābī refined it, and Ibn Sīnā set it out in detail.^[Mir p.14.]
+
+### Definition of مَنْطِق
+
+مَنْطِق is عِلْم بِقَوَانِين تَعْصِمُ مُرَاعَاتُهَا الذِّهْنَ عَنِ الْخَطَأِ فِي الْفِكْر: knowledge of rules whose observance protects the mind from error in thought.^[Mir p.15.] **Subject:** الْمَعْلُومَات التَّصَوُّرِيَّة وَالتَّصْدِيقِيَّة, but not absolutely; only as they lead to the unknown conception or assent. **Aim:** الْإِصَابَة فِي الْفِكْر, correctness in thought.^[Mir p.15-16; Notes p.24. The syllabus row lists Mir 4-6, but those scan pages are the preface and the five senses of ʿilm; the material used here is on scan 12-16.]
+
+### The name
+
+It is called مَنْطِق because it affects a person's outer speech and inner speech. The matn says the one who knows it can speak where the ignorant cannot, and perceives things better.^[Notes p.24; Mir p.13.] It is also عِلْمُ الْمِيزَان (the intellect weighs thoughts by it) and عِلْم آلِيّ (it is an instrument for other sciences).^[Notes p.25.]
 
 **Two kinds of mental work.** If the mind builds universal concepts from what the senses give, that is تَعَقُّل. If it works on what revelation gives and draws out views and subsidiary rulings, that is تَفَقُّه.^[Notes p.27.]
 
-**The ruling.** Scholars hold four positions: recommended, permissible, obligatory (individually or collectively), forbidden. Note too that what the scholars forbade was philosophical logic and its false conclusions, not manṭiq itself.^[Notes p.25.]
+### The ruling
+
+Scholars hold four positions: recommended, permissible, obligatory (individually or collectively), forbidden. Note too that what the scholars forbade was philosophical logic and its false conclusions, not manṭiq itself.^[Notes p.25.]
 
 ## Matn
 

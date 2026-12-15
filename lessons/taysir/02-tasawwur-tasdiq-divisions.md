@@ -16,9 +16,15 @@
 ## Explanation
 Each of the two kinds of عِلْم splits again into two: تَصَوُّر is either بَدِيهِيّ or نَظَرِيّ, and تَصْدِيق is either بَدِيهِيّ or نَظَرِيّ.^[Taiseer p.8-9; Tamreen p.9.]
 
+### Self-evident and theoretical تَصَوُّر
+
 **تَصَوُّر بَدِيهِيّ** is knowledge of a thing whose definition is not needed; it is understood without one. Examples are water, fire, heat and cold.^[Taiseer p.8.] Hunger and thirst are further examples, and it needs neither definition nor thought.^[Tashil p.10.] **تَصَوُّر نَظَرِيّ** is knowledge of a thing that is not understood without a definition. Examples are اِسْم (noun), فِعْل (verb), حَرْف (particle), مُعْرَب (declinable), مَبْنِيّ (indeclinable), jinn, angel, ghost and demon.^[Taiseer p.8.] Their definitions: an اِسْم is a word that needs no other word to complete its meaning and is not joined to any tense; a فِعْل needs no other word and is joined to a tense; a حَرْف needs another word to complete its meaning and has no tense. An angel is a luminous body able to take many forms; a jinn is a body of fire able to take many forms.^[Tashil p.10.]
 
+### Self-evident and theoretical تَصْدِيق
+
 **تَصْدِيق بَدِيهِيّ** is an assent that needs no proof: "two is half of four" and "one is a quarter of four".^[Taiseer p.9; Tashil p.11.] **تَصْدِيق نَظَرِيّ** is an assent that needs a proof. Examples are "fairies exist" and "the creator and controller of the world is one holy Being".^[Taiseer p.9.] The proof of the second: if there were two creators and administrators the world would be corrupted; it is not, so the Creator is one.^[Tashil p.11, footnote 4.] The same argument in three steps: if there were several lords the world would be destroyed; the world is not destroyed; therefore its Lord is one.^[Tamreen p.9, footnote 2.] A grammar case: "Zayd is مُعْرَب", proved because his final letter changes with different governing words, and a word whose ending changes is مُعْرَب.^[Tashil p.11.]
+
+### Differences by person, and the four kinds
 
 Two further points. First, بَدِيهِيّ and نَظَرِيّ can differ by person: for someone who knows the religion, the concept of angel, Paradise or Hell is بَدِيهِيّ, while for others it is نَظَرِيّ. Second, نَظَرِيّ matters can become بَدِيهِيّ after long practice (مُزَاوَلَة), as a practitioner finds many matters of his profession self-evident.^[Tamreen p.9, footnote 1.]
 

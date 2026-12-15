@@ -25,13 +25,19 @@
 ## Explanation
 Every قِيَاس has a **form** (صُورَة) and a **matter** (مَادَّة). The form is the shape the قِيَاس takes from arranging its premises (مُقَدِّمَات) and joining the middle term; the four figures belong here. The matter is the meaning and content of the two premises.^[Taiseer p.47; Tashil p.55; Tamreen p.60.] The premises may be certain (يَقِينِيّ), probable (ظَنِّيّ) or of other kinds, and by matter قِيَاس has five kinds, the five arts (صِنَاعَات خَمْس).^[Taiseer p.48; Tashil p.55; Tamreen p.60.]
 
+### The five kinds of مَادَّة
+
 1. **بُرْهَانِيّ** (demonstrative): the premises are certain, either self-evident (بَدِيهِيّ) or theoretical (نَظَرِيّ). Example: Muhammad (peace be upon him) is Allah's messenger; every messenger of Allah must be obeyed; so Muhammad must be obeyed.^[Taiseer p.48; Tashil p.55; Tamreen p.60.]
 2. **جَدَلِيّ** (dialectical): the premises are well known (مَشْهُورَة) or accepted by one party, whether true or false. Example: the Hindus say slaughtering an animal is bad; every bad act must be avoided; so slaughter must be avoided.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
 3. **خِطَابِيّ** (rhetorical): the premises give a strong probability (ظَنّ غَالِب). Example: farming is beneficial; every beneficial thing is worth choosing; so farming is worth choosing.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
 4. **شِعْرِيّ** (poetic): the premises are imaginative, true or false in fact. Example: Zayd is a moon; every moon is bright; so Zayd is bright.^[Taiseer p.50; Tashil p.57; Tamreen p.61.]
 5. **سَفْسَطِيّ** (sophistical): the premises are delusive and false, or false things that resemble true ones. Examples: every existent can be pointed to; whatever can be pointed to is a body; so every existent is a body. Or: this is a horse (a picture of a horse); every horse neighs; so this neighs. In the second, "horse" has two senses: a picture in the minor premise, a real animal in the major.^[Taiseer p.50; Tashil p.58 and footnotes 3-4; Tamreen p.61.]
 
+### Why only بُرْهَان is reliable
+
 Only بُرْهَان is reliable: it alone gives certainty, and only the بُرْهَانِيّ قِيَاس is valid in debate (مُنَاظَرَة).^[Taiseer p.50, footnote 1 (certainty); Tashil p.58, note (debate).]
+
+### The six self-evident premises
 
 **The six self-evident (بَدِيهِيّ) premises.**^[Taiseer p.48-49; Tashil p.55-57; Tamreen p.62.]
 - **أَوَّلِيَّات:** accepted as soon as subject and predicate are understood, with no proof needed. Example: the whole is greater than its part.

@@ -19,18 +19,28 @@
 ## Explanation
 [Taysir 11](../taysir/11-proximate-remote-genus-differentia.md) taught the proximate and remote genus by the مَا هُوَ test and gave the chain from إِنْسَان upward. Al-Mirqāt names every rung of that chain.
 
-**Proximate and remote.** Ask "what are they?" about two realities. If the answer is always the same genus, it is قَرِيب (حَيَوَان for إِنْسَان and فَرَس); if only sometimes, it is بَعِيد (جِسْم نَامِي for إِنْسَان: the answer for إِنْسَان and a tree).^[Notes p.57-58; Mir p.38, ḥāshiyah 4.]
+### Proximate and remote genus
 
-**The ladder of genera.** Genera are arranged upward so that each has one above it.^[Mir p.35, ḥāshiyah 3.]
+Ask "what are they?" about two realities. If the answer is always the same genus, it is قَرِيب (حَيَوَان for إِنْسَان and فَرَس); if only sometimes, it is بَعِيد (جِسْم نَامِي for إِنْسَان: the answer for إِنْسَان and a tree).^[Notes p.57-58; Mir p.38, ḥāshiyah 4.]
+
+### The ladder of genera
+
+Genera are arranged upward so that each has one above it.^[Mir p.35, ḥāshiyah 3.]
 - جِنْس عَالِي: nothing above it: جَوْهَر, also called جِنْس الْأَجْنَاس.^[Mir p.36, matn and ḥāshiyah 1; Notes p.58.]
 - جِنْس مُتَوَسِّط: جِسْم مُطْلَق and جِسْم نَامِي, each with one above and one below.^[Mir p.35, matn; Notes p.60.]
 - جِنْس سَافِل: nothing below it but species: حَيَوَان, under which stands إِنْسَان.^[Mir p.35, matn; Notes p.60.]
 
-**Ten highest genera.** There are ten, called the ten categories: جَوْهَر and nine of عَرَض (quantity, quality, relation, where, having, action, passion, when, position; see the table below). Nothing in the world lies outside them.^[Mir p.36, matn.] The detailed study is philosophy, not logic (the ḥāshiyah: not part of logic), and the logician mentions them so the student has the basic picture.^[Notes p.58; Mir p.36, ḥāshiyah 2.]
+### Ten highest genera
 
-**Two senses of نَوْع.** The real species is the نَوْع of lesson 12: said of individuals agreeing in reality (إِنْسَان). The relational species is a reality that, taken with another reality, is answered "genus" to "what are they?": ask about إِنْسَان and فَرَس, the answer is حَيَوَان, so both are relational species; ask about حَيَوَان and شَجَر, the answer is جِسْم نَامِي, so both are relational species too, yet حَيَوَان is not a real species.^[Notes p.62.] The matn states the relation between the two senses: general and specific in one respect. They meet in إِنْسَان; the real applies without the relational in the نُقْطَة (point); the relational applies without the real in حَيَوَان.^[Mir p.35, matn.]
+There are ten, called the ten categories: جَوْهَر and nine of عَرَض (quantity, quality, relation, where, having, action, passion, when, position; see the table below). Nothing in the world lies outside them.^[Mir p.36, matn.] The detailed study is philosophy, not logic (the ḥāshiyah: not part of logic), and the logician mentions them so the student has the basic picture.^[Notes p.58; Mir p.36, ḥāshiyah 2.]
 
-**The ladder of species.** Species are arranged downward: نَوْع عَالِي (جِسْم مُطْلَق), نَوْع مُتَوَسِّط (جِسْم نَامِي and حَيَوَان) and نَوْع سَافِل (إِنْسَان), which is the "species of species".^[Mir p.37-38, matn; Notes p.62.] The same word can sit on both ladders: حَيَوَان is the lowest genus and an intermediate species.^[Notes p.60-62.]
+### Two senses of نَوْع
+
+The real species is the نَوْع of lesson 12: said of individuals agreeing in reality (إِنْسَان). The relational species is a reality that, taken with another reality, is answered "genus" to "what are they?": ask about إِنْسَان and فَرَس, the answer is حَيَوَان, so both are relational species; ask about حَيَوَان and شَجَر, the answer is جِسْم نَامِي, so both are relational species too, yet حَيَوَان is not a real species.^[Notes p.62.] The matn states the relation between the two senses: general and specific in one respect. They meet in إِنْسَان; the real applies without the relational in the نُقْطَة (point); the relational applies without the real in حَيَوَان.^[Mir p.35, matn.]
+
+### The ladder of species
+
+Species are arranged downward: نَوْع عَالِي (جِسْم مُطْلَق), نَوْع مُتَوَسِّط (جِسْم نَامِي and حَيَوَان) and نَوْع سَافِل (إِنْسَان), which is the "species of species".^[Mir p.37-38, matn; Notes p.62.] The same word can sit on both ladders: حَيَوَان is the lowest genus and an intermediate species.^[Notes p.60-62.]
 
 ## Matn
 

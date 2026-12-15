@@ -21,17 +21,27 @@
 ## Explanation
 [Taysir 16](../taysir/16-qadiyyah-shartiyyah.md) gave the main kinds. Here the matn goes deeper.^[Mir p.58-63.]
 
-**مُتَّصِلَة.** It affirms a relation on the supposition that another holds (affirmative: "إِنْ كَانَ زَيْد إِنْسَانًا كَانَ حَيَوَانًا"), or denies it (negative: "لَيْسَ أَلْبَتَّةَ إِذَا كَانَ زَيْد إِنْسَانًا كَانَ فَرَسًا").^[Mir p.59.] If the judgement rests on a link between antecedent and consequent, it is لُزُومِيَّة; if it holds without a link, it is اتِّفَاقِيَّة ("إِذَا كَانَ الْإِنْسَان نَاطِقًا فَالْحِمَار نَاهِق").^[Mir p.59; Notes p.90.] The matn says the link is one of two things: one of the two is the cause of the other, or both are effects of a third thing, or there is تَضَايُف between them, as between fatherhood and sonhood.^[Mir p.59-60.] Four links are listed, counting the two directions of cause separately.^[Notes p.90, 27.5.]
+### مُتَّصِلَة
 
-**مُنْفَصِلَة.** It judges mutual exclusion (تَنَافِي) between two things in the affirmative, and denies the exclusion in the negative.^[Mir p.60.] The matn gives three kinds by when the exclusion holds. If in truth and falsehood both, it is حَقِيقِيَّة ("this number is either even or odd"). If in truth only, it is مَانِعَة الْجَمْع ("this thing is either a tree or a stone"). If in falsehood only, it is مَانِعَة الْخُلُوّ ("Zayd is in the sea or does not drown").^[Mir p.60.]
+It affirms a relation on the supposition that another holds (affirmative: "إِنْ كَانَ زَيْد إِنْسَانًا كَانَ حَيَوَانًا"), or denies it (negative: "لَيْسَ أَلْبَتَّةَ إِذَا كَانَ زَيْد إِنْسَانًا كَانَ فَرَسًا").^[Mir p.59.] If the judgement rests on a link between antecedent and consequent, it is لُزُومِيَّة; if it holds without a link, it is اتِّفَاقِيَّة ("إِذَا كَانَ الْإِنْسَان نَاطِقًا فَالْحِمَار نَاهِق").^[Mir p.59; Notes p.90.] The matn says the link is one of two things: one of the two is the cause of the other, or both are effects of a third thing, or there is تَضَايُف between them, as between fatherhood and sonhood.^[Mir p.59-60.] Four links are listed, counting the two directions of cause separately.^[Notes p.90, 27.5.]
+
+### مُنْفَصِلَة
+
+It judges mutual exclusion (تَنَافِي) between two things in the affirmative, and denies the exclusion in the negative.^[Mir p.60.] The matn gives three kinds by when the exclusion holds. If in truth and falsehood both, it is حَقِيقِيَّة ("this number is either even or odd"). If in truth only, it is مَانِعَة الْجَمْع ("this thing is either a tree or a stone"). If in falsehood only, it is مَانِعَة الْخُلُوّ ("Zayd is in the sea or does not drown").^[Mir p.60.]
 
 By the source of the exclusion, the disjunctive is عِنَادِيَّة (the two parts exclude each other by their own nature) or اتِّفَاقِيَّة (the exclusion holds only by coincidence, e.g. "this man is either a scholar or a writer").^[Mir p.61; Notes p.91, 27.7.] The ḥāshiyah adds a third division, the unrestricted (مُطْلَقَة), see below.
 
-**تَقَادِير.** The conditional divides like the categorical, with the تَقَادِير standing where the individuals stand. If the judgement is on one supposition and one state it is شَخْصِيَّة ("إِنْ جِئْتَنِي الْيَوْم أُكْرِمْك"). On all suppositions it is كُلِّيَّة, on some جُزْئِيَّة, and if they are not mentioned مُهْمَلَة. The natural proposition cannot be conceived here.^[Mir p.61-62.]
+### Suppositions (تَقَادِير)
 
-**Quantifiers.** Connected universal affirmative: "كُلَّمَا", "مَتَى", "مَهْمَا". Disjunctive universal affirmative: "دَائِمًا". Universal negative in both: "لَيْسَ أَلْبَتَّةَ". Particular affirmative in both: "قَدْ يَكُون". Particular negative in both: "قَدْ لَا يَكُون". The words "لَوْ", "إِنْ", "إِذَا" (connected) and "إِمَّا", "أَوْ" (disjunctive) come in the unquantified form.^[Mir p.62-63.]
+The conditional divides like the categorical, with the تَقَادِير standing where the individuals stand. If the judgement is on one supposition and one state it is شَخْصِيَّة ("إِنْ جِئْتَنِي الْيَوْم أُكْرِمْك"). On all suppositions it is كُلِّيَّة, on some جُزْئِيَّة, and if they are not mentioned مُهْمَلَة. The natural proposition cannot be conceived here.^[Mir p.61-62.]
 
-**The two parts.** As parts they carry no judgement; after analysis a judgement can be taken about them. The two are alike (both categorical, both connected, both disjunctive) or unlike. This gives nine forms of the connected and six of the disjunctive.^[Mir p.63, ḥāshiyah 1; Notes p.93-94, 28.1.]
+### Quantifiers
+
+Connected universal affirmative: "كُلَّمَا", "مَتَى", "مَهْمَا". Disjunctive universal affirmative: "دَائِمًا". Universal negative in both: "لَيْسَ أَلْبَتَّةَ". Particular affirmative in both: "قَدْ يَكُون". Particular negative in both: "قَدْ لَا يَكُون". The words "لَوْ", "إِنْ", "إِذَا" (connected) and "إِمَّا", "أَوْ" (disjunctive) come in the unquantified form.^[Mir p.62-63.]
+
+### The two parts
+
+As parts they carry no judgement; after analysis a judgement can be taken about them. The two are alike (both categorical, both connected, both disjunctive) or unlike. This gives nine forms of the connected and six of the disjunctive.^[Mir p.63, ḥāshiyah 1; Notes p.93-94, 28.1.]
 
 ## Matn
 

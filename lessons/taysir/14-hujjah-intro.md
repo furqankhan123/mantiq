@@ -16,9 +16,13 @@ The first part of the course (lessons 1 to 13) was about تَصَوُّرَات,
 
 A footnote on the heading explains the word: تَصْدِيقَات is the plural of تَصْدِيق, and because the singular is not a rational being, the plural takes the أَلِف-تَاء ending.^[Taiseer p.26, footnote 1 (partly unclear in the digest).]
 
+### What a حُجَّة is
+
 The answer is the حُجَّة. When two or more known assents are arranged so that an unknown matter is learned from them, the known assents are called حُجَّة or دَلِيل.^[Taiseer p.26.] The unknown assent that is learned is called the نَتِيجَة, the conclusion.^[Tashil p.32 (printed p.30).]
 
 Example: we know that man is a living thing, and we know that every living thing has a body. From these two we learn that man has a body.^[Taiseer p.26.] It can also be worded as "every living thing is body-possessing" and "every human is living"; joined together they yield the previously unknown assent "every human is body-possessing". The first two together are the دَلِيل and حُجَّة for the third, which is the نَتِيجَة.^[Tashil p.32, footnote 1.]
+
+### The parallel with lesson 13
 
 The parallel with lesson 13 is exact:
 

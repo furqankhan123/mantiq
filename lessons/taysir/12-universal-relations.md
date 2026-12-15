@@ -16,8 +16,12 @@
 ## Explanation
 Between any universal and any other universal, exactly one of four relations holds.^[Taiseer p.23; Tashil p.28; Tamreen p.33.] The test is always about individuals (أَفْرَاد): which individuals of A are individuals of B, and the reverse.
 
+### تَسَاوِي and تَبَايُن
+
 1. **تَسَاوِي.** Each applies to every individual of the other. إِنْسَان and نَاطِق: every human is rational and every rational being is human. Two such universals are مُتَسَاوِيَان.^[Taiseer p.23; Tashil p.28, footnote 3. Tamreen p.33 gives مُؤْمِن (believer) and جَنَّتِي (one destined for paradise).]
 2. **تَبَايُن.** Neither applies to any individual of the other. إِنْسَان and فَرَس: no horse is a human and no human is a horse. Two such are مُتَبَايِنَان.^[Taiseer p.23; Tashil p.28, footnote 4 (إِنْسَان and حَجَر). Tamreen p.33 gives tomato and potato.]
+### The two kinds of عُمُوم وَخُصُوص
+
 3. **عُمُوم وَخُصُوص مُطْلَق.** One universal applies to every individual of the other, but the other applies only to some individuals of the first. حَيَوَان and إِنْسَان: حَيَوَان applies to every human, but إِنْسَان does not apply to every animal. The one applying to all is عَامّ مُطْلَق (حَيَوَان), the other خَاصّ مُطْلَق (إِنْسَان).^[Taiseer p.23, footnote 2; Tashil p.29, footnotes 1-2. Tamreen p.33 gives rose and flower. Tashil prints the pair's name as "عَامّ خَاصّ مُطْلَق"; the full terms are عَامّ مُطْلَق and خَاصّ مُطْلَق.]
 4. **عُمُوم وَخُصُوص مِنْ وَجْه.** Each applies to some individuals of the other and not to others. حَيَوَان and أَبْيَض (white): حَيَوَان applies to some white things (a white cow) and not others (a white stone); أَبْيَض applies to some animals (a white cow) and not others (a black cow). Each is called عَامّ مِنْ وَجْه and خَاصّ مِنْ وَجْه.^[Taiseer p.23, footnote 3; Tashil p.29, footnotes 3-4. Tamreen p.33 gives paper and money.]
 

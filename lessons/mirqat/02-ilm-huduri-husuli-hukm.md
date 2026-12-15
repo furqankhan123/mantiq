@@ -26,9 +26,15 @@
 
 All agree that knowledge is something opening in the mind; the dispute is over what exactly opens it.^[Notes p.27-28.] The ḥāshiyah stresses this is a real disagreement, not a difference of wording.^[Mir p.6, ḥāshiyah 3.]
 
+### Two kinds of عِلْم
+
 Next, عِلْم is split by how it is obtained. عِلْم حُضُورِيّ is knowledge already present; the eternal (قَدِيم) kind belongs only to Allāh. عِلْم حُصُولِيّ is knowledge that is acquired.^[Notes p.28.] The ḥāshiyah makes a key point: the division into تَصَوُّر and تَصْدِيق, and then into بَدِيهِيّ and نَظَرِيّ, concerns acquired knowledge only. Allāh's knowledge is described neither as self-evident nor as theoretical.^[Mir p.7, ḥāshiyah 1.]
 
+### تَصَوُّر and judgement
+
 On the base lesson's definitions: تَصَوُّر is الْإِدْرَاكُ الْخَالِي عَنِ الْحُكْم, apprehension free of judgement. Judgement (حُكْم) is نِسْبَةُ أَمْرٍ إِلَى أَمْرٍ آخَرَ إِيجَابًا أَوْ سَلْبًا, attributing one thing to another by affirming or denying. The matn adds that you may say "positing" (إِيقَاع) or "detaching" (اِنْتِزَاع), or explain it as the occurrence or non-occurrence of the relation.^[Mir p.7.]
+
+### The two relations
 
 There are two relations. نِسْبَة إِيجَابِيَّة establishes: "Zayd is standing" establishes standing for Zayd. نِسْبَة سَلْبِيَّة negates: "Zayd is not standing" negates standing from him. In summary: knowing Zayd alone is تَصَوُّر. Once standing, or not standing, is attributed to him, it is تَصْدِيق, and the link between Zayd and standing is the حُكْم.^[Notes p.29.]
 

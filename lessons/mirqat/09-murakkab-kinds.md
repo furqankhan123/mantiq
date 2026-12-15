@@ -19,15 +19,19 @@
 ## Explanation
 [Taysir 06](../taysir/06-mufrad-and-murakkab.md) defined the مُرَكَّب as an expression whose parts are intended to signify parts of its meaning. Al-Mirqāt now divides it.
 
-**Complete or incomplete.** A مُرَكَّب تَامّ is one after which silence is correct (زَيْدٌ قَائِمٌ).^[Mir p.28 matn.] It is complete when the listener obtains complete information from it, or it is a demand, as in "Zayd is standing, hit!". A مُرَكَّب نَاقِص is the rest (غُلَام زَيْد).^[Notes p.46-47.]
+### Complete or incomplete
 
-**Two kinds of complete compound.**
+A مُرَكَّب تَامّ is one after which silence is correct (زَيْدٌ قَائِمٌ).^[Mir p.28 matn.] It is complete when the listener obtains complete information from it, or it is a demand, as in "Zayd is standing, hit!". A مُرَكَّب نَاقِص is the rest (غُلَام زَيْد).^[Notes p.46-47.]
+
+### Two kinds of complete compound
+
 1. خَبَر or قَضِيَّة: it is meant to report, it admits truth and falsehood, and its speaker is called truthful or lying (السَّمَاءُ فَوْقَنَا, الْعَالَمُ حَادِث).^[Mir p.28 matn.]
 2. إِنْشَاء: what is not meant as a report and has no reported object at all. Its kinds are أَمْر, نَهْي, تَمَنِّي, تَرَجِّي, اِسْتِفْهَام and نِدَاء.^[Mir p.28 matn and ḥāshiyah 3; Notes p.47.] The ḥāshiyah defines them: أَمْر is set to demand an act from a position of superiority; نَهْي to demand abstention in the same way; تَمَنِّي is a demand for something loved, without requiring that it be possible; تَرَجِّي a demand for something loved and possible; اِسْتِفْهَام signifies a demand for understanding; نِدَاء is set to demand the addressee's turning towards the caller.^[Mir p.28, ḥāshiyah 4. The page image reads "iqbāl" for the vocative, where the digest says "attention".]
 
 The matn raises an objection: لَا إِلَهَ إِلَّا اللَّه is a statement, yet it cannot be false. The answer: the bare wording admits it, though considered with the particular two sides it does not.^[Mir p.28 matn.] The ḥāshiyah makes the point general: truth and falsehood belong to a statement by its concept, so fixing one side by reality or by the speaker's condition does it no harm.^[Mir p.28, ḥāshiyah 1-2.]
 
-**Two kinds of incomplete compound.**
+### Two kinds of incomplete compound
+
 1. مُرَكَّب تَقْيِيدِيّ: the second part restricts the first. "Servant" was general; mentioning "Zayd" tells the listener whose servant. This covers the إِضَافِيّ (غُلَام زَيْد) and the تَوْصِيفِيّ (الرَّجُل الْعَالِم).^[Notes p.47; Mir p.28-29 matn.]
 2. مُرَكَّب غَيْر تَقْيِيدِيّ: the second part is not a condition for the first, as فِي الدَّار.^[Notes p.47.]
 

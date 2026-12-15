@@ -19,7 +19,11 @@
 ## Explanation
 Lessons 1 to 12 dealt with single conceptions (تَصَوُّرَات). This lesson closes that part by asking how an unknown conception is learned. The book's answer: when two or more known conceptions are arranged in order and an unknown conception is learned from them, those known conceptions are called the مُعَرِّف or قَوْل شَارِح.^[Taiseer p.24; Tamreen p.34.] The unknown conception is the مُعَرَّف, and مُعَرِّف and قَوْل شَارِح are also called تَعْرِيف.^[Tashil p.30 (printed p.28), footnote 1.]
 
+### An example of combining conceptions
+
 The book's example: you know حَيَوَان and نَاطِق. Combining them as حَيَوَان نَاطِق gives knowledge of the reality of the unknown إِنْسَان, so حَيَوَان نَاطِق is the مُعَرِّف of إِنْسَان.^[Taiseer p.24; Tashil p.30.]
+
+### The four kinds of مُعَرِّف
 
 The مُعَرِّف has four kinds, according to which universals it is built from (genus, differentia or proprium; lesson 9) and whether the genus is proximate or remote (lesson 11). For إِنْسَان, حَيَوَان is the proximate genus, جِسْم (or جِسْم نَامِي) a remote genus, نَاطِق the proximate differentia and ضَاحِك (able to laugh) the proprium.
 
@@ -29,6 +33,8 @@ The مُعَرِّف has four kinds, according to which universals it is built f
 - **رَسْم نَاقِص** is made of a remote genus and the proprium, or of the proprium alone. Example: جِسْم ضَاحِك, or only ضَاحِك.^[Taiseer p.25; Tashil p.31, footnotes 2-3; Tamreen p.34.]
 
 So a حَدّ uses the differentia and a رَسْم uses the proprium. "Complete" means the genus is the proximate one; "incomplete" means the genus is remote or absent.
+
+### The exercises
 
 The exercises give eleven expressions and ask for the kind of each. In items 10 and 11 (الْكَلِمَة and الْفِعْل), the words الْكَلِمَة, الْفِعْل and لَفْظ stand outside the مُعَرِّف; the words after them are the مُعَرِّف.^[Taiseer p.25, footnote 1.]
 

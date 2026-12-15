@@ -16,7 +16,11 @@
 ## Explanation
 Logicians set the usage (and it is also an idiom) that the word "مَا هُوَ" asks about the حَقِيقَة of a thing. "الْإِنْسَان مَا هُوَ؟" means "what is the reality of man?"^[Taiseer p.20; Tashil p.25; Tamreen p.28.]
 
+### Asking about one thing
+
 **One thing asked.** The answer states the reality specific to that thing (حَقِيقَة مُخْتَصَّة). For إِنْسَان that is حَيَوَان نَاطِق, since it is peculiar to humans and cannot be the reality of anything else.^[Tashil p.25 and footnote 2; Tamreen p.28. Taiseer p.20 as printed gives the answer "حَيَوَان" to "الْإِنْسَان مَا هُوَ؟" (checked on the page image); Tashil, Tamreen and the English text all give حَيَوَان نَاطِق, which is followed here.]
+
+### Asking about two or more things
 
 **Two or more things asked.** The answer is the complete common part (تَمَام مُشْتَرَك), also called the common reality: the shared part such that every shared part of the things asked about falls inside it and none outside it.^[Tashil p.25, footnote 3; Taiseer p.20, footnote 3.] Asked about إِنْسَان, بَقَر and غَنَم (human, cow, goat), the answer is حَيَوَان, not جِسْم. Their shared parts are body, growing, sensitive and voluntarily moving; حَيَوَان includes all of them, whereas جِسْم is a shared part but does not include the others.^[Taiseer p.20 and footnotes 4-5; Tashil p.25, footnote 4.]
 

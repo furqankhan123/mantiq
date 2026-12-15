@@ -17,13 +17,17 @@
 ## Explanation
 [Taysir 18](../taysir/18-aks-mustawi.md) taught عَكْس مُسْتَوِي. Al-Mirqāt adds the reasons, the objections, and a second kind of conversion.
 
-**عَكْس مُسْتَوِي.** It makes the first part of the proposition second and the second part first, keeping truth and quality.^[Mir p.68; Notes p.99.] It is called "straight" because it is a plain path with no crookedness, unlike عَكْس نَقِيض, which is less clear.^[Mir p.68, ḥāshiyah 1.] The "first" and "second" parts are first and second only in the wording: conversion does not make the subject's essence a predicate.^[Mir p.68, ḥāshiyah 2.]
+### عَكْس مُسْتَوِي
+
+It makes the first part of the proposition second and the second part first, keeping truth and quality.^[Mir p.68; Notes p.99.] It is called "straight" because it is a plain path with no crookedness, unlike عَكْس نَقِيض, which is less clear.^[Mir p.68, ḥāshiyah 1.] The "first" and "second" parts are first and second only in the wording: conversion does not make the subject's essence a predicate.^[Mir p.68, ḥāshiyah 2.]
 
 The universal negative converts into itself: "no human is a stone" gives "no stone is a human", proved by reductio. Suppose the converse were not true; then its contradictory "some stone is human" is true. Joined to the original ("no human is a stone") it yields "some stone is not a stone", which denies a thing of itself and is absurd.^[Mir p.68.] The ḥāshiyah names three methods of proof: reductio, which covers all cases; supposition, which works only for affirmatives and compound negatives; and a third that converts the negation of the converse.^[Mir p.68, ḥāshiyah 4.]
 
 The particular negative has no certain converse, because the subject may be more general: "some animal is not human" is true, but "some human is not animal" is not.^[Mir p.69.] The universal affirmative converts to a particular affirmative, not to a universal, because the predicate may be more general: "every human is an animal" gives "some animal is human", not "every animal is human".^[Mir p.69.] The particular affirmative converts to a particular affirmative ("some animal is human" gives "some human is animal").^[Mir p.70.]
 
-**عَكْس نَقِيض.** This is the method of the earlier scholars: take the negation of each part and swap them, keeping truth and quality.^[Mir p.71.] The results differ from simple conversion:
+### عَكْس نَقِيض
+
+This is the method of the earlier scholars: take the negation of each part and swap them, keeping truth and quality.^[Mir p.71.] The results differ from simple conversion:
 - A universal affirmative converts to itself: "every human is an animal" gives "every non-animal is a non-human".^[Mir p.71.]
 - A particular affirmative has no certain converse.^[Mir p.71.]
 - A universal negative converts only to a particular negative: "no human is a horse" gives "some non-horse is not a non-human", not "no non-horse is a non-human".^[Mir p.71.]

@@ -24,15 +24,21 @@ A قَضِيَّة is a compound expression of which the speaker can be called t
 
 There are two kinds: قَضِيَّة حَمْلِيَّة and قَضِيَّة شَرْطِيَّة. The next lesson covers the second.^[Taiseer p.26; Tashil p.32-33.]
 
-**حَمْلِيَّة.** It is formed from two simple terms, and one thing is affirmed of the other (مُوجِبَة: "Zaid is standing") or denied (سَالِبَة: "Zaid is not learned").^[Taiseer p.26; Tashil p.33 (printed p.31).] The first part is the مَوْضُوع, the second the مَحْمُول, and the word that expresses the relation between them is the رَابِطَة. In "Zaid is standing", Zaid is the subject, standing the predicate, and "is" the copula.^[Taiseer p.27; Tashil p.33.] In Arabic the copula is often implied and not written.^[Taiseer p.27, footnote 1.]
+### قَضِيَّة حَمْلِيَّة
 
-**Four kinds by the state of the subject.**^[Taiseer p.27-28; Tashil p.33-34; Tamreen p.39.]
+It is formed from two simple terms, and one thing is affirmed of the other (مُوجِبَة: "Zaid is standing") or denied (سَالِبَة: "Zaid is not learned").^[Taiseer p.26; Tashil p.33 (printed p.31).] The first part is the مَوْضُوع, the second the مَحْمُول, and the word that expresses the relation between them is the رَابِطَة. In "Zaid is standing", Zaid is the subject, standing the predicate, and "is" the copula.^[Taiseer p.27; Tashil p.33.] In Arabic the copula is often implied and not written.^[Taiseer p.27, footnote 1.]
+
+### Four kinds by the state of the subject
+
+^[Taiseer p.27-28; Tashil p.33-34; Tamreen p.39.]
 1. **مَخْصُوصَة / شَخْصِيَّة:** the subject is a specific person or item (a جُزْئِي). "Zaid is standing."
 2. **طَبْعِيَّة:** the subject is a universal and the judgement is on its concept, not on its individuals. "Man is a species." Being a species holds of the concept of man, not of individuals like Zaid, Amr and Bakr.^[Taiseer p.27, footnotes 4-5; Tashil p.33, footnote 5.]
 3. **مَحْصُورَة:** the subject is a universal and the judgement is on its individuals, with the quantity stated: every individual or some. "Every human is living." The word that states the quantity is called سُورَة.^[Taiseer p.27, footnote 6.]
 4. **مُهْمَلَة:** the judgement is on the individuals, but it is not stated whether every individual or some. "Man is living." Its negative form, "man is not a stone", is also مُهْمَلَة.^[Taiseer p.28; Tashil p.34.]
 
-**The four مَحْصُورَات.** Together they are called the four quantified propositions.^[Tashil p.34.]
+### The four مَحْصُورَات
+
+Together they are called the four quantified propositions.^[Tashil p.34.]
 - مُوجِبَة كُلِّيَّة: the predicate is affirmed of every individual of the subject. "Every human is living."
 - مُوجِبَة جُزْئِيَّة: affirmed of some. "Some living beings are human."
 - سَالِبَة كُلِّيَّة: denied of every individual. "No human is a stone."

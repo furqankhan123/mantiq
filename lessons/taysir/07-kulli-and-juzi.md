@@ -11,13 +11,19 @@
 | جُزْئِيَّات / أَفْرَاد | juzʾiyyāt / afrād | particulars / individuals: the things a كُلِّيّ applies to |
 
 ## Explanation
+### مَفْهُوم and كُلِّيّ
+
 When we hear a word, a thought arises in the mind. That is its **مَفْهُوم**.^[Taiseer p.16; Tashil p.20; Tamreen p.22.] Every مَفْهُوم divides into two kinds.
 
 A **كُلِّيّ** is a مَفْهُوم in which sharing is possible: it applies to more than one thing. Example: آدَمِي (man). It applies to Zayd, ʿAmr, Bakr and so on, and it is correct to call each of them آدَمِي. The things a كُلِّيّ applies to are its **جُزْئِيَّات** or **أَفْرَاد**. The أَفْرَاد of آدَمِي are Zayd, ʿAmr and Bakr; the جُزْئِيَّات of حَيَوَان (animal) are human, goat and ox.^[Taiseer p.16; Tashil p.21 and footnote 1; Tamreen p.22.]
 
+### جُزْئِيّ and making a كُلِّيّ specific
+
 A **جُزْئِيّ** is a مَفْهُوم in which sharing is not possible: it applies to one specific thing only. Example: Zayd, the name of one particular person. Another example is "this book".^[Taiseer p.16; Tashil p.20; Tamreen p.22.]
 
 Making a كُلِّيّ specific turns it into a جُزْئِيّ. When a كُلِّيّ is made specific to one thing, by adding "this" or by attaching it to a particular, it becomes جُزْئِيّ at that point.^[Taiseer p.17, footnote 1.] So "goat" is كُلِّيّ, while "my goat" is جُزْئِيّ; "pen" is كُلِّيّ and "my pen" is جُزْئِيّ.^[Taiseer p.17, exercise 7; Tamreen p.27. The books print no answer key; the classification applies the footnote's rule.]
+
+### Existence and the stricter wording
 
 A كُلِّيّ may apply to things that exist or not. "A mountain of gold" is a كُلِّيّ: it could apply to many things, though nothing is actually an instance.^[Taiseer p.16, footnote 3.]
 

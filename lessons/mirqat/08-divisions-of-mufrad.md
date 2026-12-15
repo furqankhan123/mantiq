@@ -24,14 +24,20 @@
 ## Explanation
 [Taysir 06](../taysir/06-mufrad-and-murakkab.md) defined the مُفْرَد as a word no part of which is intended to signify a part of its meaning. Al-Mirqāt now divides it in two ways.
 
-**First division: independence of meaning.** If the meaning of a مُفْرَد is independent, so that understanding it needs nothing added, then it is an اِسْم when none of the three times is joined to it (زَيْد) and a كَلِمَة when one is (ضَرَبَ, "he hit"). If its meaning is not independent, it is an أَدَاة in the logicians' usage and a حَرْف in the grammarians' (مِنْ, إِلَى).^[Mir p.22; Notes p.42.] The logicians' كَلِمَة is narrower than the grammarians' فِعْل: أَضْرِبُ is a فِعْل in grammar but not a كَلِمَة in logic, because the كَلِمَة is a type of مُفْرَد and أَضْرِبُ is a مُرَكَّب, its parts signifying parts of its meaning (the hamzah the speaker, ض ر ب the act).^[Mir p.23 matn; Notes p.42.]
+### First division: independence of meaning
 
-**Second division: unity of meaning.** A مُفْرَد has either one meaning (مُتَّحِدُ الْمَعْنَى) or many (مُتَكَثِّرُ الْمَعْنَى).^[Mir p.23 matn.]
+If the meaning of a مُفْرَد is independent, so that understanding it needs nothing added, then it is an اِسْم when none of the three times is joined to it (زَيْد) and a كَلِمَة when one is (ضَرَبَ, "he hit"). If its meaning is not independent, it is an أَدَاة in the logicians' usage and a حَرْف in the grammarians' (مِنْ, إِلَى).^[Mir p.22; Notes p.42.] The logicians' كَلِمَة is narrower than the grammarians' فِعْل: أَضْرِبُ is a فِعْل in grammar but not a كَلِمَة in logic, because the كَلِمَة is a type of مُفْرَد and أَضْرِبُ is a مُرَكَّب, its parts signifying parts of its meaning (the hamzah the speaker, ض ر ب the act).^[Mir p.23 matn; Notes p.42.]
+
+### Second division: unity of meaning
+
+A مُفْرَد has either one meaning (مُتَّحِدُ الْمَعْنَى) or many (مُتَكَثِّرُ الْمَعْنَى).^[Mir p.23 matn.]
 
 One meaning has three kinds.
 1. عَلَم: the meaning is specific, as in زَيْد or بَغْدَاد.^[Mir p.24 matn; Notes p.43.]
 2. مُتَوَاطِئ: the meaning is non-specific and applies equally to all its members, as إِنْسَان to زَيْد, عَمْرو and بَكْر.^[Mir p.24 matn.]
 3. مُشَكِّك: the meaning is non-specific but applies to its members unequally, by priority, primacy, intensity or increase, as البَيَاض to snow and ivory.^[Mir p.24 matn; Notes p.43 has "white" and "black", snow being whiter than an elephant's tooth.] Looking at the shared meaning, the mind takes it for a مُتَوَاطِئ; looking at the difference, for a مُشْتَرَك. So it is in doubt, hence the name.^[Mir p.25, ḥāshiyah 3; Notes p.43-44.]
+
+### Several meanings, and comparing words
 
 Several meanings has four kinds.
 1. مُشْتَرَك: set separately for each meaning, as عَيْن (gold, the eye, the knee).^[Mir p.25 matn; Notes p.44.]

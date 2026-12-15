@@ -18,13 +18,21 @@
 ## Explanation
 Taysir has no lesson on this topic, so we recap from lessons 17 and 18. A categorical has a subject, a predicate and a relation that is affirmed or denied, and lesson 18 showed that the relation is judged as outside, mental or real. The matn now adds that every such relation holds in some way: it is necessary, impossible or possible.^[Mir p.52, ḥāshiyah 4; Notes p.81-82.] A proposition that states its modality is called مُوَجَّهَة, or رُبَاعِيَّة because the modality is a fourth part.^[Mir p.52-53, ḥāshiyah 1.] The word that states the modality is the جِهَة; a proposition with none is مُطْلَقَة الْجِهَة.^[Notes p.81.]
 
+### Matter and modality
+
 The matter and the modality can be told apart. The matter is the modality actually fixed in reality; the modality is the phrase that expresses it in speech. If the phrase matches the matter, the proposition is true; otherwise it is false. The ancients held that the matter is the modality only of the affirmative relation, a point left to the longer works.^[Mir p.52, ḥāshiyah 4, continued at Mir p.53, ḥāshiyah 1.]
+
+### The fifteen kinds
 
 The matn counts fifteen: eight simple and seven compound.^[Mir p.53.] A simple one judges only affirmation or only negation; a compound is made of both, and is named affirmative or negative by its first part.^[Mir p.53, ḥāshiyah 4; Mir p.56.]
 
-**The eight simple ones** differ in how long the judgement holds. Two hold as long as the subject's essence exists: the absolute necessary (ضَرُورِيَّة مُطْلَقَة) and the absolute permanent (دَائِمَة مُطْلَقَة).^[Mir p.53.] Two hold as long as the subject is described by its title-attribute: the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence).^[Mir p.54.] Two are tied to time: the time-bound absolute (وَقْتِيَّة مُطْلَقَة) at a specific time, and the scattered absolute (مُنْتَشِرَة مُطْلَقَة) at an unspecified time.^[Mir p.54-55.] The last two are the general absolute (مُطْلَقَة عَامَّة), the actual occurrence of the relation at one of the three times, and the general possible (مُمْكِنَة عَامَّة), which denies the necessity of the opposite side.^[Mir p.55.]
+### The eight simple ones
 
-**The seven compound ones.** Five of them are a simple one restricted by "لَا دَائِمًا" (not permanent in respect of the essence): the special conditioned, the special customary, the existential non-permanent, the time-bound and the scattered. The existential non-necessary is the general absolute restricted by "لَا بِالضَّرُورَة". The last, مُمْكِنَة خَاصَّة, lifts necessity from both existence and non-existence.^[Mir p.55-58.] "لَا دَائِمًا" is a sign of a general absolute, and "لَا بِالضَّرُورَة" a sign of a general possible.^[Mir p.58.]
+The eight simple ones differ in how long the judgement holds. Two hold as long as the subject's essence exists: the absolute necessary (ضَرُورِيَّة مُطْلَقَة) and the absolute permanent (دَائِمَة مُطْلَقَة).^[Mir p.53.] Two hold as long as the subject is described by its title-attribute: the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence).^[Mir p.54.] Two are tied to time: the time-bound absolute (وَقْتِيَّة مُطْلَقَة) at a specific time, and the scattered absolute (مُنْتَشِرَة مُطْلَقَة) at an unspecified time.^[Mir p.54-55.] The last two are the general absolute (مُطْلَقَة عَامَّة), the actual occurrence of the relation at one of the three times, and the general possible (مُمْكِنَة عَامَّة), which denies the necessity of the opposite side.^[Mir p.55.]
+
+### The seven compound ones
+
+Five of them are a simple one restricted by "لَا دَائِمًا" (not permanent in respect of the essence): the special conditioned, the special customary, the existential non-permanent, the time-bound and the scattered. The existential non-necessary is the general absolute restricted by "لَا بِالضَّرُورَة". The last, مُمْكِنَة خَاصَّة, lifts necessity from both existence and non-existence.^[Mir p.55-58.] "لَا دَائِمًا" is a sign of a general absolute, and "لَا بِالضَّرُورَة" a sign of a general possible.^[Mir p.58.]
 
 ## Diagram
 **The eight simple ones**
