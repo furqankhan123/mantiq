@@ -5,7 +5,8 @@
    "book": "mirqat",
    "title": "01. History, the book, and the introduction of مَنْطِق",
    "lesson": "lessons/mirqat/01-history-intro-teachers.md",
-   "quiz": "quizzes/mirqat/01-history-intro-teachers.json"
+   "quiz": "quizzes/mirqat/01-history-intro-teachers.json",
+   "reader": "readers/mirqat/01-history-intro-teachers.json"
   },
   {
    "id": "mirqat-02-ilm-huduri-husuli-hukm",

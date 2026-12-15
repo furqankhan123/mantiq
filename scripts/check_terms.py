@@ -19,5 +19,17 @@ for f in files:
             for m in rx.finditer(line):
                 hits += 1
                 print(f"{f.relative_to(root)}:{n}: '{m.group(0)}' ({ar})")
+# Reader JSON: English `translation` and `gloss` fields (skipped when explicit files are given)
+def reader_texts(d):
+    for sc in d.get("sections", []):
+        yield "translation", sc.get("translation", "")
+        for w in sc.get("words", []): yield "gloss", w.get("gloss", "")
+if len(sys.argv) < 2:
+    for f in sorted((root / "readers").glob("*/[0-9]*.json")):
+        for field, text in reader_texts(json.loads(f.read_text(encoding="utf-8"))):
+            for ar, rx in bans:
+                for m in rx.finditer(allow.sub("", text)):
+                    hits += 1
+                    print(f"{f.relative_to(root)}: {field}: '{m.group(0)}' ({ar})")
 print(hits, "hits", file=sys.stderr)
 sys.exit(1 if hits else 0)

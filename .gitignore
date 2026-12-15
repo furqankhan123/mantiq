@@ -4,3 +4,4 @@ sources/pages/
 desktop.ini
 __pycache__/
 .playwright-mcp/
+sources/readers-out/
