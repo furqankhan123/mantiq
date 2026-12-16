@@ -42,7 +42,9 @@ A demonstration is a syllogism of certain premises, whether self-evident or theo
 
 Primary truths: the mind affirms them on merely attending to and conceiving them, such as "the whole is greater than the part". Innate truths need an intermediary never absent from the mind, such as "four is even". Intuitive truths come by intuition, the appearance of the principles all at once.^[Mir p.88, matn.] Observed truths are judged through observation: by the five outer senses (sight, hearing, smell, taste, touch) or the five inner senses (common sense, imagination, the estimative faculty, memory, the composing faculty).^[Mir p.91, matn and ḥāshiyah 1-6; Mir p.92, matn.] Experiential truths come from repeated observation without exception. Widely transmitted truths rest on the report of a group who cannot agree on a lie.^[Mir p.92, matn.]
 
-**Intuition and thought.** Thought needs two movements of the soul: from the aim to the stored meanings, then back, arranging them in order until the aim is reached. In intuition the mind passes from the aim to the principles at once and from them to the aim at once.^[Mir p.89, matn; Mir p.90, matn.] People differ in intuition, so what is theoretical for one person may be self-evident for another.^[Mir p.90, matn and ḥāshiyah 1.]
+#### Intuition and thought
+
+Thought needs two movements of the soul: from the aim to the stored meanings, then back, arranging them in order until the aim is reached. In intuition the mind passes from the aim to the principles at once and from them to the aim at once.^[Mir p.89, matn; Mir p.90, matn.] People differ in intuition, so what is theoretical for one person may be self-evident for another.^[Mir p.90, matn and ḥāshiyah 1.]
 
 ### From the cause and from the effect
 
@@ -52,7 +54,9 @@ In the demonstration from the cause (لِمِّيّ) the middle term is the caus
 
 The dialectical syllogism has renowned premises or premises conceded by the opponent, true or false; its aim is to oblige the opponent or to preserve an opinion.^[Mir p.94, matn; Mir p.95, matn.] The rhetorical syllogism yields conjecture; its premises are accepted ones taken from those held in good esteem, and premises taken from the prophets are not rhetorical but certain.^[Mir p.95, matn.] The poetic syllogism is composed of imaginative premises that move the soul by contraction or expansion; metre is not a condition for the logicians.^[Mir p.96, matn; Mir p.98, matn.] The sophistical syllogism is composed of false premises of the estimative faculty, and its practitioner is a sophist if he confronts a sage, otherwise an eristic.^[Mir p.98, matn; Mir p.99, matn and ḥāshiyah 6.]
 
-**Compounds.** If one premise is not demonstrative, the syllogism is not demonstrative; a compound of stronger and weaker takes the rank of the weaker.^[Mir p.111, matn and ḥāshiyah 1.]
+#### Compounds
+
+If one premise is not demonstrative, the syllogism is not demonstrative; a compound of stronger and weaker takes the rank of the weaker.^[Mir p.111, matn and ḥāshiyah 1.]
 
 ## Diagram
 ```mermaid

@@ -23,15 +23,21 @@
 
 If the middle term is the predicate of the minor premise and the subject of the major, it is the first figure ("the world is changing; every changing thing is originated", so "the world is originated"). If it is a predicate in both, it is the second ("every human is an animal; no stone is an animal", so "no human is a stone"). If it is a subject in both, it is the third. If it is the subject of the minor and the predicate of the major, it is the fourth, the reverse of the first.^[Mir p.74, matn and ḥāshiyah 2; Mir p.75, matn.]
 
-**Why this order.** The first figure comes first because its production is self-evident and the mind reaches the conclusion by natural priority, following the order from minor to middle to major. The second shares with it the nobler premise, the minor; the third shares the more specific premise, the major; the fourth shares nothing with it, so it comes last.^[Mir p.74, ḥāshiyah 3; Mir p.75, matn and ḥāshiyah 1.]
+#### Why this order
+
+The first figure comes first because its production is self-evident and the mind reaches the conclusion by natural priority, following the order from minor to middle to major. The second shares with it the nobler premise, the minor; the third shares the more specific premise, the major; the fourth shares nothing with it, so it comes last.^[Mir p.74, ḥāshiyah 3; Mir p.75, matn and ḥāshiyah 1.]
 
 ### Which pairings produce
 
 Each premise can take four forms, so each figure admits sixteen pairings, and the conditions remove those that give no conclusion.^[Mir p.75, matn; Notes p.105.]
 
-**First figure.** It has two conditions: an affirmative minor and a universal major. If either is missing, no conclusion follows. The affirmative-minor condition removes eight pairings, the universal-major condition removes four more, and four productive moods remain.^[Mir p.75, matn and ḥāshiyah 5; Notes p.105.] It is the only figure that yields all four kinds of conclusion, including the universal affirmative. The later scholars add a condition of modality: the minor must be actual, not merely possible.^[Mir p.77, matn and ḥāshiyah 1.]
+#### First figure
 
-**Second figure.** For this figure to produce, the two premises must differ in quality (if the minor is affirmative the major is negative, and the reverse) and the major must be universal. Its conclusion is always negative. Eight pairings fall by the first condition, four more by the second, and four remain.^[Mir p.77, matn; Mir p.78, matn and ḥāshiyah 1; Notes p.107.]
+It has two conditions: an affirmative minor and a universal major. If either is missing, no conclusion follows. The affirmative-minor condition removes eight pairings, the universal-major condition removes four more, and four productive moods remain.^[Mir p.75, matn and ḥāshiyah 5; Notes p.105.] It is the only figure that yields all four kinds of conclusion, including the universal affirmative. The later scholars add a condition of modality: the minor must be actual, not merely possible.^[Mir p.77, matn and ḥāshiyah 1.]
+
+#### Second figure
+
+For this figure to produce, the two premises must differ in quality (if the minor is affirmative the major is negative, and the reverse) and the major must be universal. Its conclusion is always negative. Eight pairings fall by the first condition, four more by the second, and four remain.^[Mir p.77, matn; Mir p.78, matn and ḥāshiyah 1; Notes p.107.]
 
 ### How the moods are proved
 

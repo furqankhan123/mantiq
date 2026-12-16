@@ -17,9 +17,13 @@
 ## Explanation
 ### دَلَالَة and وَضْع
 
-**دَلَالَة**: a thing being such, by its own nature, by nature's arrangement, or by someone's setting, that knowing it yields knowledge of another thing.^[Taiseer p.11.] In Arabic: كَوْنُ الشَّيْءِ بِحَالَةٍ يَلْزَمُ مِنَ الْعِلْمِ بِهِ الْعِلْمُ بِشَيْءٍ آخَرَ.^[Tashil p.13.] The first thing is the **دَالّ**, the second the **مَدْلُول**. Seeing smoke, we know fire: smoke is the دَالّ, fire the مَدْلُول, and the link is دَلَالَة.^[Taiseer p.11; Tashil p.14; Tamreen p.17.]
+#### دَلَالَة
 
-**وَضْع**: setting one thing for another so that knowledge of the first yields knowledge of the second. The first is the مَوْضُوع, the second the مَوْضُوع لَهُ.^[Taiseer p.11; Tashil p.14.] For example, the word "chāqū" (knife) was set for the whole made of handle and blade; hearing the word, that object comes to mind and nothing else.^[Taiseer p.11.] Another example is the word "pen" (قَلَم), set for the writing instrument.^[Tamreen p.17.] The first is "uttered or perceived" (أُطْلِقَ أَوْ أُحِسَّ): uttered gives verbal وَضْع, perceived (such as the word written on a board and read) gives non-verbal وَضْع.^[Tashil p.14, fā'idah.] Also, دَلَالَة is wider (عَامّ) than وَضْع (خَاصّ): smoke signifies fire by nature, with no وَضْع.^[Tashil p.13.]
+دَلَالَة: a thing being such, by its own nature, by nature's arrangement, or by someone's setting, that knowing it yields knowledge of another thing.^[Taiseer p.11.] In Arabic: كَوْنُ الشَّيْءِ بِحَالَةٍ يَلْزَمُ مِنَ الْعِلْمِ بِهِ الْعِلْمُ بِشَيْءٍ آخَرَ.^[Tashil p.13.] The first thing is the **دَالّ**, the second the **مَدْلُول**. Seeing smoke, we know fire: smoke is the دَالّ, fire the مَدْلُول, and the link is دَلَالَة.^[Taiseer p.11; Tashil p.14; Tamreen p.17.]
+
+#### وَضْع
+
+وَضْع: setting one thing for another so that knowledge of the first yields knowledge of the second. The first is the مَوْضُوع, the second the مَوْضُوع لَهُ.^[Taiseer p.11; Tashil p.14.] For example, the word "chāqū" (knife) was set for the whole made of handle and blade; hearing the word, that object comes to mind and nothing else.^[Taiseer p.11.] Another example is the word "pen" (قَلَم), set for the writing instrument.^[Tamreen p.17.] The first is "uttered or perceived" (أُطْلِقَ أَوْ أُحِسَّ): uttered gives verbal وَضْع, perceived (such as the word written on a board and read) gives non-verbal وَضْع.^[Tashil p.14, fā'idah.] Also, دَلَالَة is wider (عَامّ) than وَضْع (خَاصّ): smoke signifies fire by nature, with no وَضْع.^[Tashil p.13.]
 
 ### The six kinds of دَلَالَة
 
@@ -27,12 +31,14 @@
 
 Each splits by the cause of the signification, giving six kinds in all, which are to be memorised.^[Taiseer p.13.]
 
-Verbal:
+#### Verbal (لَفْظِيَّة)
+
 1. وَضْعِيَّة: the signification is due to وَضْع. The word "Zayd" for Zayd's person; without the setting there would be no signification.^[Taiseer p.12.]
 2. طَبْعِيَّة: due to the demand of nature. The sound "ah ah" signifies pain or grief.^[Taiseer p.12; Tamreen p.18.]
 3. عَقْلِيَّة: due to the demand of reason. Whoever hears such a word from us concludes by reason that we are in pain, as an effect of the sound; another case is a word heard from behind a wall signifying that a speaker exists.^[Taiseer p.12-13, footnote; Tamreen p.18. Tashil p.16 (scan) gives the meaningless word "diz" heard from behind a wall, with the footnote unclear in the scan; this lesson follows Taiseer.]
 
-Non-verbal:
+#### Non-verbal (غَيْر لَفْظِيَّة)
+
 4. وَضْعِيَّة: written letters signifying the words they stand for; the English text gives a red traffic sign stopping traffic.^[Taiseer p.13; English text, Lesson 4.]
 5. طَبْعِيَّة: a horse's neighing signifying its demand for grass or grain; the English text gives flowing tears signifying sadness.^[Taiseer p.13; English text, Lesson 4.]
 6. عَقْلِيَّة: smoke signifying fire.^[Taiseer p.13.]

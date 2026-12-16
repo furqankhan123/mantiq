@@ -11,7 +11,7 @@ The Key terms table gives Arabic script, transliteration, and meaning (translite
 **Objective:** one sentence.
 ## Key terms
 | Arabic | Transliteration | Meaning |
-## Explanation   (300-600 words; 2-5 `### ` subheadings, one per concept, a short recap may sit above the first)
+## Explanation   (300-600 words; 2-5 `### ` subheadings, one per concept; `#### ` for parallel sub-parts of a concept (kinds, members of a division), never bold lead-ins, a short recap may sit above the first)
 ## Worked examples
 ## Common confusions
 ## Check yourself   (2 blocks, each `:::question` + question, blank line, answer + `:::`; the page hides the answer behind "Show answer")

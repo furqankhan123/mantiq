@@ -7,6 +7,9 @@ td .ar,th .ar{font-size:1.45em}
 .lesson h3{font-size:1.1rem;font-weight:600;margin:22px 0 6px;padding-left:10px;border-left:3px solid rgba(98,0,238,.45)}
 .v-theme--dark .lesson h3{border-left-color:rgba(187,134,252,.55)}
 .lesson h2+h3{margin-top:10px}
+.lesson h4{font-size:1rem;font-weight:600;margin:16px 0 4px;color:rgba(0,0,0,.72)}
+.v-theme--dark .lesson h4{color:rgba(255,255,255,.78)}
+.lesson h3+h4{margin-top:8px}
 .lesson p,.lesson li{line-height:1.75;margin-bottom:8px}.lesson ul,.lesson ol{padding-left:24px}
 .lesson table{border-collapse:collapse;width:100%;margin:12px 0}
 .lesson td,.lesson th{border:1px solid rgba(128,128,128,.35);padding:6px 10px;text-align:left}

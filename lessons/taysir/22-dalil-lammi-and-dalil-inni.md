@@ -20,9 +20,13 @@ The question this lesson asks is a further one. Is the middle term only the reas
 
 ### دَلِيل لِمِّيّ and دَلِيل إِنِّيّ
 
+#### دَلِيل لِمِّيّ
+
 The middle term is the cause of our knowledge of the conclusion and also the real cause of the major term holding of the minor term. Example: the earth is sunlit; every sunlit thing is bright; so the earth is bright. Sunlight makes the earth bright, so the middle term "sunlit" names the real cause.^[Taiseer p.46; Tashil p.54 and footnote 3.]
 
-**دَلِيل إِنِّيّ.** The middle term is the cause of our knowledge only, and not the cause in reality. Example: the earth is bright; every bright thing is sunlit; so the earth is sunlit. We know the earth is sunlit from its brightness, but brightness is not the cause of the sunlight. The reverse holds: sunlight causes brightness.^[Taiseer p.47 and footnote 1; Tashil p.54 and footnote 4.]
+#### دَلِيل إِنِّيّ
+
+The middle term is the cause of our knowledge only, and not the cause in reality. Example: the earth is bright; every bright thing is sunlit; so the earth is sunlit. We know the earth is sunlit from its brightness, but brightness is not the cause of the sunlight. The reverse holds: sunlight causes brightness.^[Taiseer p.47 and footnote 1; Tashil p.54 and footnote 4.]
 
 ### Cause and effect
 

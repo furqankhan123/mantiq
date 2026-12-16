@@ -26,16 +26,16 @@ The matter and the modality can be told apart. The matter is the modality actual
 
 The matn counts fifteen: eight simple and seven compound.^[Mir p.53.] A simple one judges only affirmation or only negation; a compound is made of both, and is named affirmative or negative by its first part.^[Mir p.53, ḥāshiyah 4; Mir p.56.]
 
-### The eight simple ones
+#### The eight simple ones
 
 The eight simple ones differ in how long the judgement holds. Two hold as long as the subject's essence exists: the absolute necessary (ضَرُورِيَّة مُطْلَقَة) and the absolute permanent (دَائِمَة مُطْلَقَة).^[Mir p.53.] Two hold as long as the subject is described by its title-attribute: the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence).^[Mir p.54.] Two are tied to time: the time-bound absolute (وَقْتِيَّة مُطْلَقَة) at a specific time, and the scattered absolute (مُنْتَشِرَة مُطْلَقَة) at an unspecified time.^[Mir p.54-55.] The last two are the general absolute (مُطْلَقَة عَامَّة), the actual occurrence of the relation at one of the three times, and the general possible (مُمْكِنَة عَامَّة), which denies the necessity of the opposite side.^[Mir p.55.]
 
-### The seven compound ones
+#### The seven compound ones
 
 Five of them are a simple one restricted by "لَا دَائِمًا" (not permanent in respect of the essence): the special conditioned, the special customary, the existential non-permanent, the time-bound and the scattered. The existential non-necessary is the general absolute restricted by "لَا بِالضَّرُورَة". The last, مُمْكِنَة خَاصَّة, lifts necessity from both existence and non-existence.^[Mir p.55-58.] "لَا دَائِمًا" is a sign of a general absolute, and "لَا بِالضَّرُورَة" a sign of a general possible.^[Mir p.58.]
 
 ## Diagram
-**The eight simple ones**
+### The eight simple ones
 
 | # | Name | Judges | Mir example |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Five of them are a simple one restricted by "لَا دَائِمًا" (not perma
 
 ^[Examples: Mir p.53-55.]
 
-**The seven compound ones**
+### The seven compound ones
 
 | # | Name | Built from |
 |---|---|---|

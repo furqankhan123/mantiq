@@ -19,15 +19,25 @@
 
 ### The five definitions
 
-**جِنْس.** "A universal said of many differing in reality in answer to *what is it?*", like حَيَوَان, said of إِنْسَان, فَرَس and غَنَم: asked "what are man and horse?", the answer is حَيَوَان.^[Mir p.34 matn.] Restated from the inside, it is a part of the reality of its members.^[Notes p.55.]
+#### جِنْس
 
-**نَوْع.** "A universal said of many agreeing in reality in answer to *what is it?*": إِنْسَان is the very reality of زَيْد, عَمْرو and بَكْر.^[Mir p.34 matn and ḥāshiyah 3.] Put differently, it is equal to the reality of its members.^[Notes p.55.]
+"A universal said of many differing in reality in answer to *what is it?*", like حَيَوَان, said of إِنْسَان, فَرَس and غَنَم: asked "what are man and horse?", the answer is حَيَوَان.^[Mir p.34 matn.] Restated from the inside, it is a part of the reality of its members.^[Notes p.55.]
 
-**فَصْل.** "A universal said of a thing in answer to *what is it in its essence?*": if man is asked about in his essence, the answer is نَاطِق.^[Mir p.38 matn.] In terms of the reality, it is a part of the reality that distinguishes one species from the rest: نَاطِق distinguishes إِنْسَان from فَرَس, and صَاهِل distinguishes فَرَس from إِنْسَان.^[Notes p.56.]
+#### نَوْع
 
-**خَاصَّة.** "A universal outside the reality of its individuals, said only of individuals under one reality": ضَاحِك and كَاتِب for إِنْسَان.^[Mir p.40 matn.] A complete one is found in all its individuals (كَاتِب بِالْقُوَّة, able to write); an incomplete one is not (كَاتِب بِالْفِعْل, actually writing).^[Notes p.56; Mir p.40, ḥāshiyah 2.]
+"A universal said of many agreeing in reality in answer to *what is it?*": إِنْسَان is the very reality of زَيْد, عَمْرو and بَكْر.^[Mir p.34 matn and ḥāshiyah 3.] Put differently, it is equal to the reality of its members.^[Notes p.55.]
 
-**عَرَض عَامّ.** "An outside universal said of individuals of one reality and of others": مَاشِي, said of individuals of إِنْسَان and فَرَس.^[Mir p.40 matn.]
+#### فَصْل
+
+"A universal said of a thing in answer to *what is it in its essence?*": if man is asked about in his essence, the answer is نَاطِق.^[Mir p.38 matn.] In terms of the reality, it is a part of the reality that distinguishes one species from the rest: نَاطِق distinguishes إِنْسَان from فَرَس, and صَاهِل distinguishes فَرَس from إِنْسَان.^[Notes p.56.]
+
+#### خَاصَّة
+
+"A universal outside the reality of its individuals, said only of individuals under one reality": ضَاحِك and كَاتِب for إِنْسَان.^[Mir p.40 matn.] A complete one is found in all its individuals (كَاتِب بِالْقُوَّة, able to write); an incomplete one is not (كَاتِب بِالْفِعْل, actually writing).^[Notes p.56; Mir p.40, ḥāshiyah 2.]
+
+#### عَرَض عَامّ
+
+"An outside universal said of individuals of one reality and of others": مَاشِي, said of individuals of إِنْسَان and فَرَس.^[Mir p.40 matn.]
 
 ### Why exactly five?
 

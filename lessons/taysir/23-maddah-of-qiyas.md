@@ -39,7 +39,8 @@ Only بُرْهَان is reliable: it alone gives certainty, and only the بُر
 
 ### The six self-evident premises
 
-**The six self-evident (بَدِيهِيّ) premises.**^[Taiseer p.48-49; Tashil p.55-57; Tamreen p.62.]
+There are six kinds of self-evident (بَدِيهِيّ) premise:^[Taiseer p.48-49; Tashil p.55-57; Tamreen p.62.]
+
 - **أَوَّلِيَّات:** accepted as soon as subject and predicate are understood, with no proof needed. Example: the whole is greater than its part.
 - **فِطْرِيَّات:** the proof is never absent from the mind once the proposition is conceived. Example: four is even, because it divides into two equal halves; three is odd.
 - **حَدْسِيَّات:** the mind moves to the proof in one instant, without joining premises. Example: a learned mufti is asked how many buckets must be drawn from a well in which a rat has fallen, and replies at once that three must be drawn.^[Taiseer p.49.]

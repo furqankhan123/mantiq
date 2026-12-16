@@ -32,9 +32,13 @@ With the conversions finished, the book turns to the proof, which is the highest
 
 A syllogism is "composed of propositions from which another statement follows once those propositions are granted". "Propositions" means two or more, so one proposition entailing its converse is not a syllogism. "Follows" means essential entailment, which excludes the syllogism of equals (A equals B, B equals C, so A equals C), where the conclusion comes through an outside rule that the equal of an equal is equal. "Once granted" means the premises need not be true in themselves.^[Mir p.73, ḥāshiyah 2-4.] Their example is "man is a stone; every stone is lifeless", which yields "man is lifeless".^[Mir p.73, ḥāshiyah 4.]
 
-**Two kinds.** If the conclusion or its contradictory is stated in it, it is exceptive, as in "if Zayd is human he is an animal, but he is human", so "he is an animal". If neither is stated, it is conjunctive, as in "Zayd is human and every human is an animal", so "Zayd is an animal".^[Mir p.73.] The conjunctive syllogism is either categorical or conditional, and a conditional one is not composed of two categorical propositions.^[Mir p.73, ḥāshiyah 6; Notes p.103.] The categorical one has three terms: the subject and predicate of the aim, and the term repeated between the premises.^[Mir p.73, ḥāshiyah 5.]
+#### Two kinds
 
-**Parts.** The subject of the conclusion is called the minor term because it usually has fewer members; its predicate is the major term because it usually has more. The premise holding the minor term is the minor premise, and the one holding the major term is the major premise. The repeated part is the middle term.^[Mir p.74, matn.] Dropping the middle term from the two premises leaves the conclusion.^[Notes p.101.]
+If the conclusion or its contradictory is stated in it, it is exceptive, as in "if Zayd is human he is an animal, but he is human", so "he is an animal". If neither is stated, it is conjunctive, as in "Zayd is human and every human is an animal", so "Zayd is an animal".^[Mir p.73.] The conjunctive syllogism is either categorical or conditional, and a conditional one is not composed of two categorical propositions.^[Mir p.73, ḥāshiyah 6; Notes p.103.] The categorical one has three terms: the subject and predicate of the aim, and the term repeated between the premises.^[Mir p.73, ḥāshiyah 5.]
+
+#### Parts
+
+The subject of the conclusion is called the minor term because it usually has fewer members; its predicate is the major term because it usually has more. The premise holding the minor term is the minor premise, and the one holding the major term is the major premise. The repeated part is the middle term.^[Mir p.74, matn.] Dropping the middle term from the two premises leaves the conclusion.^[Notes p.101.]
 
 ### Induction
 
