@@ -15,21 +15,21 @@
 | جُزْئِيّ إِضَافِيّ | juzʾī iḍāfī | relational particular: whatever is more specific and falls under something more general |
 
 ## Explanation
-[Taysir 12](../taysir/12-universal-relations.md) taught the four relations through individuals. Al-Mirqāt states them with the matn's own pairs. It first lists the standard realities used in the examples: جَوْهَر (substance), جِسْم (body: what accepts height, breadth and depth), جِسْم نَامِي (any body that grows), حَيَوَان (a growing body that senses and moves by choice), إِنْسَان = حَيَوَان نَاطِق, فَرَس = حَيَوَان صَاهِل, أَسَد = حَيَوَان مُفْتَرِس, حِمَار = حَيَوَان نَاهِق, غَنَم and بَقَر.^[Notes p.53-54.]
+[Taysir 12](../taysir/12-universal-relations.md) taught the four relations through individuals. Here they are stated with new pairs, starting from the standard realities used in the examples: جَوْهَر (substance), جِسْم (body: what accepts height, breadth and depth), جِسْم نَامِي (any body that grows), حَيَوَان (a growing body that senses and moves by choice), إِنْسَان = حَيَوَان نَاطِق, فَرَس = حَيَوَان صَاهِل, أَسَد = حَيَوَان مُفْتَرِس, حِمَار = حَيَوَان نَاهِق, غَنَم and بَقَر.^[Notes p.53-54.]
 
 ### The four relations
 
-The four relations, with the matn's tests: take two universals; then either each applies to whatever the other applies to, or one applies to all that the other does and not conversely, or neither applies to anything the other applies to, or some of each applies to some of the other.^[Mir p.32-33 matn; Notes p.54-55.]
+The four relations, with their tests: take two universals; then either each applies to whatever the other applies to, or one applies to all that the other does and not conversely, or neither applies to anything the other applies to, or some of each applies to some of the other.^[Mir p.32-33 matn; Notes p.54-55.]
 1. تَسَاوِي: each applies to whatever the other applies to (إِنْسَان, نَاطِق: every man is rational and every rational is a man).
 2. عُمُوم وَخُصُوص مُطْلَق: one applies to whatever the other does, but not the reverse (حَيَوَان, إِنْسَان: animal applies to every human, man only to some animals).
 3. تَبَايُن: neither applies to anything the other applies to (إِنْسَان, فَرَس).
 4. عُمُوم وَخُصُوص مِنْ وَجْه: some of each applies to some of the other (أَبْيَض, حَيَوَان): in the duck both apply, in the elephant only animal, in snow and ivory only white.
 
-The matn ends: "Memorize this."^[Mir p.33 matn.]
+The text ends: "Memorize this."^[Mir p.33 matn.]
 
 ### Why only two universals?
 
-The ḥāshiyah explains that the relation is considered between two universals, not particulars: two particulars can only be mutually exclusive, and a particular that belongs to a universal is absolutely more specific than it, so the four relations do not hold there.^[Mir p.32, ḥāshiyah 1.]
+The relation is considered between two universals, not particulars: two particulars can only be mutually exclusive, and a particular that belongs to a universal is absolutely more specific than it, so the four relations do not hold there.^[Mir p.32, ḥāshiyah 1.]
 
 ### A second meaning of جُزْئِيّ
 

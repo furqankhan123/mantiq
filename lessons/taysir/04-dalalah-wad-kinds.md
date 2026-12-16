@@ -39,13 +39,13 @@ Each splits by the cause of the signification, giving six kinds in all, which ar
 
 #### Non-verbal (غَيْر لَفْظِيَّة)
 
-4. وَضْعِيَّة: written letters signifying the words they stand for; the English text gives a red traffic sign stopping traffic.^[Taiseer p.13; English text, Lesson 4.]
-5. طَبْعِيَّة: a horse's neighing signifying its demand for grass or grain; the English text gives flowing tears signifying sadness.^[Taiseer p.13; English text, Lesson 4.]
+4. وَضْعِيَّة: written letters signifying the words they stand for; a red traffic sign stopping traffic is another example.^[Taiseer p.13; English text, Lesson 4.]
+5. طَبْعِيَّة: a horse's neighing signifying its demand for grass or grain; flowing tears signifying sadness are another example.^[Taiseer p.13; English text, Lesson 4.]
 6. عَقْلِيَّة: smoke signifying fire.^[Taiseer p.13.]
 
 ### What مَنْطِق studies
 
-The English text adds that مَنْطِق is concerned only with verbal conventional دَلَالَة, since giving and gaining benefit happen through it.^[English text, Lesson 4.]
+مَنْطِق is concerned only with verbal conventional دَلَالَة, since giving and gaining benefit happen through it.^[English text, Lesson 4.]
 
 ## Worked examples
 - Shaking the head for "yes" or "no": non-verbal; the head movement is the دَالّ, agreement or refusal the مَدْلُول.^[Taiseer p.13, exercise 1.]

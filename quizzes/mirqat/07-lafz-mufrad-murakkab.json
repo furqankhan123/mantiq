@@ -4,7 +4,7 @@
  "items": [
   {
    "type": "mcq",
-   "q": "The matn defines the mufrad as:",
+   "q": "The mufrad is:",
    "choices": [
     "A word of one letter",
     "A word no part of which is intended to signify a part of its meaning",
@@ -89,14 +89,14 @@
   },
   {
    "type": "short",
-   "q": "Why does the author treat the mufrad before the murakkab?",
+   "q": "Why is the mufrad treated before the murakkab?",
    "model_answer": "Because the mufrad is a part of the compound, and the part precedes the whole.",
    "explanation": "A simple ordering principle.",
    "ref": "Mir p.21, ḥāshiyah 3 (Mirqat 07)"
   },
   {
    "type": "truefalse",
-   "q": "The mufrad has only the four cases listed in the matn and ḥāshiyah.",
+   "q": "The mufrad has only the four cases listed.",
    "answer": false,
    "explanation": "A fuller list has five scenarios, adding the word Allāh, whose meaning has no parts.",
    "ref": "Notes p.40 (Mirqat 07)"

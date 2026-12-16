@@ -26,7 +26,7 @@
 
 ### Why three, and why syllogism first
 
-With the conversions finished, the book turns to the proof, which is the highest aim of the discipline, since it is the mainstay for obtaining assent. It is of three kinds, because proof moves either from the universal to the particular or from the particular to the universal: syllogism, induction and analogy.^[Mir p.72, matn and ḥāshiyah 2-3.] The syllogism is the mainstay and the one that gives certainty, so induction and analogy are treated as its attachments.^[Mir p.72, ḥāshiyah 3.]
+With the conversions finished, the discussion turns to the proof, which is the highest aim of the discipline, since it is the mainstay for obtaining assent. It is of three kinds, because proof moves either from the universal to the particular or from the particular to the universal: syllogism, induction and analogy.^[Mir p.72, matn and ḥāshiyah 2-3.] The syllogism is the mainstay and the one that gives certainty, so induction and analogy are treated as its attachments.^[Mir p.72, ḥāshiyah 3.]
 
 ### The definition
 

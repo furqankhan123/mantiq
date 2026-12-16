@@ -39,7 +39,7 @@ The conditions are as follows. One proposition must be affirmative (مُوجِب
 
 ### Quantified propositions
 
-Besides the eight unities, in quantified propositions (مَحْصُورَة) one proposition must be universal and the other particular, with opposite quality. So the naqīḍ of a مُوجِبَة كُلِّيَّة is a سَالِبَة جُزْئِيَّة ("every human is living" / "some humans are not living"), and the naqīḍ of a سَالِبَة كُلِّيَّة is a مُوجِبَة جُزْئِيَّة ("no human is a stone" / "some humans are stones"). The book gives only these two; once they are given, the naqīḍ of the other two follows, since each pairing works in both directions.^[Taiseer p.36, footnote 3; Tashil p.45; Tamreen p.50.]
+Besides the eight unities, in quantified propositions (مَحْصُورَة) one proposition must be universal and the other particular, with opposite quality. So the naqīḍ of a مُوجِبَة كُلِّيَّة is a سَالِبَة جُزْئِيَّة ("every human is living" / "some humans are not living"), and the naqīḍ of a سَالِبَة كُلِّيَّة is a مُوجِبَة جُزْئِيَّة ("no human is a stone" / "some humans are stones"). Only these two are given; once they are, the naqīḍ of the other two follows, since each pairing works in both directions.^[Taiseer p.36, footnote 3; Tashil p.45; Tamreen p.50.]
 
 ## Worked examples
 - "Khalid wrote in the day" / "Khalid did not write in the day": same time, so تَنَاقُض. With "Khalid did not write at night", the time differs and there is none.^[Tamreen p.48.]

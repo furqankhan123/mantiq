@@ -26,7 +26,7 @@ A مُرَكَّب تَامّ is one after which silence is correct (زَيْد�
 ### Two kinds of complete compound
 
 1. خَبَر or قَضِيَّة: it is meant to report, it admits truth and falsehood, and its speaker is called truthful or lying (السَّمَاءُ فَوْقَنَا, الْعَالَمُ حَادِث).^[Mir p.28 matn.]
-2. إِنْشَاء: what is not meant as a report and has no reported object at all. Its kinds are أَمْر, نَهْي, تَمَنِّي, تَرَجِّي, اِسْتِفْهَام and نِدَاء.^[Mir p.28 matn and ḥāshiyah 3; Notes p.47.] The ḥāshiyah defines them: أَمْر is set to demand an act from a position of superiority; نَهْي to demand abstention in the same way; تَمَنِّي is a demand for something loved, without requiring that it be possible; تَرَجِّي a demand for something loved and possible; اِسْتِفْهَام signifies a demand for understanding; نِدَاء is set to demand the addressee's turning towards the caller.^[Mir p.28, ḥāshiyah 4. The page image reads "iqbāl" for the vocative, where the digest says "attention".]
+2. إِنْشَاء: what is not meant as a report and has no reported object at all. Its kinds are أَمْر, نَهْي, تَمَنِّي, تَرَجِّي, اِسْتِفْهَام and نِدَاء.^[Mir p.28 matn and ḥāshiyah 3; Notes p.47.] These are defined: أَمْر is set to demand an act from a position of superiority; نَهْي to demand abstention in the same way; تَمَنِّي is a demand for something loved, without requiring that it be possible; تَرَجِّي a demand for something loved and possible; اِسْتِفْهَام signifies a demand for understanding; نِدَاء is set to demand the addressee's turning towards the caller.^[Mir p.28, ḥāshiyah 4. The page image reads "iqbāl" for the vocative, where the digest says "attention".]
 
 The matn raises an objection: لَا إِلَهَ إِلَّا اللَّه is a statement, yet it cannot be false. The answer: the bare wording admits it, though considered with the particular two sides it does not.^[Mir p.28 matn.] The ḥāshiyah makes the point general: truth and falsehood belong to a statement by its concept, so fixing one side by reality or by the speaker's condition does it no harm.^[Mir p.28, ḥāshiyah 1-2.]
 
@@ -35,7 +35,7 @@ The matn raises an objection: لَا إِلَهَ إِلَّا اللَّه is a
 1. مُرَكَّب تَقْيِيدِيّ: the second part restricts the first. "Servant" was general; mentioning "Zayd" tells the listener whose servant. This covers the إِضَافِيّ (غُلَام زَيْد) and the تَوْصِيفِيّ (الرَّجُل الْعَالِم).^[Notes p.47; Mir p.28-29 matn.]
 2. مُرَكَّب غَيْر تَقْيِيدِيّ: the second part is not a condition for the first, as فِي الدَّار.^[Notes p.47.]
 
-With this the study of words ends, and the book turns to meanings: the discussion of words is needed because words point to meanings, and meanings are the main subject of logic.^[Notes p.48; Mir p.29 matn.]
+With this the study of words ends, and the discussion turns to meanings: the discussion of words is needed because words point to meanings, and meanings are the main subject of logic.^[Notes p.48; Mir p.29 matn.]
 
 ## Matn
 
@@ -72,7 +72,7 @@ Q --> Q2["tawṣīfī — تَوْصِيفِيّ"]
 - "Complete" is about information, not length: "hit!" is complete, while "servant of Zayd" (two words) is not.
 - خَبَر versus إِنْشَاء: ask whether the speaker can be called truthful or lying.^[Mir p.28 matn.]
 - A restriction is a part that narrows the other (servant to Zayd's servant). A particle with a noun narrows nothing, so it is غَيْر تَقْيِيدِيّ.^[Mir p.29, ḥāshiyah 1.]
-- The matn prints فِي الدَّار as its example of the تَقْيِيدِيّ; the ḥāshiyah says this is a copyist's slip.^[Mir p.29 matn and ḥāshiyah 2.]
+- The matn prints فِي الدَّار as its example of the تَقْيِيدِيّ; the ḥāshiyah corrects this as a copyist's slip.^[Mir p.29 matn and ḥāshiyah 2.]
 
 ## From the ḥāshiyah
 - Truth and falsehood belong to a خَبَر by its concept; if it is actually true or false, it still counts as admitting both.^[Mir p.28, ḥāshiyah 1-2.]

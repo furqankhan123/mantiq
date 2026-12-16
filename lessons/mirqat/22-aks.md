@@ -5,7 +5,7 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| عَكْس | ʿaks | the converse (the result of conversion); the book uses the word for the act of converting (Notes: "switching") |
+| عَكْس | ʿaks | the converse (the result of conversion); the word is also used for the act of converting (Notes: "switching") |
 | عَكْس مُسْتَوِي | ʿaks mustawī | simple conversion: making the second part of a proposition the first and the first the second, keeping truth and quality (also "equivalent conversion"; also called عَكْس مُسْتَقِيم) |
 | عَكْس نَقِيض | ʿaks naqīḍ | contrapositive conversion: making the negation of the first part second and the negation of the second part first, keeping truth and quality (also "reverse contradiction") |
 | نَقِيض | naqīḍ | contradictory (negation) of a part |
@@ -59,7 +59,7 @@ The matn leaves the conversions of modal propositions to the longer works, and s
 وعكوس الموجّهات مذكورة في الكتب الطوال. وههنا قد تمّ مباحث القضايا وأحكامها.
 
 ## Worked examples
-- "Every old man was young" is a true universal affirmative, yet its converse "some young man was an old man" seems not true. The matn answers that the converse is "some of those who were young are old men", and adds that preserving the temporal relation is not necessary in conversion.^[Mir p.69-70.]
+- "Every old man was young" is a true universal affirmative, yet its converse "some young man was an old man" seems not true. Answer: the converse is "some of those who were young are old men", and preserving the temporal relation is not necessary in conversion.^[Mir p.69-70.]
 - "Some peg is in the wall" is true, but "some wall is in the peg" is not. The converse is "some of what is in the wall is a peg".^[Mir p.70.]
 - "Some animal is not human" is true while "some human is not animal" is not: the particular negative has no certain simple converse.^[Mir p.69.]
 - "Some animal is non-human" is true, but "some human is non-animal" is false: the particular affirmative has no certain contrapositive.^[Mir p.71.]

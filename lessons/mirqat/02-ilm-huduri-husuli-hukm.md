@@ -32,7 +32,7 @@ Next, عِلْم is split by how it is obtained. عِلْم حُضُورِيّ i
 
 ### تَصَوُّر and judgement
 
-On the base lesson's definitions: تَصَوُّر is الْإِدْرَاكُ الْخَالِي عَنِ الْحُكْم, apprehension free of judgement. Judgement (حُكْم) is نِسْبَةُ أَمْرٍ إِلَى أَمْرٍ آخَرَ إِيجَابًا أَوْ سَلْبًا, attributing one thing to another by affirming or denying. The matn adds that you may say "positing" (إِيقَاع) or "detaching" (اِنْتِزَاع), or explain it as the occurrence or non-occurrence of the relation.^[Mir p.7.]
+On the base lesson's definitions: تَصَوُّر is الْإِدْرَاكُ الْخَالِي عَنِ الْحُكْم, apprehension free of judgement. Judgement (حُكْم) is نِسْبَةُ أَمْرٍ إِلَى أَمْرٍ آخَرَ إِيجَابًا أَوْ سَلْبًا, attributing one thing to another by affirming or denying. You may also say "positing" (إِيقَاع) or "detaching" (اِنْتِزَاع), or explain it as the occurrence or non-occurrence of the relation.^[Mir p.7.]
 
 ### The two relations
 

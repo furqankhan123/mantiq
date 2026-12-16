@@ -65,7 +65,7 @@
    "type": "short",
    "q": "What is the difference between tamannī and tarajjī?",
    "model_answer": "Tamannī is a demand for something loved without requiring that it be possible; tarajjī is a demand for something loved and possible.",
-   "explanation": "Definitions from the ḥāshiyah.",
+   "explanation": "These are the standard definitions of the six kinds.",
    "ref": "Mir p.28, ḥāshiyah 4 (Mirqat 09)"
   },
   {
@@ -85,7 +85,7 @@
    "type": "truefalse",
    "q": "'In the house' is a bound (taqyīdī) compound.",
    "answer": false,
-   "explanation": "A particle with a noun restricts nothing, so it is ghayr taqyīdī. The matn's placement under taqyīdī is a slip (the word 'ghayr' dropped out).",
+   "explanation": "A particle with a noun restricts nothing, so it is ghayr taqyīdī. The matn prints it under taqyīdī, which is a slip (the word 'ghayr' dropped out).",
    "ref": "Notes p.47; Mir p.29, ḥāshiyah 2 (Mirqat 09)"
   },
   {

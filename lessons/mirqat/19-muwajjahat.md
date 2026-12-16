@@ -24,7 +24,7 @@ The matter and the modality can be told apart. The matter is the modality actual
 
 ### The fifteen kinds
 
-The matn counts fifteen: eight simple and seven compound.^[Mir p.53.] A simple one judges only affirmation or only negation; a compound is made of both, and is named affirmative or negative by its first part.^[Mir p.53, ḥāshiyah 4; Mir p.56.]
+There are fifteen: eight simple and seven compound.^[Mir p.53.] A simple one judges only affirmation or only negation; a compound is made of both, and is named affirmative or negative by its first part.^[Mir p.53, ḥāshiyah 4; Mir p.56.]
 
 #### The eight simple ones
 
@@ -94,7 +94,7 @@ Five of them are a simple one restricted by "لَا دَائِمًا" (not perma
 - مَشْرُوطَة عَامَّة versus ضَرُورِيَّة: the first is necessity only while the subject has its attribute (writing); the second is necessity while the essence exists.^[Mir p.54, ḥāshiyah 3.]
 - "لَا دَائِمًا" in a compound does not mean "never": it means the affirmation is not realized at all times, so the negation is realized in some sense.^[Mir p.56, ḥāshiyah 3.]
 - A compound is called affirmative or negative by its first part alone.^[Mir p.56.]
-- Fifteen is the author's count. The customary list is thirteen.^[Mir p.53, ḥāshiyah 2.]
+- The count of fifteen is not the usual one: the customary list is thirteen.^[Mir p.53, ḥāshiyah 2.]
 
 ## From the ḥāshiyah
 - **Necessity versus permanence.** Every necessary proposition is permanent, but not the other way round. They stand as general to specific, so necessity is the narrower.^[Mir p.53, ḥāshiyah 6.]

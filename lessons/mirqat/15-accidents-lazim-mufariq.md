@@ -17,15 +17,15 @@
 | جُزْئِيّ حَقِيقِيّ / إِضَافِيّ | juzʾī ḥaqīqī / iḍāfī | real particular (one member only) / relative particular (more specific, under a more general)^[Notes p.66.] |
 
 ## Explanation
-[Taysir 09](../taysir/09-essential-accidental-universals.md) gave the five universals: genus, species, differentia (essential) and proprium, common accident (accidental). This lesson asks what the ḥāshiyah and the commentary add.
+[Taysir 09](../taysir/09-essential-accidental-universals.md) gave the five universals: genus, species, differentia (essential) and proprium, common accident (accidental). This lesson asks why there are five and what divides the accident.
 
 ### Why exactly five?
 
-The first question is why there are five and not more. The ḥāshiyah's answer is a simple count. A universal is either the very quiddity of its individuals (نَوْع), or inside it, or outside it. Inside means either the whole common part with another species (جِنْس) or not (فَصْل). Outside means either specific to one reality (خَاصَّة) or not (عَرَض عَامّ). Nothing else is left.^[Mir p.41, ḥāshiyah 1.]
+The first question is why there are five and not more. The answer is a simple count. A universal is either the very quiddity of its individuals (نَوْع), or inside it, or outside it. Inside means either the whole common part with another species (جِنْس) or not (فَصْل). Outside means either specific to one reality (خَاصَّة) or not (عَرَض عَامّ). Nothing else is left.^[Mir p.41, ḥāshiyah 1.]
 
 ### The لَازِم
 
-The accidental universal divides again by whether it can leave its owner. A **لَازِم** is what cannot be separated from the thing. The matn gives two grounds. It may be necessary for the quiddity, like evenness for four and oddness for three. Or it may be necessary only for existence, like blackness for the Abyssinian: it cannot part from his existence, but it is not necessary for his quiddity, which is human.^[Mir p.42, matn.] This gives three names: لَازِم الْمَاهِيَّة (evenness of four, true in the mind and outside it), لَازِم الْوُجُود الْخَارِجِيّ (burning for fire, since if burning were necessary in the mind the mind would catch fire), and لَازِم الْوُجُود الذِّهْنِيّ (being a kullī for the word إِنْسَان, because kullī and juzʾī are mental judgements).^[Notes p.65-66.]
+The accidental universal divides again by whether it can leave its owner. A **لَازِم** is what cannot be separated from the thing. There are two grounds. It may be necessary for the quiddity, like evenness for four and oddness for three. Or it may be necessary only for existence, like blackness for the Abyssinian: it cannot part from his existence, but it is not necessary for his quiddity, which is human.^[Mir p.42, matn.] This gives three names: لَازِم الْمَاهِيَّة (evenness of four, true in the mind and outside it), لَازِم الْوُجُود الْخَارِجِيّ (burning for fire, since if burning were necessary in the mind the mind would catch fire), and لَازِم الْوُجُود الذِّهْنِيّ (being a kullī for the word إِنْسَان, because kullī and juzʾī are mental judgements).^[Notes p.65-66.]
 
 The matn also splits the لَازِم by how clear the link is. If it is understood just by conceiving the thing it follows from, like sight for blindness, it is the clear necessary in the narrower sense. If one must conceive both and then judge, like evenness for four, it is clear in the broader sense.^[Mir p.42, matn and ḥāshiyah 3.]
 

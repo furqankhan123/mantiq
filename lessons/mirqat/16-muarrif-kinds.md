@@ -17,15 +17,15 @@
 | مَا هُوَ | mā huwa | "what is it?": asks for a specific reality^[Notes p.69.] |
 
 ## Explanation
-[Taysir 13](../taysir/13-muarrif-qawl-sharih.md) taught the four kinds by what they are built from, and [Taysir 10](../taysir/10-ma-huwa.md) taught that "مَا هُوَ" asks for the reality. Here the matn defines the مُعَرِّف as "what is predicated of the thing in order to give its conception", and says it has four kinds.^[Mir p.43, matn.] The vocabulary is tidied: known taṣdīqāt are called ḥujjah, known taṣawwurāt are called muʿarrif or qawl shāriḥ, and the unknown taṣawwur that is gained is the muʿarraf.^[Notes p.67.]
+[Taysir 13](../taysir/13-muarrif-qawl-sharih.md) taught the four kinds by what they are built from, and [Taysir 10](../taysir/10-ma-huwa.md) taught that "مَا هُوَ" asks for the reality. Here the مُعَرِّف is defined as "what is predicated of the thing in order to give its conception", and it has four kinds.^[Mir p.43, matn.] The vocabulary is tidied: known taṣdīqāt are called ḥujjah, known taṣawwurāt are called muʿarrif or qawl shāriḥ, and the unknown taṣawwur that is gained is the muʿarraf.^[Notes p.67.]
 
 ### Two conditions on the مُعَرِّف
 
-The ḥāshiyah adds two conditions. The muʿarrif must be clearer than the thing defined, since it reveals it; so correlatives and opposites cannot define each other, nor can a thing define itself. And "to give its conception" does not mean any conception at all (otherwise the more general term would also be a definition): it means conceiving the reality, as in the complete definition, or conceiving it in a way that distinguishes it from everything else, as in the other three.^[Mir p.43, ḥāshiyah 3 and 5.]
+Two conditions apply. The muʿarrif must be clearer than the thing defined, since it reveals it; so correlatives and opposites cannot define each other, nor can a thing define itself. And "to give its conception" does not mean any conception at all (otherwise the more general term would also be a definition): it means conceiving the reality, as in the complete definition, or conceiving it in a way that distinguishes it from everything else, as in the other three.^[Mir p.43, ḥāshiyah 3 and 5.]
 
 ### The four kinds
 
-The four kinds follow the matn. If it is made from the proximate genus and proximate differentia, it is a حَدّ تَامّ (حَيَوَان نَاطِق for إِنْسَان). From a remote genus and proximate differentia, or the differentia alone, it is a حَدّ نَاقِص (جِسْم نَاطِق or نَاطِق). From the proximate genus and a proprium, it is a رَسْم تَامّ (حَيَوَان ضَاحِك). From a remote genus and a proprium, or the proprium alone, it is a رَسْم نَاقِص (جِسْم ضَاحِك or ضَاحِك). The matn adds that the common accident does not enter definitions, because it does not give distinction.^[Mir p.44, matn; Notes p.67-68.]
+The four kinds follow. If it is made from the proximate genus and proximate differentia, it is a حَدّ تَامّ (حَيَوَان نَاطِق for إِنْسَان). From a remote genus and proximate differentia, or the differentia alone, it is a حَدّ نَاقِص (جِسْم نَاطِق or نَاطِق). From the proximate genus and a proprium, it is a رَسْم تَامّ (حَيَوَان ضَاحِك). From a remote genus and a proprium, or the proprium alone, it is a رَسْم نَاقِص (جِسْم ضَاحِك or ضَاحِك). The common accident does not enter definitions, because it does not give distinction.^[Mir p.44, matn; Notes p.67-68.]
 
 ### Real and verbal definition
 
@@ -33,7 +33,7 @@ There is a second division of taʿrīf. A **حَقِيقِيّ** one is what we 
 
 ### Which question is asked?
 
-Two questions are also separated. If a person asks about a specific مَاهِيَّة, he uses "مَا هُوَ". If he asks about a differentiating factor, "أَيُّ شَيْء" is used.^[Notes p.69.] The matn gives the example: if إِنْسَان is asked "أَيُّ شَيْء هُوَ فِي ذَاتِهِ؟", the answer is نَاطِق.^[Mir p.38, matn.]
+Two questions are also separated. If a person asks about a specific مَاهِيَّة, he uses "مَا هُوَ". If he asks about a differentiating factor, "أَيُّ شَيْء" is used.^[Notes p.69.] For example, if إِنْسَان is asked "أَيُّ شَيْء هُوَ فِي ذَاتِهِ؟", the answer is نَاطِق.^[Mir p.38, matn.]
 
 ## Diagram
 ```mermaid

@@ -23,13 +23,13 @@
 
 ### مُتَّصِلَة
 
-It affirms a relation on the supposition that another holds (affirmative: "إِنْ كَانَ زَيْد إِنْسَانًا كَانَ حَيَوَانًا"), or denies it (negative: "لَيْسَ أَلْبَتَّةَ إِذَا كَانَ زَيْد إِنْسَانًا كَانَ فَرَسًا").^[Mir p.59.] If the judgement rests on a link between antecedent and consequent, it is لُزُومِيَّة; if it holds without a link, it is اتِّفَاقِيَّة ("إِذَا كَانَ الْإِنْسَان نَاطِقًا فَالْحِمَار نَاهِق").^[Mir p.59; Notes p.90.] The matn says the link is one of two things: one of the two is the cause of the other, or both are effects of a third thing, or there is تَضَايُف between them, as between fatherhood and sonhood.^[Mir p.59-60.] Four links are listed, counting the two directions of cause separately.^[Notes p.90, 27.5.]
+It affirms a relation on the supposition that another holds (affirmative: "إِنْ كَانَ زَيْد إِنْسَانًا كَانَ حَيَوَانًا"), or denies it (negative: "لَيْسَ أَلْبَتَّةَ إِذَا كَانَ زَيْد إِنْسَانًا كَانَ فَرَسًا").^[Mir p.59.] If the judgement rests on a link between antecedent and consequent, it is لُزُومِيَّة; if it holds without a link, it is اتِّفَاقِيَّة ("إِذَا كَانَ الْإِنْسَان نَاطِقًا فَالْحِمَار نَاهِق").^[Mir p.59; Notes p.90.] The link is one of these: one of the two is the cause of the other, or both are effects of a third thing, or there is تَضَايُف between them, as between fatherhood and sonhood.^[Mir p.59-60.] Four links are listed, counting the two directions of cause separately.^[Notes p.90, 27.5.]
 
 ### مُنْفَصِلَة
 
-It judges mutual exclusion (تَنَافِي) between two things in the affirmative, and denies the exclusion in the negative.^[Mir p.60.] The matn gives three kinds by when the exclusion holds. If in truth and falsehood both, it is حَقِيقِيَّة ("this number is either even or odd"). If in truth only, it is مَانِعَة الْجَمْع ("this thing is either a tree or a stone"). If in falsehood only, it is مَانِعَة الْخُلُوّ ("Zayd is in the sea or does not drown").^[Mir p.60.]
+It judges mutual exclusion (تَنَافِي) between two things in the affirmative, and denies the exclusion in the negative.^[Mir p.60.] By when the exclusion holds, there are three kinds. If in truth and falsehood both, it is حَقِيقِيَّة ("this number is either even or odd"). If in truth only, it is مَانِعَة الْجَمْع ("this thing is either a tree or a stone"). If in falsehood only, it is مَانِعَة الْخُلُوّ ("Zayd is in the sea or does not drown").^[Mir p.60.]
 
-By the source of the exclusion, the disjunctive is عِنَادِيَّة (the two parts exclude each other by their own nature) or اتِّفَاقِيَّة (the exclusion holds only by coincidence, e.g. "this man is either a scholar or a writer").^[Mir p.61; Notes p.91, 27.7.] The ḥāshiyah adds a third division, the unrestricted (مُطْلَقَة), see below.
+By the source of the exclusion, the disjunctive is عِنَادِيَّة (the two parts exclude each other by their own nature) or اتِّفَاقِيَّة (the exclusion holds only by coincidence, e.g. "this man is either a scholar or a writer").^[Mir p.61; Notes p.91, 27.7.] A third division, the unrestricted (مُطْلَقَة), is added; see below.
 
 ### Suppositions (تَقَادِير)
 

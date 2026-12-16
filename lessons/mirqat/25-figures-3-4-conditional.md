@@ -20,19 +20,19 @@
 
 ### Third figure
 
-It produces when the minor premise is affirmative and one of the two premises is universal. Its productive moods are six, and their conclusions are always particular. The matn lists them as: "every B is J, every B is A, so some J is A"; "every B is J, no B is A, so some J is not A"; "some B is J, every B is A"; "some B is J, no B is A"; "every B is J, some B is A"; and "every B is J, some B is not A".^[Mir p.79, matn; Notes p.108.] Requiring an affirmative minor drops eight pairings, and requiring one universal premise drops two more. All six are proved by reductio.^[Mir p.79, ḥāshiyah 3.]
+It produces when the minor premise is affirmative and one of the two premises is universal. Its productive moods are six, and their conclusions are always particular. They are: "every B is J, every B is A, so some J is A"; "every B is J, no B is A, so some J is not A"; "some B is J, every B is A"; "some B is J, no B is A"; "every B is J, some B is A"; and "every B is J, some B is not A".^[Mir p.79, matn; Notes p.108.] Requiring an affirmative minor drops eight pairings, and requiring one universal premise drops two more. All six are proved by reductio.^[Mir p.79, ḥāshiyah 3.]
 
 ### Fourth figure
 
-The matn says the conditions of the fourth figure are many and of little use, so they are left to the longer books. It then states that the fourth figure produces under one of two conditions: both premises affirmative with a universal minor, or the premises differing in quality with one of them universal. Its productive moods are eight, shown by reductio, by reversing the order of the premises and then converting the conclusion, or by converting both premises.^[Mir p.80, matn; Notes p.109.] The eight, as the ḥāshiyah's table gives them, are AA, AI, AE, AO, IE, EI, EA and OA (minor first, then major).^[Mir p.80, ḥāshiyah 3, table of the fourth figure, as printed.]
+The conditions of the fourth figure are many and of little use, so they are left to the longer books. The fourth figure produces under one of two conditions: both premises affirmative with a universal minor, or the premises differing in quality with one of them universal. Its productive moods are eight, shown by reductio, by reversing the order of the premises and then converting the conclusion, or by converting both premises.^[Mir p.80, matn; Notes p.109.] The eight, as the ḥāshiyah's table gives them, are AA, AI, AE, AO, IE, EI, EA and OA (minor first, then major).^[Mir p.80, ḥāshiyah 3, table of the fourth figure, as printed.]
 
 ### Benefit: what the conclusion follows
 
-The matn says the conclusion follows the weaker of the two premises in quality and quantity: a negative is weaker in quality and a particular in quantity. So an affirmative and a negative premise yield a negative; a universal and a particular yield a particular; two universals may yield either.^[Mir p.81, matn.] The ḥāshiyah notes that Ibn Sīnā, in al-Ishārāt, showed this is not absolute: in quantity the conclusion follows the minor, and in quality and modality it follows the major, with two exceptions.^[Mir p.81, ḥāshiyah 1.]
+The conclusion follows the weaker of the two premises in quality and quantity: a negative is weaker in quality and a particular in quantity. So an affirmative and a negative premise yield a negative; a universal and a particular yield a particular; two universals may yield either.^[Mir p.81, matn.] Ibn Sīnā, in al-Ishārāt, showed this is not absolute: in quantity the conclusion follows the minor, and in quality and modality it follows the major, with two exceptions.^[Mir p.81, ḥāshiyah 1.]
 
 ### Conjunctive conditional syllogisms
 
-Their figures, productive moods and conditions are the same as those of the conjunctive syllogisms of categorical propositions.^[Mir p.81, matn.] They are of five kinds: two connected premises; two disjunctive premises; a connected and a categorical premise; a disjunctive and a categorical premise; a connected and a disjunctive premise. The matn gives examples of the first three figures for the first kind, and only the first figure for the second and third.^[Mir p.82, matn and ḥāshiyah 1; Mir p.81, ḥāshiyah 3.]
+Their figures, productive moods and conditions are the same as those of the conjunctive syllogisms of categorical propositions.^[Mir p.81, matn.] They are of five kinds: two connected premises; two disjunctive premises; a connected and a categorical premise; a disjunctive and a categorical premise; a connected and a disjunctive premise. Examples are given of the first three figures for the first kind, and only the first figure for the second and third.^[Mir p.82, matn and ḥāshiyah 1; Mir p.81, ḥāshiyah 3.]
 
 ### Exceptive syllogisms
 

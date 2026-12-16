@@ -41,7 +41,7 @@ The plural "known assents" matters: a حُجَّة is built from two or more ass
 ## Common confusions
 - A حُجَّة gives an unknown assent; a مُعَرِّف gives an unknown conception.
 - حُجَّة and دَلِيل are two names for the same thing; the conclusion is not part of the حُجَّة, it is what is learned from it.^[Tashil p.32.]
-- "Known" means the assents are already accepted. The book does not require any particular arrangement of them in this lesson.
+- "Known" means the assents are already accepted. No particular arrangement of them is required in this lesson.
 
 ## Check yourself
 :::question

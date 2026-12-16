@@ -36,7 +36,7 @@ There are ten, called the ten categories: جَوْهَر and nine of عَرَض 
 
 ### Two senses of نَوْع
 
-The real species is the نَوْع of lesson 12: said of individuals agreeing in reality (إِنْسَان). The relational species is a reality that, taken with another reality, is answered "genus" to "what are they?": ask about إِنْسَان and فَرَس, the answer is حَيَوَان, so both are relational species; ask about حَيَوَان and شَجَر, the answer is جِسْم نَامِي, so both are relational species too, yet حَيَوَان is not a real species.^[Notes p.62.] The matn states the relation between the two senses: general and specific in one respect. They meet in إِنْسَان; the real applies without the relational in the نُقْطَة (point); the relational applies without the real in حَيَوَان.^[Mir p.35, matn.]
+The real species is the نَوْع of lesson 12: said of individuals agreeing in reality (إِنْسَان). The relational species is a reality that, taken with another reality, is answered "genus" to "what are they?": ask about إِنْسَان and فَرَس, the answer is حَيَوَان, so both are relational species; ask about حَيَوَان and شَجَر, the answer is جِسْم نَامِي, so both are relational species too, yet حَيَوَان is not a real species.^[Notes p.62.] The relation between the two senses is general and specific in one respect. They meet in إِنْسَان; the real applies without the relational in the نُقْطَة (point); the relational applies without the real in حَيَوَان.^[Mir p.35, matn.]
 
 ### The ladder of species
 
@@ -83,7 +83,7 @@ The two ladders for the chain:^[Notes p.61-62; Mir p.35-38.]
 | حَيَوَان | جِنْس سَافِل | نَوْع مُتَوَسِّط |
 | إِنْسَان | (a species) | نَوْع سَافِل |
 
-The nine accidental categories as the ḥāshiyah describes them:^[Notes p.59-60; Mir p.36-37, ḥāshiyah 3-7.]
+The nine accidental categories:^[Notes p.59-60; Mir p.36-37, ḥāshiyah 3-7.]
 
 | Category | Meaning |
 |---|---|

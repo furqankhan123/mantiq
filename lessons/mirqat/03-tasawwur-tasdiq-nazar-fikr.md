@@ -17,7 +17,7 @@
 | مَوْضُوع / مَحْمُول | mawḍūʿ / maḥmūl | subject / predicate (paired with grammar's mubtadaʾ / khabar)^[Notes p.32.] |
 
 ## Explanation
-[Taysir 02](../taysir/02-tasawwur-tasdiq-divisions.md) and [Taysir 03](../taysir/03-nazar-fikr-mantiq.md) taught that each of تَصَوُّر and تَصْدِيق is either بَدِيهِيّ (needs no definition or proof) or نَظَرِيّ (needs thought), and that combining known items to reach an unknown is نَظَر or فِكْر. There are four kinds in all. Examples: a self-evident conception is heat and cold, scent and stench, sweetness and bitterness; a theoretical one is angel, jinn.^[Notes p.30.] Mir's matn gives heat and cold, and jinn and angels.^[Mir p.9.] Mir's matn gives as self-evident assents "the whole is greater than the part" and "two is half of four", and as theoretical assents "the world is originated" and "the maker exists".^[Mir p.9.] Further examples: "fire is hot", "sugar is sweet" (self-evident) and "the universe is not from forever", "a creator is present" (theoretical).^[Notes p.31.]
+[Taysir 02](../taysir/02-tasawwur-tasdiq-divisions.md) and [Taysir 03](../taysir/03-nazar-fikr-mantiq.md) taught that each of تَصَوُّر and تَصْدِيق is either بَدِيهِيّ (needs no definition or proof) or نَظَرِيّ (needs thought), and that combining known items to reach an unknown is نَظَر or فِكْر. There are four kinds in all. Examples: a self-evident conception is heat and cold, scent and stench, sweetness and bitterness; a theoretical one is angel, jinn.^[Notes p.30.] The same pairs appear: heat and cold, and jinn and angels.^[Mir p.9.] Self-evident assents are "the whole is greater than the part" and "two is half of four", and theoretical assents are "the world is originated" and "the maker exists".^[Mir p.9.] Further examples: "fire is hot", "sugar is sweet" (self-evident) and "the universe is not from forever", "a creator is present" (theoretical).^[Notes p.31.]
 
 ### What is a تَصْدِيق made of?
 
@@ -25,7 +25,7 @@ Mir states two views. According to the philosophers (الْحُكَمَاء), ت
 
 ### Reflection
 
-The matn defines نَظَر as تَرْتِيبُ أُمُورٍ مَعْلُومَةٍ لِيَتَأَدَّى إِلَى تَحْصِيلِ الْمَجْهُول: arranging known matters so that they lead to the unknown.^[Mir p.10.] The arranged form of conceptions is the مُعَرِّف, also called قَوْل شَارِح; the arranged form of assents is the حُجَّة or دَلِيل.^[Notes p.31.] Mir's example: "the world changes" and "whatever changes is originated" lead to "the world is originated".^[Mir p.10.]
+نَظَر is تَرْتِيبُ أُمُورٍ مَعْلُومَةٍ لِيَتَأَدَّى إِلَى تَحْصِيلِ الْمَجْهُول: arranging known matters so that they lead to the unknown.^[Mir p.10.] The arranged form of conceptions is the مُعَرِّف, also called قَوْل شَارِح; the arranged form of assents is the حُجَّة or دَلِيل.^[Notes p.31.] For example, "the world changes" and "whatever changes is originated" lead to "the world is originated".^[Mir p.10.]
 
 ### Why logic is needed
 
@@ -77,7 +77,7 @@ flowchart TD
 
 ## Common confusions
 - بَدِيهِيّ means needing no thought, no definition and no proof.^[Notes p.30-31.]
-- Rāzī held that all conceptions are self-evident, so for him the division of تَصَوُّر into بَدِيهِيّ and نَظَرِيّ is hidden; Mir's author adds the example of jinn and angels to show theoretical conceptions exist.^[Mir p.9, ḥāshiyah 3.]
+- Rāzī held that all conceptions are self-evident, so for him the division of تَصَوُّر into بَدِيهِيّ and نَظَرِيّ is hidden; the example of jinn and angels is added to show that theoretical conceptions exist.^[Mir p.9, ḥāshiyah 3.]
 - The tea example illustrates Rāzī's view: knowing only the sugar is not knowing "tea"; one needs all the linked parts.^[Notes p.31.]
 - The definition of نَظَر says the known matters may be تَصَوُّر or تَصْدِيق: reflection works on both kinds.^[Notes p.31.]
 

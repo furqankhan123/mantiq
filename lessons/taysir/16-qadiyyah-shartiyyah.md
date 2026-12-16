@@ -33,7 +33,7 @@ One proposition is accepted as a condition for the affirmation or negation of th
 
 ### مُنْفَصِلَة
 
-It judges that separation between the two is affirmed or denied. If separation is affirmed it is مُنْفَصِلَة مُوجِبَة ("this thing is either a tree or a stone"). If separation is denied it is مُنْفَصِلَة سَالِبَة: the book's example is "either the sun has risen or it is day", where the two can be together, so separation is denied.^[Taiseer p.29. The digest marks some of the footnotes on this example as [unclear].]
+It judges that separation between the two is affirmed or denied. If separation is affirmed it is مُنْفَصِلَة مُوجِبَة ("this thing is either a tree or a stone"). If separation is denied it is مُنْفَصِلَة سَالِبَة: an example is "either the sun has risen or it is day", where the two can be together, so separation is denied.^[Taiseer p.29. The digest marks some of the footnotes on this example as [unclear].]
 
 There are two divisions.
 

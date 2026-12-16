@@ -26,7 +26,7 @@ Between any universal and any other universal, exactly one of four relations hol
 4. **عُمُوم وَخُصُوص مِنْ وَجْه.** Each applies to some individuals of the other and not to others. حَيَوَان and أَبْيَض (white): حَيَوَان applies to some white things (a white cow) and not others (a white stone); أَبْيَض applies to some animals (a white cow) and not others (a black cow). Each is called عَامّ مِنْ وَجْه and خَاصّ مِنْ وَجْه.^[Taiseer p.23, footnote 3; Tashil p.29, footnotes 3-4. Tamreen p.33 gives paper and money.]
 
 ## Worked examples
-These are the book's own exercise pairs.^[Taiseer p.24 (exercise 12); Tashil p.29-30 (exercise 9).]
+These are the exercise pairs.^[Taiseer p.24 (exercise 12); Tashil p.29-30 (exercise 9).]
 - حَيَوَان and فَرَس: every horse is an animal, not every animal a horse: عُمُوم وَخُصُوص مُطْلَق.
 - إِنْسَان and حَجَر (stone): تَبَايُن.^[Tashil p.28, footnote 4.]
 - جِسْم and حِمَار (donkey): every donkey is a body, not every body a donkey: عُمُوم مُطْلَق, with جِسْم عَامّ.

@@ -24,7 +24,7 @@ The مَفْهُوم is what is in the mind. It is of two kinds. The جُزْئ�
 
 ### Six kinds of كُلِّيّ
 
-Six kinds of كُلِّيّ, by how many individuals exist outside the mind. The matn gives four groups, the last splitting into finite and infinite; the ḥāshiyah and the commentary spell out six:^[Mir p.30-31 matn; Mir p.31, ḥāshiyah 3; Notes p.50-51.]
+Six kinds of كُلِّيّ, by how many individuals exist outside the mind. There are four groups, the last splitting into finite and infinite, which makes six kinds:^[Mir p.30-31 matn; Mir p.31, ḥāshiyah 3; Notes p.50-51.]
 1. none is possible (a partner of Allah);
 2. possible but none exists (the عَنْقَاء, the phoenix);
 3. possible, only one exists, and another is impossible (the Necessary Being);
@@ -71,7 +71,7 @@ The حَقِيقَة (or مَاهِيَّة) is the parts that make a thing up; 
 
 ## Common confusions
 - "Has many individuals" is not part of the definition of كُلِّيّ: the first four kinds have none or one, and are still كُلِّيّ.^[Mir p.31, ḥāshiyah 3; Notes p.50-51.]
-- جُزْئِيّ here means a concept that blocks sharing; the ḥāshiyah explains the name by the universal being a part of the particular.^[Mir p.29, ḥāshiyah 5.]
+- جُزْئِيّ here means a concept that blocks sharing; the name is explained by the universal being a part of the particular.^[Mir p.29, ḥāshiyah 5.]
 - عَوَارِض versus تَشَخُّص: تَشَخُّص is an accident that distinguishes individuals of one reality.^[Notes p.52.]
 
 ## From the ḥāshiyah

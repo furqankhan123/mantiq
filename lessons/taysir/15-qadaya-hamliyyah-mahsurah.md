@@ -45,7 +45,7 @@ Together they are called the four quantified propositions.^[Tashil p.34.]
 - سَالِبَة جُزْئِيَّة: denied of some. "Some living beings are not human."^[Taiseer p.27-28 (the four examples); Tashil p.34 words the first and second as "every human is an animal" and "some animals are human".]
 
 ## Worked examples
-The book's exercise propositions, classified by the rules above.^[Taiseer p.28 and Tashil p.35 (exercise). The classifications are derived from the rules; the digests print no answers.]
+The exercise propositions, classified by the rules above.^[Taiseer p.28 and Tashil p.35 (exercise). The classifications are derived from the rules; the digests print no answers.]
 1. "Amr is in the mosque": حَمْلِيَّة, مُوجِبَة, مَخْصُوصَة (the subject is a specific person).
 2. "Animal is a genus": the subject is a universal and the judgement is on the concept: طَبْعِيَّة, like "man is a species".
 3. "No donkey is lifeless": مَحْصُورَة, سَالِبَة كُلِّيَّة.

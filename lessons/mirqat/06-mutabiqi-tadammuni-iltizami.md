@@ -21,11 +21,11 @@ Al-Mirqāt gives the same three,^[Mir p.18-19; Notes p.39.] and the example for 
 
 ### Why exactly three
 
-The ḥāshiyah says the restriction is rational: when a word signifies a meaning by convention, that meaning is either exactly what it is set for, or part of it, or outside it. No other possibility exists.^[Mir p.18, ḥāshiyah 5.]
+The restriction is rational: when a word signifies a meaning by convention, that meaning is either exactly what it is set for, or part of it, or outside it. No other possibility exists.^[Mir p.18, ḥāshiyah 5.]
 
 ### The conditions that guard each definition
 
-For correspondence, the matn says "the whole of what the word is set for", and the ḥāshiyah adds that the definition should read "insofar as it is set for it". Without that qualifier, a word like شَمْس set for the luminous body, with light as its lāzim, would seem to signify its light completely too.^[Mir p.19, ḥāshiyah 1.] For inclusion, the logicians require only understanding, not intention, of the part. The grammarians require intention, so for them such signification is not inclusion; the ḥāshiyah calls the logicians' view the truth.^[Mir p.19, ḥāshiyah 2.] For implication, the lāzim must be a mental one, so that conceiving the signified brings the external thing to mind; otherwise the word does not signify it.^[Mir p.19, ḥāshiyah 3.]
+For correspondence, the definition "the whole of what the word is set for" should read "insofar as it is set for it". Without that qualifier, a word like شَمْس set for the luminous body, with light as its lāzim, would seem to signify its light completely too.^[Mir p.19, ḥāshiyah 1.] For inclusion, the logicians require only understanding, not intention, of the part. The grammarians require intention, so for them such signification is not inclusion; the logicians' view is the truth.^[Mir p.19, ḥāshiyah 2.] For implication, the lāzim must be a mental one, so that conceiving the signified brings the external thing to mind; otherwise the word does not signify it.^[Mir p.19, ḥāshiyah 3.]
 
 ### How the three depend on each other
 
@@ -63,7 +63,7 @@ flowchart TD
 ## Common confusions
 - A لَازِم must be one the mind passes to from the thing the word is set for.^[Mir p.19, ḥāshiyah 3.]
 - Implication needs correspondence behind it, but correspondence does not need implication.^[Mir p.20.]
-- The matn's own examples (قَابِلُ الْعِلْم, صَنْعَةُ الْكِتَابَة) are lāzim in the general sense, not the specific sense; the ḥāshiyah notes this tension, and says the Imām's objection below turns on it.^[Mir p.19, ḥāshiyah 4, ending at the top of p.20.]
+- The matn's own examples (قَابِلُ الْعِلْم, صَنْعَةُ الْكِتَابَة) are lāzim in the general sense, not the specific sense; this creates a tension, and the Imām's objection below turns on it.^[Mir p.19, ḥāshiyah 4, ending at the top of p.20.]
 
 ## From the ḥāshiyah
 - **The Imām's objection.** Every meaning has some lāzim, at least that it is "not other than itself", so correspondence would never exist without implication. The reply: the lāzim meant is the manifest one in the specific sense, and "not other than it" is not that, since we often conceive meanings without "other" ever occurring to us.^[Mir p.20-21, matn and p.20 ḥāshiyah 5, 6.]

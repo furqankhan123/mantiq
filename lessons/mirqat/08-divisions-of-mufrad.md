@@ -99,7 +99,7 @@ D2 --> E["ʿurfī / sharʿī / iṣṭilāḥī"]
 ```
 
 ## Common confusions
-- The عَلَم is a one-meaning مُفْرَد, and the matn's examples include هَذَا and هُوَ; the ḥāshiyah says this is why it prefers the name "true particular".^[Mir p.24, ḥāshiyah 2.]
+- The عَلَم is a one-meaning مُفْرَد, and the matn's examples include هَذَا and هُوَ; this is why "true particular" is the preferred name.^[Mir p.24, ḥāshiyah 2.]
 - مُتَوَاطِئ does not mean "no difference at all": the application to four individuals exceeds that to one, but the difference excluded is that of priority, intensity or increase.^[Mir p.24, ḥāshiyah 3.]
 - مُشْتَرَك has several settings, مَنْقُول one setting plus a move, مَجَاز one setting plus an occasional second use.^[Mir p.25-26 matn.]
 - Do not mix a مُفْرَد's kinds with the مُرَكَّب's (lesson 09).

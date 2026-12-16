@@ -23,9 +23,9 @@ A حُجَّة is made when known assents (تَصْدِيقَات) are joined so
 
 A قِيَاس is a statement made of two or more propositions such that, if they are accepted, another proposition must also be accepted. That further proposition is the نَتِيجَة, and the propositions that make up the قِيَاس are the مُقَدِّمَات (premises).^[Taiseer p.39; Tashil p.48.] This holds whether or not the premises are actually true: if false premises are accepted, the conclusion still follows. "Every man is a donkey; every donkey is a stone" gives "every man is a stone".^[Taiseer p.39, footnotes 1-2.]
 
-### The book's standard example
+### The standard example
 
-Take the book's standard example:
+Take the standard example:
 
 - صُغْرَى: every human is living
 - كُبْرَى: every living thing is a body
@@ -45,7 +45,7 @@ Why is "every" (كُلّ) not the middle term, since it is separate from the أ�
 - "Some living things are horses; every horse neighs." حَدّ أَوْسَط: horse. صُغْرَى: some living things are horses.^[Taiseer p.41, exercise 3; the terms follow the rules above.]
 
 ## Common confusions
-- The صُغْرَى is defined as the premise holding the أَصْغَر, not as "the first premise". In the book's standard example it happens to come first.^[Taiseer p.39; Tashil p.49, footnote 1.]
+- The صُغْرَى is defined as the premise holding the أَصْغَر, not as "the first premise". In the standard example it happens to come first.^[Taiseer p.39; Tashil p.49, footnote 1.]
 - The أَصْغَر and أَكْبَر are fixed by the نَتِيجَة, not by the size of the words.^[Taiseer p.39: they are the subject and predicate of the conclusion.]
 - The middle term never appears in the نَتِيجَة.^[Taiseer p.39; Tashil p.49.]
 - A قِيَاس can have false premises and still give a conclusion that follows from them.^[Taiseer p.39, footnote 2.]

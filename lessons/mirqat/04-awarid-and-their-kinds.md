@@ -26,7 +26,7 @@ The pair is defined thus: عَرَض is what needs something else to stand and e
 **عَوَارِض ذَاتِيَّة (essential accidents)** have three kinds:^[Notes p.33.]
 1. بِالذَّات: reaching the thing directly. Example: surprise (تَعَجُّب) in a human being.^[Notes p.32-33.]
 2. بِالْجُزْء: reaching it through a part of it. Example: movement, which comes to a person by means of an animal or transport.^[Notes p.32-33.]
-3. أَمْر خَارِجِيّ: reaching it through an external thing. Example: laughter, which comes when something outside affects him.^[Notes p.32-33.] The ḥāshiyah adds that this external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
+3. أَمْر خَارِجِيّ: reaching it through an external thing. Example: laughter, which comes when something outside affects him.^[Notes p.32-33.] This external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
 
 ### Extraneous accidents
 
@@ -34,7 +34,7 @@ The pair is defined thus: عَرَض is what needs something else to stand and e
 
 ### The principle behind the division
 
-The ḥāshiyah states the principle behind this: something can befall a thing intrinsically, to itself or to its part, or through an external thing; the external thing may be equal, more general, more specific or disjoint. The first three routes (itself, part, equal external) give essential accidents; the last three give extraneous ones. A science investigates the essential accidents of its subject.^[Mir p.15, ḥāshiyah 3.]
+The principle behind this: something can befall a thing intrinsically, to itself or to its part, or through an external thing; the external thing may be equal, more general, more specific or disjoint. The first three routes (itself, part, equal external) give essential accidents; the last three give extraneous ones. A science investigates the essential accidents of its subject.^[Mir p.15, ḥāshiyah 3.]
 
 ## Matn
 
@@ -49,7 +49,7 @@ The ḥāshiyah states the principle behind this: something can befall a thing i
 - The subject of medicine is the human body; it studies the body's essential accidents.^[Mir p.15, matn.]
 
 ## Common confusions
-- The example "laughter" is used both for the essential accident through an external thing and, under the extraneous kinds, for the more specific external thing. The route is not explained in each case, so do not memorise the example alone; test the route (equal, more general, more specific or disjoint) as the ḥāshiyah states it.^[Notes p.33; Mir p.15, ḥāshiyah 3.]
+- The example "laughter" is used both for the essential accident through an external thing and, under the extraneous kinds, for the more specific external thing. The route is not explained in each case, so do not memorise the example alone; test the route (equal, more general, more specific or disjoint) as the principle above states it.^[Notes p.33; Mir p.15, ḥāshiyah 3.]
 - This is a different question from Taysir 08's "inside or outside the reality". There the question is whether something is part of a thing's حَقِيقَة; here it is about the route by which an accident reaches the thing, and about what a science studies.^[Derived from the two lessons, not stated in the book.]
 
 ## From the ḥāshiyah

@@ -47,7 +47,7 @@ Every science has three matters. The subject is what is investigated in it for i
 
 #### Appendices
 
-The book ends with short distinctions between pairs of terms.^[Notes p.131-133.]
+The text ends with short distinctions between pairs of terms.^[Notes p.131-133.]
 
 ## Diagram
 ```mermaid

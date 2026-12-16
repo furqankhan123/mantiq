@@ -31,7 +31,7 @@ The فَصْل has a relation to the species and a relation to the genus.^[Mir p
 1. Every constitutive of a higher term is constitutive of the lower. قَابِل لِلْأَبْعَاد constitutes جِسْم مُطْلَق, and so it constitutes جِسْم نَامِي, حَيَوَان and إِنْسَان. نَامِي constitutes جِسْم نَامِي and also حَيَوَان and إِنْسَان; حَسَّاس and مُتَحَرِّك بِالْإِرَادَة constitute حَيَوَان and likewise إِنْسَان. But not every constitutive of the lower constitutes the higher: نَاطِق constitutes إِنْسَان and not حَيَوَان.^[Mir p.39-40, matn; Notes p.64.]
 2. Every differentia that divides the lower genus divides the higher. نَاطِق divides حَيَوَان, and in the same way it divides جِسْم مُطْلَق. But not every divider of the higher divides the lower: حَسَّاس divides جِسْم نَامِي into the sensitive and the non-sensitive growing body, yet does not divide حَيَوَان, because every animal is sensitive and there is no non-sensitive animal.^[Mir p.40, matn; Notes p.64.]
 
-The ḥāshiyah explains the second ruling: dividing the lower means realizing the lower within a species, and wherever the lower is realized the higher is realized there too.^[Mir p.40, ḥāshiyah 1.]
+The reason for the second ruling: dividing the lower means realizing the lower within a species, and wherever the lower is realized the higher is realized there too.^[Mir p.40, ḥāshiyah 1.]
 
 ## Matn
 
