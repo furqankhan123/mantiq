@@ -5,7 +5,7 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| عَرَض | ʿaraḍ | accident: that which requires something else to stand and exist (e.g. fever)^[Notes p.32-33.] |
+| عَرَض | ʿaraḍ | accident: that which requires something else to stand and exist (e.g. fever)^[Notes p.32.] |
 | مَعْرُوض | maʿrūḍ | the bearer: that which stands and exists on its own (the person who has the fever) |
 | عَوَارِض ذَاتِيَّة | ʿawāriḍ dhātiyyah | essential (intrinsic) accidents: those that reach a thing through itself, through its part, or through an equal external thing |
 | عَوَارِض غَرِيبَة | ʿawāriḍ gharībah | extraneous accidents: those that reach a thing through a more general, more specific or disjoint external thing |
@@ -15,18 +15,18 @@
 | مَوْضُوع الْعِلْم | mawḍūʿ al-ʿilm | subject of a science: that whose essential accidents are investigated in it |
 
 ## Explanation
-[Taysir 08](../taysir/08-haqiqah-mahiyyah-awarid.md) used عَوَارِض for whatever lies outside the reality (حَقِيقَة) of a thing, such as being fair or learned. Here Al-Mirqāt uses the idea in a second, technical way that decides what a science may discuss.
+[Taysir 08](../taysir/08-haqiqah-mahiyyah-awarid.md) used عَوَارِض for whatever lies outside the reality (حَقِيقَة) of a thing, such as being fair or learned. Here Al-Mirqāt uses the idea in a second, technical way that decides what a science may discuss.^[Mir p.15, ḥāshiyah 3.]
 
 ### عَرَض and مَعْرُوض
 
-The pair is defined thus: عَرَض is what needs something else to stand and exist; مَعْرُوض is what stands on its own. A fever (عَرَض) needs a person (مَعْرُوض) to exist. The عَوَارِض then divide into two.^[Notes p.32-33.]
+The pair is defined thus: عَرَض is what needs something else to stand and exist; مَعْرُوض is what stands on its own. A fever (عَرَض) needs a person (مَعْرُوض) to exist.^[Notes p.32.] The عَوَارِض then divide into two.^[Notes p.33.]
 
 ### Essential accidents
 
 **عَوَارِض ذَاتِيَّة (essential accidents)** have three kinds:^[Notes p.33.]
-1. بِالذَّات: reaching the thing directly. Example: surprise (تَعَجُّب) in a human being.^[Notes p.32-33.]
-2. بِالْجُزْء: reaching it through a part of it. Example: movement, which comes to a person by means of an animal or transport.^[Notes p.32-33.]
-3. أَمْر خَارِجِيّ: reaching it through an external thing. Example: laughter, which comes when something outside affects him.^[Notes p.32-33.] This external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
+1. بِالذَّات: reaching the thing directly. Example: surprise (تَعَجُّب) in a human being.^[Notes p.33.]
+2. بِالْجُزْء: reaching it through a part of it. Example: movement, which comes to a person by means of an animal or transport.^[Notes p.33.]
+3. أَمْر خَارِجِيّ: reaching it through an external thing. Example: laughter, which comes when something outside affects him.^[Notes p.33.] This external thing is one that is equal to the subject.^[Mir p.15, ḥāshiyah 3.]
 
 ### Extraneous accidents
 

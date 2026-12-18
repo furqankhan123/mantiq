@@ -21,11 +21,11 @@
 
 ### What is a تَصْدِيق made of?
 
-Mir states two views. According to the philosophers (الْحُكَمَاء), تَصْدِيق is the judgement accompanying the conceptions, so the three conceptions are a condition of it but not part of it. Imām al-Rāzī says it is the whole of the judgement together with the conceptions of the sides. For "Zayd is standing" you have three items of knowledge: Zayd, the meaning of "standing", and the linking meaning.^[Mir p.8.] The philosopher says تَصْدِيق is only the perception of the link; the Imām says it is all three.^[Mir p.9; Notes p.31.]
+There are two views. According to the philosophers (الْحُكَمَاء), تَصْدِيق is the judgement accompanying the conceptions, so the three conceptions are a condition of it but not part of it. Imām al-Rāzī says it is the whole of the judgement together with the conceptions of the sides. For "Zayd is standing" you have three items of knowledge: Zayd, the meaning of "standing", and the linking meaning.^[Mir p.8.] The philosopher says تَصْدِيق is only the perception of the link; the Imām says it is all three.^[Mir p.9; Notes p.31.]
 
 ### Reflection
 
-نَظَر is تَرْتِيبُ أُمُورٍ مَعْلُومَةٍ لِيَتَأَدَّى إِلَى تَحْصِيلِ الْمَجْهُول: arranging known matters so that they lead to the unknown.^[Mir p.10.] The arranged form of conceptions is the مُعَرِّف, also called قَوْل شَارِح; the arranged form of assents is the حُجَّة or دَلِيل.^[Notes p.31.] For example, "the world changes" and "whatever changes is originated" lead to "the world is originated".^[Mir p.10.]
+نَظَر is تَرْتِيبُ أُمُورٍ مَعْلُومَةٍ لِيَتَأَدَّى إِلَى تَحْصِيلِ الْمَجْهُول: arranging known matters so that they lead to the unknown.^[Mir p.10.] The arranged form of conceptions is the مُعَرِّف, also called قَوْل شَارِح; the arranged form of assents is the حُجَّة or دَلِيل.^[Notes p.31.] For example, "the world changes" and "whatever changes is originated" lead to "the world is originated".^[Mir p.10, ḥāshiyah 1; Mir p.11.]
 
 ### Why logic is needed
 

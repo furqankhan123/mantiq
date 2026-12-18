@@ -34,7 +34,7 @@ Each kind has examples:^[Mir p.17.]^[Notes p.36-38.]
 - لَفْظِيَّة طَبْعِيَّة: the sound "أُحْ" for chest pain.
 - لَفْظِيَّة عَقْلِيَّة: a word like "دَيْز" heard from behind a wall, signifying that a speaker is there.
 - غَيْر لَفْظِيَّة وَضْعِيَّة: the four دَوَالّ (lines, knots, signs, gestures).
-- غَيْر لَفْظِيَّة طَبْعِيَّة: a horse's neighing for water and pasture (Mir); another is the redness of the face for guilt.^[Notes p.36-38.]
+- غَيْر لَفْظِيَّة طَبْعِيَّة: a horse's neighing for water and pasture;^[Mir p.17.] another is the redness of the face for guilt.^[Notes p.38.]
 - غَيْر لَفْظِيَّة عَقْلِيَّة: smoke for fire.
 
 The four دَوَالّ are as follows. Lines on roads and car parks; knots (عُقُود), by which Arab traders signalled a price on their fingers; signs (نُصُب), such as a stop sign; and gestures (إِشَارَات), such as a finger on the lips for "be quiet".^[Notes p.37-38.]

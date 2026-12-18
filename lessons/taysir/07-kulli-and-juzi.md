@@ -38,11 +38,11 @@ The standard logic books use a stricter wording. The كُلِّيّ is that whos
 6. More examples: book, mosque, pen, wall, cap are كُلِّيّ; my book, this mosque, my pen, my watch, Shahid's cap are جُزْئِيّ.^[Tamreen p.27, exercise on lesson 10. No answer key is printed; the classification applies the rule above.]
 
 ## Common confusions
-- A كُلِّيّ does not need many real individuals. Whether sharing is possible in thought is what counts.
-- A جُزْئِيّ here is not "a part". It is the opposite of كُلِّيّ: a concept for a single thing.
-- "جُزْئِيَّات" (the things under a كُلِّيّ) is a different idea from جُزْئِيّ (the kind of concept), though they share a root.
-- Adding "this" or "my" changes a كُلِّيّ into a جُزْئِيّ.
-- Do not mix this with مُفْرَد/مُرَكَّب (Lesson 06), which classifies the expression, not the meaning.
+- A كُلِّيّ does not need many real individuals. Whether sharing is possible in thought is what counts.^[Tashil p.20, footnote 1; Taiseer p.16, footnote 3.]
+- A جُزْئِيّ here is not "a part". It is the opposite of كُلِّيّ: a concept for a single thing.^[Taiseer p.16.]
+- "جُزْئِيَّات" (the things under a كُلِّيّ) is a different idea from جُزْئِيّ (the kind of concept), though they share a root.^[Taiseer p.16, where both terms are defined; the contrast is drawn from the two definitions.]
+- Adding "this" or "my" changes a كُلِّيّ into a جُزْئِيّ.^[Taiseer p.17, footnote 1.]
+- Do not mix this with مُفْرَد/مُرَكَّب (Lesson 06), which classifies the expression, not the meaning.^[Taiseer p.15 (مُفْرَد) and p.16 (كُلِّيّ); the contrast is drawn from the two definitions, not stated in the book.]
 
 ## Check yourself
 :::question

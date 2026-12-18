@@ -25,14 +25,14 @@ Example: you know حَيَوَان and نَاطِق. Combining them as حَيَ�
 
 ### The four kinds of مُعَرِّف
 
-The مُعَرِّف has four kinds, according to which universals it is built from (genus, differentia or proprium; lesson 9) and whether the genus is proximate or remote (lesson 11). For إِنْسَان, حَيَوَان is the proximate genus, جِسْم (or جِسْم نَامِي) a remote genus, نَاطِق the proximate differentia and ضَاحِك (able to laugh) the proprium.
+The مُعَرِّف has four kinds, according to which universals it is built from (genus, differentia or proprium; lesson 9) and whether the genus is proximate or remote (lesson 11).^[Taiseer p.24-25; Tashil p.30-31.] For إِنْسَان, حَيَوَان is the proximate genus, جِسْم (or جِسْم نَامِي) a remote genus, نَاطِق the proximate differentia and ضَاحِك (able to laugh) the proprium.
 
 - **حَدّ تَامّ** is made of the proximate genus and the proximate differentia of the thing defined. Example: حَيَوَان نَاطِق.^[Taiseer p.24; Tashil p.30, footnote 3; Tamreen p.34.]
 - **حَدّ نَاقِص** is made of a remote genus and the proximate differentia, or of the proximate differentia alone. Example: جِسْم نَاطِق, or only نَاطِق.^[Taiseer p.24; Tashil p.30, footnotes 4-5. Taiseer p.24, footnote 6 remarks that the printed wording of this definition is loose, and the digest marks it partly unclear; the reading given agrees with Tashil and Tamreen.]
 - **رَسْم تَامّ** is made of the proximate genus and the proprium. Example: حَيَوَان ضَاحِك.^[Taiseer p.25; Tashil p.31, footnote 1; Tamreen p.34.]
 - **رَسْم نَاقِص** is made of a remote genus and the proprium, or of the proprium alone. Example: جِسْم ضَاحِك, or only ضَاحِك.^[Taiseer p.25; Tashil p.31, footnotes 2-3; Tamreen p.34.]
 
-So a حَدّ uses the differentia and a رَسْم uses the proprium. "Complete" means the genus is the proximate one; "incomplete" means the genus is remote or absent.
+So a حَدّ uses the differentia and a رَسْم uses the proprium. "Complete" means the genus is the proximate one; "incomplete" means the genus is remote or absent.^[Taiseer p.24-25; Tashil p.30, footnotes 3-4; p.31, footnotes 1-2.]
 
 ### The exercises
 
@@ -45,9 +45,9 @@ The exercises give eleven expressions and ask for the kind of each. In items 10 
 4. **Exercise item 7: جِسْم نَاهِق (braying body).** نَاهِق is the donkey's proximate differentia and جِسْم a remote genus, so this is حَدّ نَاقِص.^[Taiseer p.25, exercise 7; Tamreen p.30. Derived from the rules above; the digests print no answer.]
 
 ## Common confusions
-- حَدّ versus رَسْم is decided by differentia versus proprium, not by whether the expression "sounds" complete.
-- جِسْم ضَاحِك and ضَاحِك alone are both رَسْم نَاقِص: the proprium alone never makes a رَسْم تَامّ.
-- The مُعَرِّف gives a conception (تَصَوُّر). Reaching an unknown assent is the work of the next lesson.
+- حَدّ versus رَسْم is decided by differentia versus proprium, not by whether the expression "sounds" complete.^[Taiseer p.24-25; Tashil p.30-31.]
+- جِسْم ضَاحِك and ضَاحِك alone are both رَسْم نَاقِص: the proprium alone never makes a رَسْم تَامّ.^[Tashil p.31, footnotes 2-3.]
+- The مُعَرِّف gives a conception (تَصَوُّر). Reaching an unknown assent is the work of the next lesson.^[Taiseer p.24 (known conceptions give an unknown conception); p.26 (known assents give an unknown assent).]
 
 ## Check yourself
 :::question

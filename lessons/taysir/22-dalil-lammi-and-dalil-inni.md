@@ -40,12 +40,12 @@ Other logic books treat the two as kinds of demonstrative قِيَاس (قِيَ
 3. From the existence of fire to the existence of heat, and from ice to coolness: cause to effect, **لِمِّيّ**.^[Tamreen p.60.]
 4. From smoke to fire, and from weeping to grief: sign to cause, **إِنِّيّ**.^[Tamreen p.60.]
 
-Method: ask whether the middle term actually brings about the major term in the world. If yes, لِمِّيّ. If it only tells us the conclusion is true, إِنِّيّ.
+Method: ask whether the middle term actually brings about the major term in the world. If yes, لِمِّيّ. If it only tells us the conclusion is true, إِنِّيّ.^[Derived from the two definitions, Taiseer p.46 (لِمِّيّ) and p.47 (إِنِّيّ); not stated in these words.]
 
 ## Common confusions
 - **Do not judge by the order of the premises.** Both sunlight examples have the same shape. The difference is in the real relation between the middle term and the major term.^[Taiseer p.46-47; Tashil p.54.]
-- **Naming mix-up in the digests.** The English glosses in the digests ("quia", "propter quid") are reversed in one place.^[The Tashil digest pairs دَلِيل لِمِّيّ with "quia" and دَلِيل إِنِّيّ with "propter quid", which is reversed relative to the Taiseer digest and to the definitions in all three books; this lesson follows the definitions. The page image was not checked.]
-- **لِمِّيّ and إِنِّيّ are about the middle term only.** The conclusion can be true in both cases; the difference is whether the middle term explains it in reality.
+- **Naming mix-up in the digests.** The English glosses in the digests ("quia", "propter quid") are reversed in one place.^[The Tashil digest pairs دَلِيل لِمِّيّ with "quia" and دَلِيل إِنِّيّ with "propter quid", which is reversed relative to the Taiseer digest and to the definitions in all three books; this lesson follows the definitions. The Tashil p.54 page image prints the Urdu definitions only, and they match this lesson.]
+- **لِمِّيّ and إِنِّيّ are about the middle term only.** The conclusion can be true in both cases; the difference is whether the middle term explains it in reality.^[Derived from the two sunlight examples, Taiseer p.46 and p.47 (both conclusions are true), not stated in these words.]
 
 ## Check yourself
 :::question

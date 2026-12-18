@@ -12,7 +12,7 @@
 | مُعَرِّف | muʿarrif | definition (for contrast) |
 
 ## Explanation
-The first part of the course (lessons 1 to 13) was about تَصَوُّرَات, conceptions. Lesson 13 showed how to reach an unknown conception: arrange known conceptions into a مُعَرِّف. The second part is about تَصْدِيقَات, assents, and it begins with the same question one level up: how do we reach an unknown assent?
+The first part of the course (lessons 1 to 13) was about تَصَوُّرَات, conceptions. Lesson 13 showed how to reach an unknown conception: arrange known conceptions into a مُعَرِّف. The second part is about تَصْدِيقَات, assents, and it begins with the same question one level up: how do we reach an unknown assent?^[Taiseer p.24 (lesson 13), p.26 (heading and lesson 1 of Part 2).]
 
 A footnote on the heading explains the word: تَصْدِيقَات is the plural of تَصْدِيق, and because the singular is not a rational being, the plural takes the أَلِف-تَاء ending.^[Taiseer p.26, footnote 1 (partly unclear in the digest).]
 
@@ -24,7 +24,7 @@ Example: we know that man is a living thing, and we know that every living thing
 
 ### The parallel with lesson 13
 
-The parallel with lesson 13 is exact:
+The parallel with lesson 13 is exact:^[Taiseer p.24; p.26.]
 
 | | Starts from | Reaches | Name of the known material |
 |---|---|---|---|
@@ -39,9 +39,9 @@ The plural "known assents" matters: a حُجَّة is built from two or more ass
 3. **Contrast.** Joining حَيَوَان and نَاطِق to learn إِنْسَان is a مُعَرِّف (conceptions), not a حُجَّة (assents).^[Taiseer p.24 (lesson 13) against p.26.]
 
 ## Common confusions
-- A حُجَّة gives an unknown assent; a مُعَرِّف gives an unknown conception.
+- A حُجَّة gives an unknown assent; a مُعَرِّف gives an unknown conception.^[Taiseer p.24; p.26.]
 - حُجَّة and دَلِيل are two names for the same thing; the conclusion is not part of the حُجَّة, it is what is learned from it.^[Tashil p.32.]
-- "Known" means the assents are already accepted. No particular arrangement of them is required in this lesson.
+- "Known" means the assents are already accepted.^[Taiseer p.26.] No particular arrangement of them is required in this lesson.
 
 ## Check yourself
 :::question

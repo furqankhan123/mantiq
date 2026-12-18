@@ -39,14 +39,14 @@ Only بُرْهَان is reliable: it alone gives certainty, and only the بُر
 
 ### The six self-evident premises
 
-There are six kinds of self-evident (بَدِيهِيّ) premise:^[Taiseer p.48-49; Tashil p.55-57; Tamreen p.62.]
+There are six kinds of self-evident (بَدِيهِيّ) premise:^[Taiseer p.48; Tashil p.55; Tamreen p.62.]
 
-- **أَوَّلِيَّات:** accepted as soon as subject and predicate are understood, with no proof needed. Example: the whole is greater than its part.
-- **فِطْرِيَّات:** the proof is never absent from the mind once the proposition is conceived. Example: four is even, because it divides into two equal halves; three is odd.
-- **حَدْسِيَّات:** the mind moves to the proof in one instant, without joining premises. Example: a learned mufti is asked how many buckets must be drawn from a well in which a rat has fallen, and replies at once that three must be drawn.^[Taiseer p.49.]
-- **مُشَاهَدَات:** known through the outer or inner senses. Examples: the sun is bright (sight); one feels hunger or thirst (inner sense).
-- **تَجْرِيبِيَّات:** known after repeated observation. Example: the violet flower (گُلِ بَنَفْشَة) helps colds.
-- **مُتَوَاتِرَات:** known from reports by so many people that their agreement on a falsehood is impossible. Example: Muhammad (peace be upon him) is the last prophet.
+- **أَوَّلِيَّات:** accepted as soon as subject and predicate are understood, with no proof needed. Example: the whole is greater than its part.^[Taiseer p.48; Tashil p.55; Tamreen p.62.]
+- **فِطْرِيَّات:** the proof is never absent from the mind once the proposition is conceived. Example: four is even, because it divides into two equal halves; three is odd.^[Taiseer p.48; Tashil p.55; Tamreen p.62.]
+- **حَدْسِيَّات:** the mind moves to the proof in one instant, without joining premises. Example: a learned mufti is asked how many buckets must be drawn from a well in which a rat has fallen, and replies at once that three must be drawn.^[Taiseer p.48 (definition) and p.49 (the mufti example); Tashil p.56; Tamreen p.62.]
+- **مُشَاهَدَات:** known through the outer or inner senses. Examples: the sun is bright (sight); one feels hunger or thirst (inner sense).^[Taiseer p.49; Tashil p.56; Tamreen p.62.]
+- **تَجْرِيبِيَّات:** known after repeated observation. Example: the violet flower (گُلِ بَنَفْشَة) helps colds.^[Taiseer p.49; Tashil p.57; Tamreen p.62.]
+- **مُتَوَاتِرَات:** known from reports by so many people that their agreement on a falsehood is impossible. Example: Muhammad (peace be upon him) is the last prophet.^[Taiseer p.49 (definition); Tashil p.57 (the last-prophet example); Tamreen p.62.]
 
 ## Worked examples
 1. "This is fire; every fire is hot." The premises are certain: **بُرْهَانِيّ**.^[Tamreen p.63, exercise E1 (no answer printed; the label follows the definition on p.60).]
@@ -56,8 +56,8 @@ There are six kinds of self-evident (بَدِيهِيّ) premise:^[Taiseer p.48-
 5. Seeing a picture of a lion, one says: "this is a lion; every lion roars; so this roars." The middle term is used in two senses: **سَفْسَطِيّ**.^[Tamreen p.63, exercise E10 (no answer printed; the label follows the picture-of-a-horse example in Taiseer p.50 and Tashil p.58).]
 
 ## Common confusions
-- **Form vs matter.** The same form (for example the first figure) can carry any of the five matters; certainty depends on the matter.^[Taiseer p.47-48; Tashil p.55.]
-- **The same type has different examples.** For حَدْسِيَّات, one example is the mufti and the rat in the well; another is the grammarians' verdict that Zayd in "Zayd came" is nominative because he is the agent; another is a grammar expert saying that مَسَاجِد is a plural of a plural. For مُتَوَاتِرَات, examples include "Calcutta is a big city", the finality of prophethood with "Karachi is a large city", and the Qurʾān being the word of Allah. The types, not the examples, are the definitions.^[Taiseer p.49 (mufti; Calcutta); Tashil p.56-57 (grammarians' verdict; prophethood and Karachi); Tamreen p.62 (grammar expert; the Qurʾān).]
+- **Form vs matter.** The same form (for example the first figure) can carry any of the five matters; certainty depends on the matter.^[Taiseer p.47 (form and matter) and p.48 (the five kinds); Tashil p.55. The point that one form can carry any matter is derived from these definitions, not stated in these words.]
+- **The same type has different examples.** For حَدْسِيَّات, one example is the mufti and the rat in the well; another is the grammarians' verdict that Zayd in "Zayd came" is nominative because he is the agent; another is a grammar expert saying that مَسَاجِد is a plural of a plural. For مُتَوَاتِرَات, examples include "Calcutta is a big city", the finality of prophethood with "Karachi is a large city", and the Qurʾān being the word of Allah. The types, not the examples, are the definitions.^[Taiseer p.49 (mufti; Calcutta); Tashil p.56 (grammarians' verdict) and p.57 (prophethood and Karachi); Tamreen p.62 (grammar expert; the Qurʾān).]
 - **فِطْرِيَّات wording.** The evidence never leaves the mind; put another way, the proposition is accepted with a proof, but the proof comes to mind along with it. These agree in substance.^[Taiseer p.48 gives the first wording; Tashil p.55 the second.]
 - **Observed truths have two sub-kinds.** What is known through the outer senses (the sun is bright) is called حِسِّيَّات, and what is known through the inner senses (I am thirsty) is called وِجْدَانِيَّات.^[Tashil p.56, footnotes 4-7.]
 

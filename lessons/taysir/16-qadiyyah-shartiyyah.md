@@ -20,7 +20,7 @@
 ## Explanation
 A قَضِيَّة شَرْطِيَّة is a proposition made by joining two propositions. "If the sun rises, it will be day": "the sun rises" is one proposition and "it will be day" is the other. The first is called the مُقَدَّم and the second the تَالِي.^[Taiseer p.28; Tashil p.35.]
 
-It has two kinds.
+It has two kinds.^[Taiseer p.29; Tashil p.35.]
 
 ### مُتَّصِلَة
 
@@ -57,10 +57,10 @@ There are two divisions.
 6. "If Nafees is a scholar, Saeed is ignorant": مُتَّصِلَة اتِّفَاقِيَّة, because Nafees being a scholar does not require Saeed to be ignorant.^[Tamreen p.42.]
 
 ## Common confusions
-- مَانِعَة الْجَمْع versus مَانِعَة الْخُلُوّ: the first allows both absent, the second allows both present. حَقِيقِيَّة allows neither.
-- عِنَادِيَّة/اتِّفَاقِيَّة and حَقِيقِيَّة/مَانِعَة الْجَمْع/مَانِعَة الْخُلُوّ are two separate divisions of مُنْفَصِلَة, not one.
+- مَانِعَة الْجَمْع versus مَانِعَة الْخُلُوّ: the first allows both absent, the second allows both present. حَقِيقِيَّة allows neither.^[Taiseer p.30-31.]
+- عِنَادِيَّة/اتِّفَاقِيَّة and حَقِيقِيَّة/مَانِعَة الْجَمْع/مَانِعَة الْخُلُوّ are two separate divisions of مُنْفَصِلَة, not one.^[Taiseer p.30-31.]
 - اتِّفَاقِيَّة does not mean the proposition is false; it means there is no necessary link.^[Derived from the definition on Taiseer p.30, not stated in those words.]
-- مُنْفَصِلَة سَالِبَة denies separation, so its parts can hold together.
+- مُنْفَصِلَة سَالِبَة denies separation, so its parts can hold together.^[Taiseer p.29.]
 
 ## Check yourself
 :::question

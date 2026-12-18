@@ -53,7 +53,7 @@ Placement of the middle term (M):
 | Third | M is the subject | M is the subject |
 | Fourth | M is the subject | M is the predicate |
 
-Productive moods (A = universal affirmative, I = particular affirmative, E = universal negative, O = particular negative; minor first, then major)^[First figure: Notes p.106 for the first two examples and Mir p.76-77, matn for the other two. Second figure: Notes p.107.]:
+Productive moods (A = universal affirmative, I = particular affirmative, E = universal negative, O = particular negative; minor first, then major)^[First figure: Notes p.106 for the first two examples, Mir p.76, matn for the third, and Mir p.76-77, matn for the fourth (it crosses the page break). Second figure: Notes p.107.]:
 
 | Figure | Minor | Major | Conclusion | Example |
 |---|---|---|---|---|

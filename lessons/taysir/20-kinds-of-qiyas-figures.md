@@ -35,12 +35,12 @@ A قِيَاس is either اِسْتِثْنَائِيّ or اِقْتِرَان�
 
 ### قِيَاس اِسْتِثْنَائِيّ
 
-It is made of two propositions. The first is conditional (شَرْطِيَّة), the second is categorical (حَمْلِيَّة) and usually begins with "but" (لٰكِن). The conclusion, or its contradictory, is stated in the قِيَاس.^[Taiseer p.42-44; Tashil p.51; Tamreen p.56.]
+It is made of two propositions. The first is conditional (شَرْطِيَّة), the second is categorical (حَمْلِيَّة) and usually begins with "but" (لٰكِن).^[Taiseer p.42; Tashil p.51; Tamreen p.56.] The conclusion, or its contradictory, is stated in the قِيَاس.^[Taiseer p.44 (top of the page); Tashil p.51; Tamreen p.56.]
 
 - "If the sun has risen, the day exists; **but** the sun has risen; so the day exists." The conclusion "the day exists" is already stated in the first premise, as its consequent.^[Taiseer p.42; Tashil p.51; Tamreen p.56.]
 - "If the sun has risen, the day exists; **but** the day does not exist; so the sun has not risen." Here the contradictory of the conclusion, "the sun has risen", is stated as the antecedent.^[Tashil p.51 and footnotes 1-2; Tamreen p.56.]
 
-Ten such examples are given, with connected and disjunctive conditional premises (a number is even or odd; a thing is a stone or a tree), and tells the reader to compare their conclusions one by one.^[Taiseer p.42-43. The digest marks parts of these pages [partly unclear], so this lesson states no further rules from them.]
+Ten such examples are given, with connected and disjunctive conditional premises (a number is even or odd; a thing is a stone or a tree), and the reader is told to compare their conclusions one by one.^[Taiseer p.42-43. The digest marks parts of these pages [partly unclear], so this lesson states no further rules from them.]
 
 ### قِيَاس اِقْتِرَانِيّ
 
@@ -52,7 +52,7 @@ The word "but" is absent, and neither the conclusion nor its contradictory is st
 - "If the month is complete, salary will be paid; but the month is not complete." A conditional first premise, then "but": اِسْتِثْنَائِيّ.^[Tamreen p.57, exercise 9.]
 
 ## Common confusions
-- A conditional first premise is not enough on its own. An اِسْتِثْنَائِيّ قِيَاس also has "but", and the conclusion or its contradictory is stated.
+- A conditional first premise is not enough on its own. An اِسْتِثْنَائِيّ قِيَاس also has "but", and the conclusion or its contradictory is stated.^[Taiseer p.44 (top of the page); Tashil p.51; Tamreen p.56.]
 - Do not judge the figure by which premise comes first on the page. Look at the role (subject or predicate) of the middle term in each premise.^[Taiseer p.40, footnote 1.]
 - The word كُلّ (every) is not the middle term even though it repeats: the middle term must be a subject or a predicate, and كُلّ is a quantifier.^[Tashil p.49, question and answer.]
 

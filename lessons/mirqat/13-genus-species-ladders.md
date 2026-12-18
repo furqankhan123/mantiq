@@ -83,7 +83,7 @@ The two ladders for the chain:^[Notes p.61-62; Mir p.35-38.]
 | حَيَوَان | جِنْس سَافِل | نَوْع مُتَوَسِّط |
 | إِنْسَان | (a species) | نَوْع سَافِل |
 
-The nine accidental categories:^[Notes p.59-60; Mir p.36-37, ḥāshiyah 3-7.]
+The nine accidental categories:^[Notes p.59-60; Mir p.36, ḥāshiyah 3-4; Mir p.37, ḥāshiyah 1-7.]
 
 | Category | Meaning |
 |---|---|
@@ -111,7 +111,7 @@ A --> B --> C --> D --> E --> Z
 ^[Notes p.61; Mir p.35, ḥāshiyah 3; Mir p.34, ḥāshiyah 6 for the individual under the lowest species.]
 
 ## Common confusions
-- Highest, middle and lowest are relative to the ladder, not absolute labels of a word.
+- Highest, middle and lowest are relative to the ladder, not absolute labels of a word.^[Mir p.36, ḥāshiyah 1; Mir p.38, ḥāshiyah 1.]
 - "Lowest genus" is حَيَوَان, yet it is a middle species; do not carry the words from one ladder to the other.^[Notes p.60-62.]
 - Real species versus relational species: a relational species can be a genus (حَيَوَان); a real species may be too simple for the other sense (the point).^[Mir p.35, ḥāshiyah 2.]
 - The ten categories are not a topic of the science; do not memorize them as logic.^[Notes p.58; Mir p.36, ḥāshiyah 2.]

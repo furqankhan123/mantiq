@@ -35,7 +35,7 @@ An error of matter arises when the meanings, arranged one way, are true but form
 
 #### Material fallacies
 
-They include: taking the image of a thing for the thing; taking part of the cause for the cause; applying priority where the cases differ; carelessness about the aspect under which a predicate applies; "the similar of a similar is similar"; and taking a privation for a contrary or contradictory.^[Mir p.105, matn; Mir p.106, matn; Mir p.107, matn; Mir p.108, matn; Notes p.127-128.] A famous fallacy is "the unknown cannot be obtained". It is answered thus: the sought thing is known in one respect and unknown in another, like a runaway slave whose person is known but whose place is not.^[Mir p.108, matn and ḥāshiyah 3; Notes p.128.]
+They include: taking the image of a thing for the thing; taking part of the cause for the cause; applying priority where the cases differ; carelessness about the aspect under which a predicate applies; "the similar of a similar is similar"; and taking a privation for a contrary or contradictory.^[Mir p.106, matn (the image of a thing); Mir p.107, matn (part of the cause, priority, the aspect, "the similar of a similar"); Mir p.108, matn (privation); Notes p.127-128.] A famous fallacy is "the unknown cannot be obtained". It is answered thus: the sought thing is known in one respect and unknown in another, like a runaway slave whose person is known but whose place is not.^[Mir p.108, matn and ḥāshiyah 3; Notes p.128.]
 
 #### Formal fallacies
 
@@ -116,7 +116,7 @@ M --> M2["form — صُورَة"]
 - "Man has hair; every hair grows; so man grows": the middle term "has hair" is not the whole subject of the major.^[Mir p.104, matn; Notes p.126.]
 - "The wind cannot be seen; everything that cannot be seen has no body; so the wind has no body": a false premise taken as certain.^[Notes p.123.]
 - "The one sitting in the ship is moving; every moving thing does not stay in one place": "moving" is accidental motion in the minor and essential motion in the major.^[Mir p.103, matn and ḥāshiyah 3; Notes p.126.]
-- "It is fire, and every fire burns, so it burns", said of the image of fire: an image taken for the thing. The deniers of mental existence argued this way; the answer is that burning belongs to external existence, not to shadow existence.^[Mir p.106, matn; Mir p.107, matn and ḥāshiyah 1-2; Notes p.127.]
+- "It is fire, and every fire burns, so it burns", said of the image of fire: an image taken for the thing. The deniers of mental existence argued this way; the answer is that burning belongs to external existence, not to shadow existence.^[Mir p.106, matn; Mir p.107, matn and ḥāshiyah 2; Notes p.127.]
 - "This is an عَيْن, and every عَيْن is that by which the world is lit": the word عَيْن is a homonym for a spring of water and the sun. "Zayd is a lion, every lion has claws": "lion" is literal for the beast and figurative for Zayd.^[Mir p.101, matn.]
 - Appendix distinctions: a قَاعِدَة (general principle) applies across chapters, a ضَابِطَة (rule) is specific to one chapter.^[Notes p.131.] Contradictories (نَقِيضَان) cannot be together and cannot both be absent; contraries (ضِدَّان) cannot be together but may both be absent, as a red item is neither black nor white.^[Notes p.131.] عِلْم is of universals and مَعْرِفَة of particulars.^[Notes p.132.] أَزَلِيّ has no beginning, أَبَدِيّ has no end, and قَدِيم has neither.^[Notes p.133.] بَعْض is a part, whether larger or smaller than the rest, while جُزْء is the opposite.^[Notes p.133.]
 

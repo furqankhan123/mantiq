@@ -14,7 +14,7 @@
 | عَامّ مُطْلَق / خَاصّ مُطْلَق | ʿāmm muṭlaq / khāṣṣ muṭlaq | the absolutely general / absolutely specific universal |
 
 ## Explanation
-Between any universal and any other universal, exactly one of four relations holds.^[Taiseer p.23; Tashil p.28; Tamreen p.33.] The test is always about individuals (أَفْرَاد): which individuals of A are individuals of B, and the reverse.
+Between any universal and any other universal, exactly one of four relations holds.^[Taiseer p.23; Tashil p.28-29; Tamreen p.33.] The test is always about individuals (أَفْرَاد): which individuals of A are individuals of B, and the reverse.^[Taiseer p.23; Tashil p.28-29.]
 
 ### تَسَاوِي and تَبَايُن
 
@@ -29,14 +29,14 @@ Between any universal and any other universal, exactly one of four relations hol
 These are the exercise pairs.^[Taiseer p.24 (exercise 12); Tashil p.29-30 (exercise 9).]
 - حَيَوَان and فَرَس: every horse is an animal, not every animal a horse: عُمُوم وَخُصُوص مُطْلَق.
 - إِنْسَان and حَجَر (stone): تَبَايُن.^[Tashil p.28, footnote 4.]
-- جِسْم and حِمَار (donkey): every donkey is a body, not every body a donkey: عُمُوم مُطْلَق, with جِسْم عَامّ.
+- جِسْم and حِمَار (donkey): every donkey is a body, not every body a donkey: عُمُوم مُطْلَق, with جِسْم عَامّ.^[Tashil p.29, exercise 9, item 3 (Taiseer p.24, item 3 pairs حِمَار with حَيَوَان). No answer key is printed; derived from the definitions.]
 - حَيَوَان and أَسْوَد (black): some animals are black, some black things are not animals, some animals are not black: مِنْ وَجْه.^[Taiseer p.24, footnote 1 gives أَسْوَد as "black"; the word is ambiguous in the Tashil scan (Tashil p.29), where it could also mean "lion".]
-- جِسْم نَامِي and نَخْلَة (date palm): عُمُوم مُطْلَق. حَجَر and جِسْم: عُمُوم مُطْلَق, with جِسْم عَامّ.
-- إِنْسَان and غَنَم, or غَنَم and حِمَار: تَبَايُن. رُومِي (Roman) and إِنْسَان: عُمُوم مُطْلَق, with إِنْسَان عَامّ. فَرَس and صَاهِل: تَسَاوِي.
+- جِسْم نَامِي and نَخْلَة (date palm): عُمُوم مُطْلَق. حَجَر and جِسْم: عُمُوم مُطْلَق, with جِسْم عَامّ.^[Taiseer p.24, exercise 12, items 5-6; Tashil p.29, exercise 9, items 5-6. No answer key is printed; derived from the definitions.]
+- إِنْسَان and غَنَم, or غَنَم and حِمَار: تَبَايُن. رُومِي (Roman) and إِنْسَان: عُمُوم مُطْلَق, with إِنْسَان عَامّ. فَرَس and صَاهِل: تَسَاوِي.^[Taiseer p.24, exercise 12, items 7-10; Tashil p.30, exercise 9, items 7-10. No answer key is printed; derived from the definitions.]
 
 ## Common confusions
-- عُمُوم مُطْلَق versus مِنْ وَجْه: in مِنْ وَجْه, neither universal contains the other entirely.
-- تَسَاوِي is about the individuals, not the meanings: إِنْسَان and نَاطِق differ in meaning but apply to the same individuals.
+- عُمُوم مُطْلَق versus مِنْ وَجْه: in مِنْ وَجْه, neither universal contains the other entirely.^[Taiseer p.23, footnote 3; Tashil p.29, footnote 3.]
+- تَسَاوِي is about the individuals, not the meanings: إِنْسَان and نَاطِق differ in meaning but apply to the same individuals.^[Taiseer p.23; Tashil p.28, footnote 3.]
 - "عُمُوم" in مِنْ وَجْه does not mean one is wholly general: each universal is general in one respect and specific in another.^[Tashil p.29, footnote 4; Taiseer p.23, footnote 3.]
 
 ## Check yourself

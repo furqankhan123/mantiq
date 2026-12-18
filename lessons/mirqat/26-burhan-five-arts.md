@@ -40,7 +40,7 @@ A demonstration is a syllogism of certain premises, whether self-evident or theo
 
 ### The six premises
 
-Primary truths: the mind affirms them on merely attending to and conceiving them, such as "the whole is greater than the part". Innate truths need an intermediary never absent from the mind, such as "four is even". Intuitive truths come by intuition, the appearance of the principles all at once.^[Mir p.88, matn.] Observed truths are judged through observation: by the five outer senses (sight, hearing, smell, taste, touch) or the five inner senses (common sense, imagination, the estimative faculty, memory, the composing faculty).^[Mir p.91, matn and ḥāshiyah 1-6; Mir p.92, matn.] Experiential truths come from repeated observation without exception. Widely transmitted truths rest on the report of a group who cannot agree on a lie.^[Mir p.92, matn.]
+Primary truths: the mind affirms them on merely attending to and conceiving them, such as "the whole is greater than the part". Innate truths need an intermediary never absent from the mind, such as "four is even". Intuitive truths come by intuition, the appearance of the principles all at once.^[Mir p.88, matn.] Observed truths are judged through observation: by the five outer senses (sight, hearing, smell, taste, touch)^[Mir p.91, matn and ḥāshiyah 2.] or the five inner senses (common sense, imagination, the estimative faculty, memory, the composing faculty).^[Mir p.91, matn and ḥāshiyah 3-6; Mir p.92, matn and ḥāshiyah 1.] Experiential truths come from repeated observation without exception. Widely transmitted truths rest on the report of a group who cannot agree on a lie.^[Mir p.92, matn.]
 
 #### Intuition and thought
 

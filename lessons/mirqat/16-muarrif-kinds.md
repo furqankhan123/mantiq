@@ -72,7 +72,7 @@ R --> RN["nāqiṣ — نَاقِص — remote genus + proprium,<br>or proprium 
 - A لَفْظِيّ definition is not a real definition of a reality; it only gives the meaning of a word.^[Mir p.44, matn.]
 
 ## From the ḥāshiyah
-- **Why these names?** حَدّ means "prevention": including the essentials stops foreign things entering. "Tāmm" because it mentions all the essentials, "nāqiṣ" because only some. رَسْم means "trace" (as in the trace of a house), because the proprium is an effect of the thing.^[Mir p.44, ḥāshiyah 1-3.]
+- **Why these names?** حَدّ means "prevention": including the essentials stops foreign things entering. It is called "tāmm" because it mentions all the essentials.^[Mir p.44, ḥāshiyah 1.] It is called "nāqiṣ" because some of the essentials are left out.^[Mir p.44, ḥāshiyah 2.] رَسْم means "trace" (as in the trace of a house), because the proprium is an effect of the thing.^[Mir p.44, ḥāshiyah 3.]
 - **What must a muʿarrif be?** It must be clearer than the thing defined. So relative pairs and opposites (black and white) cannot define each other, and nothing defines itself. The ancients allowed definition by an equal, a more general or a more specific term; the later scholars required it to be equal.^[Mir p.43, ḥāshiyah 3.]
 - **What does "to give its conception" mean?** Not any conception at all, otherwise the more general term would also be a definition. It means conceiving the reality (complete definition) or conceiving it in a way that distinguishes it from everything else (the other three).^[Mir p.43, ḥāshiyah 5.]
 - **Why not the common accident?** A definition aims at distinction or knowledge of the essentials, and the common accident gives neither.^[Mir p.44, ḥāshiyah 4.]
@@ -81,7 +81,7 @@ R --> RN["nāqiṣ — نَاقِص — remote genus + proprium,<br>or proprium 
 :::question
 Name the kind: (a) جِسْم نَاطِق for إِنْسَان, (b) حَيَوَان ضَاحِك.
 
-(a) حَدّ نَاقِص: remote genus plus proximate differentia. (b) رَسْم تَامّ: proximate genus plus proprium.^[Notes p.67-68; Mir p.44, matn.]
+(a) حَدّ نَاقِص: remote genus plus proximate differentia. (b) رَسْم تَامّ: proximate genus plus proprium.^[Notes p.67; Mir p.44, matn.]
 :::
 
 :::question

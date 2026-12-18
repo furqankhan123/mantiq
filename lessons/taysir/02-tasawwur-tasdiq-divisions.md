@@ -38,7 +38,7 @@ So there are four kinds in all: تَصَوُّر بَدِيهِيّ, تَصَو�
 - "Water": no judgement and understood without a definition: تَصَوُّر بَدِيهِيّ.^[Taiseer p.8; Tamreen p.9.]
 
 ## Common confusions
-- Decide تَصَوُّر or تَصْدِيق first (is there a judgement?), then بَدِيهِيّ or نَظَرِيّ.
+- Decide تَصَوُّر or تَصْدِيق first (is there a judgement?), then بَدِيهِيّ or نَظَرِيّ.^[Taiseer p.8; derived from the order of the divisions, not stated as a rule in the book.]
 - بَدِيهِيّ does not mean "easy" and نَظَرِيّ does not mean "hard"; it is about whether a definition or proof is needed, and it can vary with the person.^[Tamreen p.9, footnote 1.]
 - Something unseen (angel, Paradise) can still be بَدِيهِيّ for a person who already knows it.^[Tamreen p.9, footnote 1.]
 

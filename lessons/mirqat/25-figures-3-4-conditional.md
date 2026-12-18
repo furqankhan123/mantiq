@@ -20,7 +20,7 @@
 
 ### Third figure
 
-It produces when the minor premise is affirmative and one of the two premises is universal. Its productive moods are six, and their conclusions are always particular. They are: "every B is J, every B is A, so some J is A"; "every B is J, no B is A, so some J is not A"; "some B is J, every B is A"; "some B is J, no B is A"; "every B is J, some B is A"; and "every B is J, some B is not A".^[Mir p.79, matn; Notes p.108.] Requiring an affirmative minor drops eight pairings, and requiring one universal premise drops two more. All six are proved by reductio.^[Mir p.79, ḥāshiyah 3.]
+It produces when the minor premise is affirmative and one of the two premises is universal. Its productive moods are six, and their conclusions are always particular. They are: "every B is J, every B is A, so some J is A"; "every B is J, no B is A, so some J is not A"; "some B is J, every B is A"; "some B is J, no B is A"; "every B is J, some B is A"; and "every B is J, some B is not A".^[Mir p.79, matn (the first four); Mir p.80, matn (the last two); Notes p.108.] Requiring an affirmative minor drops eight pairings, and requiring one universal premise drops two more. All six are proved by reductio.^[Mir p.79, ḥāshiyah 3.]
 
 ### Fourth figure
 
@@ -36,10 +36,10 @@ Their figures, productive moods and conditions are the same as those of the conj
 
 ### Exceptive syllogisms
 
-An exceptive syllogism has two premises, one conditional and the other categorical, with the word of exception between them. If the conditional is connected, affirming the antecedent gives the consequent, and denying the consequent gives the denial of the antecedent.^[Mir p.82, matn.] The reason: the antecedent entails the consequent but not the reverse, since the consequent may be more general.^[Mir p.82, ḥāshiyah 3-4.] If the conditional is a real disjunctive, affirming one part denies the other and denying one part affirms the other, giving four results. If it forbids both parts together, only affirming a part gives a conclusion; if it forbids both lacking, only denying a part does.^[Mir p.83, matn and ḥāshiyah 1-3; Notes p.113.]
+An exceptive syllogism has two premises, one conditional and the other categorical, with the word of exception between them. If the conditional is connected, affirming the antecedent gives the consequent, and denying the consequent gives the denial of the antecedent.^[Mir p.82, matn.] The reason: the antecedent entails the consequent but not the reverse, since the consequent may be more general.^[Mir p.82, ḥāshiyah 3.] If the conditional is a real disjunctive, affirming one part denies the other and denying one part affirms the other, giving four results.^[Mir p.83, matn and ḥāshiyah 1; Notes p.113.] If it forbids both parts together, only affirming a part gives a conclusion.^[Mir p.83, matn and ḥāshiyah 2.] If it forbids both lacking, only denying a part does.^[Mir p.83, matn and ḥāshiyah 3.]
 
 ## Diagram
-Third figure (minor first, then major; conclusions always particular)^[Notes p.108-109.]:
+Third figure (minor first, then major; conclusions always particular)^[Notes p.108 for moods 1, 3 and 5; Notes p.109 for moods 2, 4 and 6.]:
 
 | Mood | Minor | Major | Conclusion | Example |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Third figure (minor first, then major; conclusions always particular)^[Notes p.1
 | 5 | A | I | I | every human is an animal; some human is a writer, so some animal is a writer |
 | 6 | A | O | O | every human is an animal; some human is not a writer, so some animal is not a writer |
 
-Fourth figure (the eight moods as listed)^[Notes p.110-111; Mir p.80, ḥāshiyah 3.]:
+Fourth figure (the eight moods as listed)^[Notes p.110 for the first six rows and p.111 for the last two; Mir p.80, ḥāshiyah 3.]:
 
 | Minor | Major | Conclusion | Example |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Fourth figure (the eight moods as listed)^[Notes p.110-111; Mir p.80, ḥāshiya
 ## Common confusions
 - Third-figure conclusions are always particular, even from two universal premises.^[Mir p.79, matn.]
 - In a connected conditional, affirming the antecedent gives the consequent, but affirming the consequent gives nothing, because the consequent may be more general.^[Mir p.82, ḥāshiyah 3.]
-- A disjunction forbidding both parts together works the opposite way to one forbidding both lacking: the first gives a conclusion when a part is affirmed, the second when a part is denied.^[Mir p.83, matn and ḥāshiyah 2-3.]
+- A disjunction forbidding both parts together works the opposite way to one forbidding both lacking: the first gives a conclusion when a part is affirmed, the second when a part is denied.^[Mir p.83, matn and ḥāshiyah 2, 3.]
 
 ## From the ḥāshiyah
 - Why the third figure needs an affirmative minor and one universal premise: each missing condition removes pairings, and all six remaining moods are proved by reductio.^[Mir p.79, ḥāshiyah 3.]

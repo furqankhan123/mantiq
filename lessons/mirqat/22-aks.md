@@ -5,7 +5,7 @@
 ## Key terms
 | Arabic | Transliteration | Meaning |
 |---|---|---|
-| عَكْس | ʿaks | the converse (the result of conversion); the word is also used for the act of converting (Notes: "switching") |
+| عَكْس | ʿaks | the converse (the result of conversion); the word is also used for the act of converting (also rendered "switching")^[Notes p.99.] |
 | عَكْس مُسْتَوِي | ʿaks mustawī | simple conversion: making the second part of a proposition the first and the first the second, keeping truth and quality (also "equivalent conversion"; also called عَكْس مُسْتَقِيم) |
 | عَكْس نَقِيض | ʿaks naqīḍ | contrapositive conversion: making the negation of the first part second and the negation of the second part first, keeping truth and quality (also "reverse contradiction") |
 | نَقِيض | naqīḍ | contradictory (negation) of a part |
@@ -33,7 +33,7 @@ This is the method of the earlier scholars: take the negation of each part and s
 - A universal negative converts only to a particular negative: "no human is a horse" gives "some non-horse is not a non-human", not "no non-horse is a non-human".^[Mir p.71.]
 - A particular negative converts to a particular negative: "some animal is not human" gives "some non-human is not a non-animal".^[Mir p.71.]
 
-The matn leaves the conversions of modal propositions to the longer works, and says that the topics of propositions and their rulings are now complete.^[Mir p.72.]
+The matn leaves the conversions of modal propositions to the longer works, and says that the topics of propositions and their rulings are now complete.^[Mir p.70; Mir p.72.]
 
 ## Diagram
 | Original | عَكْس مُسْتَوِي | عَكْس نَقِيض |
@@ -43,7 +43,7 @@ The matn leaves the conversions of modal propositions to the longer works, and s
 | سَالِبَة كُلِّيَّة: no human is a stone / no human is a horse | سَالِبَة كُلِّيَّة: no stone is a human | سَالِبَة جُزْئِيَّة: some non-horse is not a non-human |
 | سَالِبَة جُزْئِيَّة: some animal is not human | none certain | سَالِبَة جُزْئِيَّة: some non-human is not a non-animal |
 
-^[Mir p.68-71; Notes p.99. The matn uses "no human is a stone" for simple conversion and "no human is a horse" for contrapositive conversion.]
+^[Mir p.68-70 for simple conversion and p.71 for contrapositive conversion; Notes p.99. The matn uses "no human is a stone" for simple conversion and "no human is a horse" for contrapositive conversion.]
 
 ## Matn
 

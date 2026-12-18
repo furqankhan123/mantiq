@@ -22,7 +22,7 @@
 ## Explanation
 A قَضِيَّة is a compound expression of which the speaker can be called truthful or false.^[Taiseer p.26.] It is called true when its report matches external reality and false when it does not: "Zaid is standing" is true if Zaid is in fact standing.^[Tashil p.32 (printed p.30), footnote 2.] What Arabic grammar calls a جُمْلَة خَبَرِيَّة (declarative sentence) is what the logicians call a قَضِيَّة, so a جُمْلَة إِنْشَائِيَّة (non-declarative sentence, such as "write the lesson") is not a قَضِيَّة.^[Tashil p.32, the benefit note; Tamreen p.38.]
 
-There are two kinds: قَضِيَّة حَمْلِيَّة and قَضِيَّة شَرْطِيَّة. The next lesson covers the second.^[Taiseer p.26; Tashil p.32-33.]
+There are two kinds: قَضِيَّة حَمْلِيَّة and قَضِيَّة شَرْطِيَّة. The next lesson covers the second.^[Taiseer p.26; Tashil p.32.]
 
 ### قَضِيَّة حَمْلِيَّة
 
@@ -30,7 +30,8 @@ It is formed from two simple terms, and one thing is affirmed of the other (مُ
 
 ### Four kinds by the state of the subject
 
-^[Taiseer p.27-28; Tashil p.33-34; Tamreen p.39.]
+A حَمْلِيَّة is divided by the state of its subject into four kinds.^[Taiseer p.27-28; Tashil p.33-34; Tamreen p.39.]
+
 1. **مَخْصُوصَة / شَخْصِيَّة:** the subject is a specific person or item (a جُزْئِي). "Zaid is standing."
 2. **طَبْعِيَّة:** the subject is a universal and the judgement is on its concept, not on its individuals. "Man is a species." Being a species holds of the concept of man, not of individuals like Zaid, Amr and Bakr.^[Taiseer p.27, footnotes 4-5; Tashil p.33, footnote 5.]
 3. **مَحْصُورَة:** the subject is a universal and the judgement is on its individuals, with the quantity stated: every individual or some. "Every human is living." The word that states the quantity is called سُورَة.^[Taiseer p.27, footnote 6.]
@@ -54,9 +55,9 @@ The exercise propositions, classified by the rules above.^[Taiseer p.28 and Tash
 6. "Zaid is not learned": حَمْلِيَّة, سَالِبَة, مَخْصُوصَة; subject Zaid, predicate learned.^[Taiseer p.26; Tashil p.33.]
 
 ## Common confusions
-- طَبْعِيَّة versus مَحْصُورَة: both have a universal subject. طَبْعِيَّة judges the concept ("man is a species"); مَحْصُورَة judges the individuals ("every human is living").
-- مَحْصُورَة versus مُهْمَلَة: only the stated quantity ("every", "some", "no") separates them.
-- مُوجِبَة and سَالِبَة concern affirming or denying, not truth: "Zaid is not learned" is سَالِبَة whether or not it is true.^[Tashil p.32, footnote 2 (truth is a matter of matching external reality).]
+- طَبْعِيَّة versus مَحْصُورَة: both have a universal subject. طَبْعِيَّة judges the concept ("man is a species"); مَحْصُورَة judges the individuals ("every human is living").^[Taiseer p.27; Tashil p.33, footnotes 5-7.]
+- مَحْصُورَة versus مُهْمَلَة: only the stated quantity ("every", "some", "no") separates them.^[Taiseer p.27-28; Tashil p.33-34.]
+- مُوجِبَة and سَالِبَة concern affirming or denying, not truth: "Zaid is not learned" is سَالِبَة whether or not it is true.^[Taiseer p.26; Tashil p.32, footnote 2 (truth is a matter of matching external reality).]
 - An example of سَالِبَة كُلِّيَّة is printed "all students are not hardworking"; that English wording is ambiguous, so read it as "no student is hardworking".^[Tamreen p.40.]
 
 ## Check yourself

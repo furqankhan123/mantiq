@@ -15,7 +15,7 @@
 | جِنْس عَالِي / سَافِل / مُتَوَسِّط | jins ʿālī / sāfil / mutawassiṭ | highest / lowest / intermediate genus |
 
 ## Explanation
-Lesson 10 taught the مَا هُوَ question; this lesson uses it to sort genera. جِنْس has two kinds, قَرِيب and بَعِيد.
+Lesson 10 taught the مَا هُوَ question; this lesson uses it to sort genera. جِنْس has two kinds, قَرِيب and بَعِيد.^[Taiseer p.21; Tashil p.26.]
 
 ### Proximate and remote genus
 
@@ -52,9 +52,9 @@ A further division by position in the chain: جِنْس عَالِي has genera 
 4. Is نَاطِق proximate or remote? It separates إِنْسَان from the horse, cow and goat, which share حَيَوَان with him, so it is proximate.^[Tashil p.27, footnote 4.]
 
 ## Common confusions
-- The proximate genus is not "the nearest thing in meaning": it is the genus directly above the species, so that asking about its individuals always gives it.
-- حَسَّاس is remote for إِنْسَان specifically, because it fails to separate humans from other animals; it is not remote in itself.
-- The set of individuals asked about decides the answer: the same genus can answer for one set (إِنْسَان and a tree: جِسْم نَامِي) and not for another (إِنْسَان and فَرَس).
+- The proximate genus is not "the nearest thing in meaning": it is the genus directly above the species, so that asking about its individuals always gives it.^[Taiseer p.21; Tashil p.26-27, footnote 3 on p.26.]
+- حَسَّاس is remote for إِنْسَان specifically, because it fails to separate humans from other animals; it is not remote in itself.^[Taiseer p.22; Tashil p.28, footnote 2.]
+- The set of individuals asked about decides the answer: the same genus can answer for one set (إِنْسَان and a tree: جِسْم نَامِي) and not for another (إِنْسَان and فَرَس).^[Tashil p.27, footnote 2.]
 
 ## Check yourself
 :::question

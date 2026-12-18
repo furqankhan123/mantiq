@@ -25,13 +25,13 @@ A قِيَاس is a statement made of two or more propositions such that, if the
 
 ### The standard example
 
-Take the standard example:
+The standard example is this:
 
 - صُغْرَى: every human is living
 - كُبْرَى: every living thing is a body
-- نَتِيجَة: every human is a body^[Taiseer p.39-40; Tashil p.48-49; Tamreen p.53.]
+- نَتِيجَة: every human is a body^[Taiseer p.39; Tashil p.48; Tamreen p.53.]
 
-The subject of the نَتِيجَة (human) is the أَصْغَر, and its predicate (body) is the أَكْبَر. The premise that contains the أَصْغَر is the صُغْرَى, and the premise that contains the أَكْبَر is the كُبْرَى. The term "living" occurs in both premises and not in the نَتِيجَة: this is the حَدّ أَوْسَط.^[Taiseer p.39; Tashil p.48-49.]
+The subject of the نَتِيجَة (human) is the أَصْغَر, and its predicate (body) is the أَكْبَر. The premise that contains the أَصْغَر is the صُغْرَى, and the premise that contains the أَكْبَر is the كُبْرَى. The term "living" occurs in both premises and not in the نَتِيجَة: this is the حَدّ أَوْسَط.^[Taiseer p.39; Tashil p.48 (أَصْغَر, أَكْبَر) and p.49 (صُغْرَى, كُبْرَى, middle term).]
 
 ### How to get the conclusion
 

@@ -19,7 +19,7 @@
 | مُقَدَّم / تَالِي | muqaddam / tālī | antecedent / consequent |
 
 ## Explanation
-[Taysir 16](../taysir/16-qadiyyah-shartiyyah.md) gave the main kinds. Here the matn goes deeper.^[Mir p.58-63.]
+[Taysir 16](../taysir/16-qadiyyah-shartiyyah.md) gave the main kinds. Here the matn goes deeper.^[Mir p.58, matn.]
 
 ### مُتَّصِلَة
 
@@ -33,15 +33,15 @@ By the source of the exclusion, the disjunctive is عِنَادِيَّة (the t
 
 ### Suppositions (تَقَادِير)
 
-The conditional divides like the categorical, with the تَقَادِير standing where the individuals stand. If the judgement is on one supposition and one state it is شَخْصِيَّة ("إِنْ جِئْتَنِي الْيَوْم أُكْرِمْك"). On all suppositions it is كُلِّيَّة, on some جُزْئِيَّة, and if they are not mentioned مُهْمَلَة. The natural proposition cannot be conceived here.^[Mir p.61-62.]
+The conditional divides like the categorical, with the تَقَادِير standing where the individuals stand.^[Mir p.61-62, matn; Notes p.92.] If the judgement is on one supposition and one state it is شَخْصِيَّة ("إِنْ جِئْتَنِي الْيَوْم أُكْرِمْك"). On all suppositions it is كُلِّيَّة, on some جُزْئِيَّة, and if they are not mentioned مُهْمَلَة.^[Mir p.62, matn.] The natural proposition cannot be conceived here.^[Mir p.61, matn.]
 
 ### Quantifiers
 
-Connected universal affirmative: "كُلَّمَا", "مَتَى", "مَهْمَا". Disjunctive universal affirmative: "دَائِمًا". Universal negative in both: "لَيْسَ أَلْبَتَّةَ". Particular affirmative in both: "قَدْ يَكُون". Particular negative in both: "قَدْ لَا يَكُون". The words "لَوْ", "إِنْ", "إِذَا" (connected) and "إِمَّا", "أَوْ" (disjunctive) come in the unquantified form.^[Mir p.62-63.]
+Connected universal affirmative: "كُلَّمَا", "مَتَى", "مَهْمَا". Disjunctive universal affirmative: "دَائِمًا". Universal negative in both: "لَيْسَ أَلْبَتَّةَ". Particular affirmative in both: "قَدْ يَكُون". Particular negative in both: "قَدْ لَا يَكُون".^[Mir p.62, matn.] The words "لَوْ", "إِنْ", "إِذَا" (connected) and "إِمَّا", "أَوْ" (disjunctive) come in the unquantified form.^[Mir p.62-63, matn.]
 
 ### The two parts
 
-As parts they carry no judgement; after analysis a judgement can be taken about them. The two are alike (both categorical, both connected, both disjunctive) or unlike. This gives nine forms of the connected and six of the disjunctive.^[Mir p.63, ḥāshiyah 1; Notes p.93-94, 28.1.]
+As parts they carry no judgement; after analysis a judgement can be taken about them. The two are alike (both categorical, both connected, both disjunctive) or unlike.^[Mir p.63, matn.] This gives nine forms of the connected and six of the disjunctive.^[Mir p.63, ḥāshiyah 1; Notes p.93-95, 28.1.]
 
 ## Matn
 

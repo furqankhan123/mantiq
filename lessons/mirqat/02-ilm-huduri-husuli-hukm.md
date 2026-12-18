@@ -24,7 +24,7 @@
 4. قَبُولُ النَّفْسِ لِتِلْكَ الصُّورَة: the soul's acceptance of that form.
 5. الْإِضَافَةُ الْحَاصِلَةُ بَيْنَ الْعَالِمِ وَالْمَعْلُوم: the relation obtained between knower and known.
 
-All agree that knowledge is something opening in the mind; the dispute is over what exactly opens it.^[Notes p.27-28.] The ḥāshiyah stresses this is a real disagreement, not a difference of wording.^[Mir p.6, ḥāshiyah 3.]
+All agree that knowledge is something opening in the mind; the dispute is over what exactly opens it.^[Notes p.27.] This is a real disagreement, not a difference of wording.^[Mir p.6, ḥāshiyah 3.]
 
 ### Two kinds of عِلْم
 
@@ -36,7 +36,7 @@ On the base lesson's definitions: تَصَوُّر is الْإِدْرَاكُ �
 
 ### The two relations
 
-There are two relations. نِسْبَة إِيجَابِيَّة establishes: "Zayd is standing" establishes standing for Zayd. نِسْبَة سَلْبِيَّة negates: "Zayd is not standing" negates standing from him. In summary: knowing Zayd alone is تَصَوُّر. Once standing, or not standing, is attributed to him, it is تَصْدِيق, and the link between Zayd and standing is the حُكْم.^[Notes p.29.]
+There are two relations. نِسْبَة إِيجَابِيَّة establishes: "Zayd is standing" establishes standing for Zayd. نِسْبَة سَلْبِيَّة negates: "Zayd is not standing" negates standing from him. In short, knowing Zayd alone is تَصَوُّر. Once standing, or not standing, is attributed to him, it is تَصْدِيق, and the link between Zayd and standing is the حُكْم.^[Notes p.29.]
 
 ## Matn
 

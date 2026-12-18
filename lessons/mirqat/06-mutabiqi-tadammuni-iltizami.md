@@ -15,7 +15,7 @@
 | لَازِم بَيِّن بِالْمَعْنَى الْأَعَمّ | lāzim bayyin bi-l-maʿnā al-aʿamm | manifest lāzim in the general sense: conceiving both makes one affirm the necessary link |
 
 ## Explanation
-[Taysir 05](../taysir/05-three-kinds-of-verbal-dalalah.md) taught: correspondence signifies the whole, inclusion a part, implication a لَازِم. إِنْسَان signifies حَيَوَان نَاطِق (whole), حَيَوَان alone or نَاطِق alone (part), and قَابِلُ الْعِلْم or صَنْعَةُ الْكِتَابَة (a concomitant).
+[Taysir 05](../taysir/05-three-kinds-of-verbal-dalalah.md) taught: correspondence signifies the whole, inclusion a part, implication a لَازِم. إِنْسَان signifies حَيَوَان نَاطِق (whole), حَيَوَان alone or نَاطِق alone (part), and قَابِلُ الْعِلْم or صَنْعَةُ الْكِتَابَة (a concomitant).^[Notes p.39; Mir p.20.]
 
 Al-Mirqāt gives the same three,^[Mir p.18-19; Notes p.39.] and the example for implication is the word شَمْس (sun) and its light: light is not a part of the star, but when the meaning of شَمْس is understood, so is its light.^[Notes p.39.]
 
@@ -39,7 +39,7 @@ Inclusion and implication cannot exist without correspondence, for a part cannot
 فصل: الدلالة التضمنية والالتزامية لا توجدان بدون المطابقة؛ وذلك لأن الجزء لا يتصور بدون الكل، وكذا اللازم بدون الملزوم، والتابع لا يوجد بدون المتبوع، والمطابقة قد توجد بدونهما؛ لجواز أن يوضع اللفظ لمعنىً بسيط لا جزء له ولا لازم له. فإن قلت: لا نسلم أن يوجد معنىً لا لازم له؛ فإن لكل معنىً لازما ألبتة، وأقله أنه ليس غيره؟ قلنا: المراد باللازم هو اللازم البيّن الذي ينتقل الذهن من الملزوم إليه، <!-- p021 --> وقولك: "ليس غيره" ليس من اللوازم البينة؛ لأنا كثيرا ما نتصور المعاني ولا يخطر ببالنا معنى الغير فضلا عن كونه ليس غيره.
 
 ## Worked examples
-- إِنْسَان for حَيَوَان نَاطِق as a whole: مُطَابَقِيّ. For حَيَوَان only: تَضَمُّنِيّ.^[Notes p.39.] For قَابِلُ الْعِلْم: الْتِزَامِيّ.^[Mir p.19.]
+- إِنْسَان for حَيَوَان نَاطِق as a whole: مُطَابَقِيّ. For حَيَوَان only: تَضَمُّنِيّ.^[Notes p.39.] For قَابِلُ الْعِلْم: الْتِزَامِيّ.^[Mir p.20.]
 - شَمْس for its light: الْتِزَامِيّ.^[Notes p.39.]
 - عَمًى for بَصَر (sight): الْتِزَامِيّ. The objection that sight is part of blindness is answered: blindness is the absence of sight, not "absence and sight", so sight lies outside it.^[Mir p.20, matn and ḥāshiyah 2.]
 - A word set for a simple meaning that has no part and no lāzim: only مُطَابَقِيّ is possible.^[Mir p.20.]
@@ -67,7 +67,7 @@ flowchart TD
 
 ## From the ḥāshiyah
 - **The Imām's objection.** Every meaning has some lāzim, at least that it is "not other than itself", so correspondence would never exist without implication. The reply: the lāzim meant is the manifest one in the specific sense, and "not other than it" is not that, since we often conceive meanings without "other" ever occurring to us.^[Mir p.20-21, matn and p.20 ḥāshiyah 5, 6.]
-- **The rival view.** The Imām's counter: the matn's own example of capacity for knowledge is a lāzim in the general sense only, so generality in the lāzim is intended, and implication cannot be separated from correspondence. The note tells the reader to memorise this.^[Mir p.20, ḥāshiyah 5, carried over to p.21, ḥāshiyah 1.]
+- **The rival view.** The Imām's counter: the matn's own example of capacity for knowledge is a lāzim in the general sense only, so generality in the lāzim is intended, and implication cannot be separated from correspondence. The note tells the reader to memorise this.^[Mir p.20, ḥāshiyah 6, carried over to p.21, ḥāshiyah 1.]
 - **Two readings of the dependence.** That inclusion and implication presuppose correspondence is a real necessity on the logicians' approach, but only presumed on the grammarians' view.^[Mir p.20, ḥāshiyah 3.]
 
 ## Check yourself

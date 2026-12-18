@@ -26,11 +26,11 @@
 
 ### Why three, and why syllogism first
 
-With the conversions finished, the discussion turns to the proof, which is the highest aim of the discipline, since it is the mainstay for obtaining assent. It is of three kinds, because proof moves either from the universal to the particular or from the particular to the universal: syllogism, induction and analogy.^[Mir p.72, matn and ḥāshiyah 2-3.] The syllogism is the mainstay and the one that gives certainty, so induction and analogy are treated as its attachments.^[Mir p.72, ḥāshiyah 3.]
+With the conversions finished, the discussion turns to the proof, which is the highest aim of the discipline, since it is the mainstay for obtaining assent.^[Mir p.72, ḥāshiyah 2.] It is of three kinds, because proof moves either from the universal to the particular or from the particular to the universal: syllogism, induction and analogy.^[Mir p.72, matn and ḥāshiyah 3.] The syllogism is the mainstay and the one that gives certainty, so induction and analogy are treated as its attachments.^[Mir p.72, ḥāshiyah 3.]
 
 ### The definition
 
-A syllogism is "composed of propositions from which another statement follows once those propositions are granted". "Propositions" means two or more, so one proposition entailing its converse is not a syllogism. "Follows" means essential entailment, which excludes the syllogism of equals (A equals B, B equals C, so A equals C), where the conclusion comes through an outside rule that the equal of an equal is equal. "Once granted" means the premises need not be true in themselves.^[Mir p.73, ḥāshiyah 2-4.] Their example is "man is a stone; every stone is lifeless", which yields "man is lifeless".^[Mir p.73, ḥāshiyah 4.]
+A syllogism is "composed of propositions from which another statement follows once those propositions are granted". "Propositions" means two or more, so one proposition entailing its converse is not a syllogism.^[Mir p.73, ḥāshiyah 2.] "Follows" means essential entailment, which excludes the syllogism of equals (A equals B, B equals C, so A equals C), where the conclusion comes through an outside rule that the equal of an equal is equal.^[Mir p.73, ḥāshiyah 3.] "Once granted" means the premises need not be true in themselves.^[Mir p.73, ḥāshiyah 4.] Their example is "man is a stone; every stone is lifeless", which yields "man is lifeless".^[Mir p.73, ḥāshiyah 4.]
 
 #### Two kinds
 
@@ -42,7 +42,7 @@ The subject of the conclusion is called the minor term because it usually has fe
 
 ### Induction
 
-Induction is judging a whole by following most of its particulars. It does not give certainty, only a dominant conjecture, because not all members of the universal may be in the same state, as the crocodile moves its upper jaw.^[Mir pp.83-84, matn.] Complete induction covers all the particulars and gives certainty; it is the divided syllogism.^[Mir p.83, ḥāshiyah 4.]
+Induction is judging a whole by following most of its particulars.^[Mir p.83, matn.] It does not give certainty, only a dominant conjecture, because not all members of the universal may be in the same state, as the crocodile moves its upper jaw.^[Mir p.83-84, matn; the sentence crosses the page break.] Complete induction covers all the particulars and gives certainty; it is the divided syllogism.^[Mir p.83, ḥāshiyah 4.]
 
 ### Analogy
 
@@ -102,7 +102,7 @@ I --> IN["nāqiṣ — نَاقِص"]
 - "Every human is an animal" is true, for if it were not, "some human is not an animal" would be true, and from that the impossible follows; the impossible does not hold; so the claim holds: a reductio.^[Mir p.86, matn.]
 
 ## Common confusions
-- A syllogism is called exceptive because its conclusion or its contradictory is stated in it, together with a word of exception.^[Mir p.73, matn; Notes p.103.]
+- A syllogism is called exceptive because its conclusion or its contradictory is stated in it, together with a word of exception.^[Mir p.73, matn; Mir p.82, matn; Notes p.103.]
 - A syllogism may have false premises and still be a syllogism, since the definition says "once granted".^[Mir p.73, ḥāshiyah 4.]
 - Complete induction is certain; incomplete induction gives only a dominant conjecture.^[Mir p.83, ḥāshiyah 4.]
 - Concomitant variation is weak because the last part of the complete cause, and the equal condition, also vary with the effect without being the cause.^[Mir p.84, ḥāshiyah 4.]

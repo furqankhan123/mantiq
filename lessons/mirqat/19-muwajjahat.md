@@ -16,7 +16,7 @@
 | لَا ضَرُورَة ذَاتِيَّة | lā ḍarūrah dhātiyyah | not necessary in respect of the essence |
 
 ## Explanation
-Taysir has no lesson on this topic, so we recap from lessons 17 and 18. A categorical has a subject, a predicate and a relation that is affirmed or denied, and lesson 18 showed that the relation is judged as outside, mental or real. The matn now adds that every such relation holds in some way: it is necessary, impossible or possible.^[Mir p.52, ḥāshiyah 4; Notes p.81-82.] A proposition that states its modality is called مُوَجَّهَة, or رُبَاعِيَّة because the modality is a fourth part.^[Mir p.52-53, ḥāshiyah 1.] The word that states the modality is the جِهَة; a proposition with none is مُطْلَقَة الْجِهَة.^[Notes p.81.]
+Taysir has no lesson on this topic, so we recap from lessons 17 and 18. A categorical has a subject, a predicate and a relation that is affirmed or denied, and lesson 18 showed that the relation is judged as outside, mental or real. The matn now adds that every such relation holds in some way: it is necessary, impossible or possible.^[Mir p.52, ḥāshiyah 4; Notes p.81.] A proposition that states its modality is called مُوَجَّهَة, or رُبَاعِيَّة because the modality is a fourth part.^[Mir p.52, matn; Mir p.53, ḥāshiyah 1.] The word that states the modality is the جِهَة; a proposition with none is مُطْلَقَة الْجِهَة.^[Notes p.81.]
 
 ### Matter and modality
 
@@ -28,16 +28,16 @@ There are fifteen: eight simple and seven compound.^[Mir p.53.] A simple one jud
 
 #### The eight simple ones
 
-The eight simple ones differ in how long the judgement holds. Two hold as long as the subject's essence exists: the absolute necessary (ضَرُورِيَّة مُطْلَقَة) and the absolute permanent (دَائِمَة مُطْلَقَة).^[Mir p.53.] Two hold as long as the subject is described by its title-attribute: the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence).^[Mir p.54.] Two are tied to time: the time-bound absolute (وَقْتِيَّة مُطْلَقَة) at a specific time, and the scattered absolute (مُنْتَشِرَة مُطْلَقَة) at an unspecified time.^[Mir p.54-55.] The last two are the general absolute (مُطْلَقَة عَامَّة), the actual occurrence of the relation at one of the three times, and the general possible (مُمْكِنَة عَامَّة), which denies the necessity of the opposite side.^[Mir p.55.]
+The eight simple ones differ in how long the judgement holds. Two hold as long as the subject's essence exists: the absolute necessary (ضَرُورِيَّة مُطْلَقَة) and the absolute permanent (دَائِمَة مُطْلَقَة).^[Mir p.53; Notes p.83-84.] Two hold as long as the subject is described by its title-attribute: the general conditioned (مَشْرُوطَة عَامَّة, with necessity) and the general customary (عُرْفِيَّة عَامَّة, with permanence).^[Mir p.54; Notes p.83-84.] Two are tied to time: the time-bound absolute (وَقْتِيَّة مُطْلَقَة) at a specific time, and the scattered absolute (مُنْتَشِرَة مُطْلَقَة) at an unspecified time.^[Mir p.54-55.] The last two are the general absolute (مُطْلَقَة عَامَّة), the actual occurrence of the relation at one of the three times, and the general possible (مُمْكِنَة عَامَّة), which denies the necessity of the opposite side.^[Mir p.55.]
 
 #### The seven compound ones
 
-Five of them are a simple one restricted by "لَا دَائِمًا" (not permanent in respect of the essence): the special conditioned, the special customary, the existential non-permanent, the time-bound and the scattered. The existential non-necessary is the general absolute restricted by "لَا بِالضَّرُورَة". The last, مُمْكِنَة خَاصَّة, lifts necessity from both existence and non-existence.^[Mir p.55-58.] "لَا دَائِمًا" is a sign of a general absolute, and "لَا بِالضَّرُورَة" a sign of a general possible.^[Mir p.58.]
+Five of them are a simple one restricted by "لَا دَائِمًا" (not permanent in respect of the essence): the special conditioned, the special customary, the existential non-permanent, the time-bound and the scattered.^[Mir p.56-57.] The existential non-necessary is the general absolute restricted by "لَا بِالضَّرُورَة".^[Mir p.56-57.] The last, مُمْكِنَة خَاصَّة, lifts necessity from both existence and non-existence.^[Mir p.57-58.] "لَا دَائِمًا" is a sign of a general absolute, and "لَا بِالضَّرُورَة" a sign of a general possible.^[Mir p.58.]
 
 ## Diagram
 ### The eight simple ones
 
-| # | Name | Judges | Mir example |
+| # | Name | Judges | Example |
 |---|---|---|---|
 | 1 | ضَرُورِيَّة مُطْلَقَة | necessity as long as the subject's essence exists | الْإِنْسَان حَيَوَان بِالضَّرُورَة |
 | 2 | دَائِمَة مُطْلَقَة | permanence | كُلّ فَلَك مُتَحَرِّك بِالدَّوَام |
@@ -62,7 +62,7 @@ Five of them are a simple one restricted by "لَا دَائِمًا" (not perma
 | 6 | مُنْتَشِرَة | مُنْتَشِرَة مُطْلَقَة + لَا دَائِمًا |
 | 7 | مُمْكِنَة خَاصَّة | necessity lifted from both sides (existence and non-existence) |
 
-^[Mir p.55-58.]
+^[Mir p.56-58.]
 
 ## Matn
 
@@ -86,7 +86,7 @@ Five of them are a simple one restricted by "لَا دَائِمًا" (not perma
 ## Worked examples
 1. "الْإِنْسَان حَيَوَان بِالضَّرُورَة": ضَرُورِيَّة مُطْلَقَة, simple, affirmative.^[Mir p.53.]
 2. "لَا شَيْء مِنَ النَّائِم بِمُسْتَيْقِظ بِالدَّوَام مَا دَامَ نَائِمًا": عُرْفِيَّة عَامَّة, negative.^[Mir p.54.]
-3. "كُلّ إِنْسَان ضَاحِك بِالْفِعْل لَا دَائِمًا": وُجُودِيَّة لَادَائِمَة, compound; it amounts to "every man laughs actually" and "no man laughs actually" together.^[Mir p.57-58.]
+3. "كُلّ إِنْسَان ضَاحِك بِالْفِعْل لَا دَائِمًا": وُجُودِيَّة لَادَائِمَة, compound; it amounts to "every man laughs actually" and "no man laughs actually" together.^[Mir p.57, matn and ḥāshiyah 3; Mir p.58, matn.]
 4. "كُلّ إِنْسَان ضَاحِك بِالْإِمْكَان الْخَاصّ": مُمْكِنَة خَاصَّة, which lifts necessity from both sides.^[Mir p.58.]
 5. "كُلّ حَيَوَان مُتَنَفِّس بِالضَّرُورَة وَقْتًا مَا": مُنْتَشِرَة مُطْلَقَة.^[Mir p.55.]
 

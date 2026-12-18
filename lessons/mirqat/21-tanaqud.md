@@ -24,7 +24,7 @@
 
 ### The eight unities
 
-Between two specific propositions, تَنَاقُض requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. A Persian verse helps memorise them, with one example for each failure. For instance, "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject, and "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation.^[Mir p.65; Notes p.96-97.] Some scholars are content with two unities, subject and predicate, since the rest fall under them; others, al-Fārābī according to the ḥāshiyah, with one, the unity of the relation of judgement, because its unity entails all the others.^[Mir p.65-66; Mir p.65, ḥāshiyah 1-2.]
+Between two specific propositions, تَنَاقُض requires unity of subject, predicate, place, time, potency and act, condition, part and whole, and relation. A Persian verse helps memorise them, with one example for each failure. For instance, "زَيْد قَائِم" and "عَمْرو لَيْسَ بِقَائِم" fail on the subject, and "زَيْد أَب" (of Bakr) and "زَيْد لَيْسَ بِأَب" (of Khālid) fail on the relation.^[Mir p.65; Notes p.96-97.] Some scholars are content with two unities, subject and predicate, since the rest fall under them.^[Mir p.65, matn and ḥāshiyah 1.] Others, among them al-Fārābī, are content with one, the unity of the relation of judgement, because its unity entails all the others.^[Mir p.65-66, matn; Mir p.65, ḥāshiyah 2, which names al-Fārābī.]
 
 ### Quantified propositions
 
@@ -93,7 +93,7 @@ The four quantified propositions and their relations. The square summarises the 
 1. "كُلّ حَيَوَان إِنْسَان" ↔ "بَعْض الْحَيَوَان لَيْسَ بِإِنْسَان": مُوجِبَة كُلِّيَّة and سَالِبَة جُزْئِيَّة, contradictories ("some animal is not human" against "every animal is human").^[Mir p.66.]
 2. "لَا شَيْء مِنَ الْحَيَوَان بِإِنْسَان" and "كُلّ حَيَوَان إِنْسَان": two universals, both false, so not contradictories.^[Mir p.66.]
 3. "الْخَمْر فِي الدَّنّ مُسْكِر" (in potency) and "الْخَمْر فِي الدَّنّ لَيْسَ بِمُسْكِر" (in act): no تَنَاقُض, the unity of potency and act is missing.^[Mir p.65.]
-4. "كُلّ كَاتِب مُتَحَرِّك الْأَصَابِع بِالضَّرُورَة مَا دَامَ كَاتِبًا": its contradictory is a حِينِيَّة مُمْكِنَة of opposite quality.^[Mir p.67, ḥāshiyah 3.]
+4. "كُلّ كَاتِب مُتَحَرِّك الْأَصَابِع بِالضَّرُورَة مَا دَامَ كَاتِبًا": its contradictory is a حِينِيَّة مُمْكِنَة of opposite quality.^[Mir p.67, matn and ḥāshiyah 1; the example sentence is from Mir p.54, matn.]
 5. "الزَّنْجِيّ أَسْوَد" (all of him) and "الزَّنْجِيّ لَيْسَ بِأَسْوَد" (his teeth): unity of part and whole missing.^[Mir p.65.]
 
 ## Common confusions

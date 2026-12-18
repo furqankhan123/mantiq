@@ -16,9 +16,9 @@ Lesson 07 divided concepts into كُلِّيّ and جُزْئِيّ. Now the ك�
 
 ### حَقِيقَة and عَوَارِض
 
-The **حَقِيقَة** (or **مَاهِيَّة**) of a thing is the things from which it is composed. If one of them is absent, the thing does not exist. The example: the حَقِيقَة of إِنْسَان (human) is حَيَوَان نَاطِق. Animal without rational is not a human, and rational without animal is not a human; both together make a human.^[Taiseer p.17 and footnote 3; Tashil p.22, footnote 2; Tamreen p.22. Taiseer's Arabic footnote 2 on p.17 also distinguishes the two words (in context حَقِيقَة is the compound, مَاهِيَّة is general to simple and compound); the digest marks it partly legible and the lesson does not depend on it.]
+The **حَقِيقَة** (or **مَاهِيَّة**) of a thing is the things from which it is composed. If one of them is absent, the thing does not exist. The example: the حَقِيقَة of إِنْسَان (human) is حَيَوَان نَاطِق. Animal without rational is not a human, and rational without animal is not a human; both together make a human.^[Taiseer p.17 and footnote 3; Tashil p.21, footnote 2; Tamreen p.22. Taiseer's Arabic footnote 2 on p.17 also distinguishes the two words (in context حَقِيقَة is the compound, مَاهِيَّة is general to simple and compound); the digest marks it partly legible and the lesson does not depend on it.]
 
-Everything outside the حَقِيقَة is called عَوَارِض (accidents). A human may be fair or dark, learned or ignorant. These are عَوَارِض because human existence does not depend on them: a person is still a human if ignorant.^[Taiseer p.17; Tashil p.22, footnote 3; Tamreen p.22.] A further point explains why logicians pick only حَيَوَان and نَاطِق: when they extracted the reality of things they took the parts without which the thing would not remain. Other parts, such as the external organs (hand, nose, eye, mouth, leg), belong to the thing but do not determine it, and logic deals with what exists in the mind and is grasped by reason.^[Tamreen p.23, footnote 2.]
+Everything outside the حَقِيقَة is called عَوَارِض (accidents). A human may be fair or dark, learned or ignorant. These are عَوَارِض because human existence does not depend on them: a person is still a human if ignorant.^[Taiseer p.17; Tashil p.21, footnote 3; Tamreen p.22.] A further point explains why logicians pick only حَيَوَان and نَاطِق: when they extracted the reality of things they took the parts without which the thing would not remain. Other parts, such as the external organs (hand, nose, eye, mouth, leg), belong to the thing but do not determine it, and logic deals with what exists in the mind and is grasped by reason.^[Tamreen p.23, footnote 2.]
 
 ### كُلِّيّ ذَاتِيّ and كُلِّيّ عَرَضِيّ
 
@@ -31,7 +31,7 @@ The same pattern applies to grammar: فِعْل (verb) is the whole reality of i
 The next lesson (09) names the kinds of each. A caution: a كُلِّيّ that has been made specific to one thing becomes جُزْئِيّ, so test universals in their general sense.^[Taiseer p.17, footnote 1.]
 
 ## Worked examples
-1. Reality of إِنْسَان: حَيَوَان نَاطِق. Being fair or dark, learned or ignorant: عَوَارِض.^[Taiseer p.17; Tashil p.22, footnotes 2-3.]
+1. Reality of إِنْسَان: حَيَوَان نَاطِق. Being fair or dark, learned or ignorant: عَوَارِض.^[Taiseer p.17; Tashil p.21, footnotes 2-3.]
 2. إِنْسَان for Zayd, ʿAmr, Bakr: كُلِّيّ ذَاتِيّ (whole reality).^[Taiseer p.18; Tashil p.22, footnote 1.]
 3. حَيَوَان for human, ox, goat: كُلِّيّ ذَاتِيّ (part of their reality).^[Taiseer p.18; Tashil p.22, footnote 2.]
 4. ضَاحِك for man: كُلِّيّ عَرَضِيّ.^[Taiseer p.18; Tashil p.22, footnote 3.]
@@ -39,15 +39,15 @@ The next lesson (09) names the kinds of each. A caution: a كُلِّيّ that h
 6. Being a growing body for an olive tree is ذَاتِيّ; being tasty for biryani is عَرَضِيّ.^[Tamreen p.27, exercise on lesson 11. No answer key is printed; classification derived from the rule above.]
 
 ## Common confusions
-- عَرَضِيّ does not mean unimportant. It only means outside the حَقِيقَة.
-- حَقِيقَة is not "everything true of a thing". It is only the components without which the thing would not exist.
-- A part of the reality (حَيَوَان for human) is still ذَاتِيّ. ذَاتِيّ is not limited to the whole reality.
+- عَرَضِيّ does not mean unimportant. It only means outside the حَقِيقَة.^[Taiseer p.18; Tashil p.22.]
+- حَقِيقَة is not "everything true of a thing". It is only the components without which the thing would not exist.^[Taiseer p.17, footnote 3; Tashil p.21.]
+- A part of the reality (حَيَوَان for human) is still ذَاتِيّ. ذَاتِيّ is not limited to the whole reality.^[Taiseer p.18; Tashil p.22, footnote 2.]
 
 ## Check yourself
 :::question
 What is the حَقِيقَة of إِنْسَان, and why is "learned" not part of it?
 
-حَيَوَان نَاطِق. A human exists without being learned, so "learned" is an عَارِض.^[Taiseer p.17; Tashil p.22, footnote 3.]
+حَيَوَان نَاطِق. A human exists without being learned, so "learned" is an عَارِض.^[Taiseer p.17; Tashil p.21, footnote 3.]
 :::
 
 :::question

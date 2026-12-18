@@ -7,7 +7,7 @@
 |---|---|---|
 | مَنْطِق | manṭiq | logic (lexically "to speak"); the knowledge of rules whose observance protects the mind from error in thought |
 | مَوْضُوع | mawḍūʿ | subject of a science |
-| غَرَض / غَايَة | gharaḍ / ghāyah | purpose / aim (Mir uses ghāyah) |
+| غَرَض / غَايَة | gharaḍ / ghāyah | purpose / aim (the matn's word is غَايَة)^[Mir p.15.] |
 | عِلْمُ الْمِيزَان | ʿilm al-mīzān | the science of the scale: the intellect weighs correct thought from incorrect |
 | عِلْم آلِيّ | ʿilm ālī | instrumental science: a means to acquire other forms of knowledge |
 | قَانُون | qānūn | rule: a universal that applies to all its particulars |
@@ -16,7 +16,7 @@
 | مُعَلِّم أَوَّل / ثَانٍ / ثَالِث / رَابِع | muʿallim awwal / thānī / thālith / rābiʿ | first / second / third / fourth teacher of manṭiq |
 
 ## Explanation
-[Taysir 03](../taysir/03-nazar-fikr-mantiq.md) gave the working definition: مَنْطِق is the science that guards the mind from error in reflection (نَظَر وَفِكْر); its subject is the known conceptions and assents that lead to unknown ones; its aim is correct reflection. Al-Mirqāt states the same three things, and each is worded as it is for a reason.
+[Taysir 03](../taysir/03-nazar-fikr-mantiq.md) gave the working definition: مَنْطِق is the science that guards the mind from error in reflection (نَظَر وَفِكْر); its subject is the known conceptions and assents that lead to unknown ones; its aim is correct reflection. Al-Mirqāt states the same three things, and each is worded as it is for a reason.^[Mir p.15-16.]
 
 ### History
 
@@ -38,7 +38,7 @@ It is called مَنْطِق because it affects a person's outer speech and inner
 
 ### The ruling
 
-Scholars hold four positions: recommended, permissible, obligatory (individually or collectively), forbidden. Note too that what the scholars forbade was philosophical logic and its false conclusions, not manṭiq itself.^[Notes p.25.]
+Scholars hold four positions: recommended, permissible, obligatory (individually or collectively), forbidden. What the scholars forbade was philosophical logic and its false conclusions, not manṭiq itself.^[Notes p.25.]
 
 ## Matn
 
@@ -80,7 +80,7 @@ Scholars hold four positions: recommended, permissible, obligatory (individually
 
 ## Check yourself
 :::question
-Why does Mir say "observance of its rules protects the mind" rather than "logic protects the mind"?
+Why does the definition say "observance of its rules protects the mind" rather than "logic protects the mind"?
 
 Because logic as such does not protect; a logician errs when he neglects the rules. The protection is in observing them.^[Mir p.15, ḥāshiyah 1.]
 :::

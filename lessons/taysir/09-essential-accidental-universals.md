@@ -14,7 +14,7 @@
 | عَرَض عَامّ | ʿaraḍ ʿāmm | common accident: accidental universal applying to individuals of several different realities |
 
 ## Explanation
-Lesson 08 gave the reality (حَقِيقَة, مَاهِيَّة) of a thing: what it is composed of, so that without any one part the thing does not exist. The reality of إِنْسَان (human) is حَيَوَان نَاطِق (rational animal). Anything outside the reality is an عَارِض (accident), such as being fair or dark, learned or ignorant.^[Taiseer p.17; Tashil p.21-22; Tamreen p.22.]
+Lesson 08 gave the reality (حَقِيقَة, مَاهِيَّة) of a thing: what it is composed of, so that without any one part the thing does not exist. The reality of إِنْسَان (human) is حَيَوَان نَاطِق (rational animal). Anything outside the reality is an عَارِض (accident), such as being fair or dark, learned or ignorant.^[Taiseer p.17; Tashil p.21; Tamreen p.22.]
 
 ### Two kinds of كُلِّيّ
 

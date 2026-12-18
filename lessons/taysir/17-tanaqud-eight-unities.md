@@ -26,13 +26,13 @@ The conditions are as follows. One proposition must be affirmative (مُوجِب
 
 ### The eight unities
 
-(the Persian verse names subject, predicate, place, condition, relation, part and whole, potential and actual, and time).^[Taiseer p.32; Tashil p.41.] They are explained in this order:
+A Persian verse names the eight: subject, predicate, place, condition, relation, part and whole, potential and actual, and time.^[Taiseer p.32; Tashil p.41.] They are explained in this order:
 
 1. **Subject.** "Zaid is standing" / "Amr is not standing": no contradiction.^[Taiseer p.33.]
 2. **Predicate.** "Zaid is standing" / "Zaid is not sitting": no contradiction.^[Taiseer p.33.]
 3. **Place.** "Zaid sits in the mosque" / "Zaid does not sit in the house": no contradiction.^[Taiseer p.33.]
 4. **Time.** "Zaid is standing by day" / "Zaid is not standing by night": no contradiction.^[Tashil p.42. The example line on Taiseer p.33 is cut off in the scan.]
-5. **Potential and actual (قُوَّة and فِعْل).** قُوَّة means capacity or readiness; فِعْل means actually so at the moment. "The wine in this bottle has the potential to intoxicate" / "this wine does not actually intoxicate" are not contradictory, since one speaks of the potential and the other of the actual.^[Taiseer p.34; Tashil p.42.]
+5. **Potential and actual (قُوَّة and فِعْل).** قُوَّة means capacity or readiness; فِعْل means actually so at the moment. "The wine in this bottle has the potential to intoxicate" / "this wine does not actually intoxicate" are not contradictory, since one speaks of the potential and the other of the actual.^[Taiseer p.34; Tashil p.42, footnote 4 (the meaning of قُوَّة and فِعْل), and p.43 (the same kind of example).]
 6. **Condition.** "Zaid's fingers move if he writes" / "Zaid's fingers do not move if he does not write": the conditions differ, so no contradiction.^[Tashil p.43. Taiseer p.35 has "thin" for "move".]
 7. **Whole and part.** "The Abyssinian is black" (meaning in part) / "the Abyssinian is not black" (meaning as a whole): no contradiction.^[Tashil p.44.]
 8. **Relation.** "Zaid is Amr's father" / "Zaid is not Bakr's father": both can be true, so no contradiction.^[Taiseer p.35-36; Tashil p.44-45.]

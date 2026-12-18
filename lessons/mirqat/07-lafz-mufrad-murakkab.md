@@ -18,7 +18,7 @@
 
 ### Definitions of مُفْرَد and مُرَكَّب
 
-اللَّفْظُ الدَّالُّ إِمَّا مُفْرَد وَإِمَّا مُرَكَّب. الْمُفْرَدُ مَا لَا يُقْصَدُ بِجُزْئِهِ الدَّلَالَةُ عَلَى جُزْءِ مَعْنَاهُ. Its examples of the مُفْرَد are the signification of the interrogative hamzah on its meaning, of زَيْد on the person it names, and of عَبْدُ اللّٰه on the meaning of a proper name.^[Mir p.21.] The مُرَكَّب is the opposite: a part of it is intended to signify a part of its meaning, as in "زَيْدٌ قَائِمٌ" or "رَامِي السَّهْم".^[Mir p.22 continues the matn's compound examples.]
+اللَّفْظُ الدَّالُّ إِمَّا مُفْرَد وَإِمَّا مُرَكَّب. الْمُفْرَدُ مَا لَا يُقْصَدُ بِجُزْئِهِ الدَّلَالَةُ عَلَى جُزْءِ مَعْنَاهُ. Its examples of the مُفْرَد are the signification of the interrogative hamzah on its meaning, of زَيْد on the person it names, and of عَبْدُ اللّٰه on the meaning of a proper name.^[Mir p.21.] The مُرَكَّب is the opposite: a part of it is intended to signify a part of its meaning, as in "زَيْدٌ قَائِمٌ" or "رَامِي السَّهْم".^[Mir p.21-22.]
 
 ### The four conditions of the مُرَكَّب
 
@@ -53,16 +53,16 @@ flowchart LR
 
 | Case | Example | What fails |
 |---|---|---|
-| 1 | هَمْزَة الِاسْتِفْهَام | the word has no part |
-| 2 | زَيْد | the part signifies nothing |
-| 3 | عَبْدُ اللّٰه (as a name) | the part's meaning is not part of the intended meaning |
-| 4 | حَيَوَان نَاطِق (as a name) | the signification is not intended |
+| 1 | هَمْزَة الِاسْتِفْهَام | the word has no part^[Mir p.21, ḥāshiyah 4.] |
+| 2 | زَيْد | the part signifies nothing^[Mir p.21, ḥāshiyah 4.] |
+| 3 | عَبْدُ اللّٰه (as a name) | the part's meaning is not part of the intended meaning^[Mir p.21, ḥāshiyah 4.] |
+| 4 | حَيَوَان نَاطِق (as a name) | the signification is not intended^[Mir p.22, ḥāshiyah 1.] |
 
 ## Common confusions
-- Meaningful parts do not make a word compound: the part's signification of a part of the meaning must be intended.
-- A part that matches a part of the meaning is still not enough in the fourth case: the intention is missing.
+- Meaningful parts do not make a word compound: the part's signification of a part of the meaning must be intended.^[Mir p.21, ḥāshiyah 4.]
+- A part that matches a part of the meaning is still not enough in the fourth case: the intention is missing.^[Mir p.22, ḥāshiyah 1; Notes p.41.]
 - The extra fifth scenario, الله, is different because it is the meaning that has no parts; do not mix it into the four conditions of the ḥāshiyah.^[Notes p.40.]
-- A name made of two words, like عَبْدُ اللّٰه, is still a مُفْرَد when its parts are not intended to signify parts of the named person.^[Mir p.21.]
+- A name made of two words, like عَبْدُ اللّٰه, is still a مُفْرَد when its parts are not intended to signify parts of the named person.^[Mir p.21, ḥāshiyah 4.]
 
 ## From the ḥāshiyah
 - **Why the logician divides words at all.** The logician examines words as signifiers of the routes of inference, which are the explanatory statement and the proof, both compound meanings made of simple words. So he first examines the significations, then the words.^[Mir p.21, ḥāshiyah 2.]

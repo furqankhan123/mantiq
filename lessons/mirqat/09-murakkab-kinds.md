@@ -48,8 +48,8 @@ With this the study of words ends, and the discussion turns to meanings: the dis
 
 ## Worked examples
 - زَيْدٌ قَائِمٌ: complete, خَبَر.^[Notes p.47; Mir p.28.]
-- اِضْرِبْ ("hit!"): complete, إِنْشَاء (أَمْر).^[Notes p.46-47.]
-- غُلَام زَيْد ("servant of Zayd"): incomplete, تَقْيِيدِيّ (إِضَافِيّ).^[Notes p.47; Mir p.28-29.]
+- اِضْرِبْ ("hit!"): complete, إِنْشَاء (أَمْر).^[Notes p.47.]
+- غُلَام زَيْد ("servant of Zayd"): incomplete, تَقْيِيدِيّ (إِضَافِيّ).^[Notes p.47; Mir p.28 matn.]
 - الرَّجُلُ الْعَالِم ("the learned man"): incomplete, تَقْيِيدِيّ (تَوْصِيفِيّ).^[Mir p.29 matn.]
 - فِي الدَّار ("in the house"): incomplete, غَيْر تَقْيِيدِيّ.^[Notes p.47; Mir p.29, ḥāshiyah 2.]
 
@@ -69,9 +69,9 @@ Q --> Q2["tawṣīfī — تَوْصِيفِيّ"]
 ```
 
 ## Common confusions
-- "Complete" is about information, not length: "hit!" is complete, while "servant of Zayd" (two words) is not.
+- "Complete" is about information, not length: "hit!" is complete, while "servant of Zayd" (two words) is not.^[Notes p.46-47.]
 - خَبَر versus إِنْشَاء: ask whether the speaker can be called truthful or lying.^[Mir p.28 matn.]
-- A restriction is a part that narrows the other (servant to Zayd's servant). A particle with a noun narrows nothing, so it is غَيْر تَقْيِيدِيّ.^[Mir p.29, ḥāshiyah 1.]
+- A restriction is a part that narrows the other (servant to Zayd's servant). A particle with a noun narrows nothing, so it is غَيْر تَقْيِيدِيّ.^[Notes p.47; Mir p.29, ḥāshiyah 1.]
 - The matn prints فِي الدَّار as its example of the تَقْيِيدِيّ; the ḥāshiyah corrects this as a copyist's slip.^[Mir p.29 matn and ḥāshiyah 2.]
 
 ## From the ḥāshiyah

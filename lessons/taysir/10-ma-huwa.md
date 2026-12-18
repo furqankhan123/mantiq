@@ -40,7 +40,7 @@ The answer changes as the group changes.
 6. فَرَس alone: حَيَوَان صَاهِل (neighing animal), its specific reality.^[Taiseer p.21, exercise 8; Tamreen p.24 (the horse is حَيَوَان صَاهِل) and p.28. No answer key is printed; derived from the rule for one thing asked.]
 
 ## Common confusions
-- The one-thing answer is the specific reality (حَيَوَان نَاطِق), not the genus alone.
+- The one-thing answer is the specific reality (حَيَوَان نَاطِق), not the genus alone.^[Tashil p.25 and footnote 2.]
 - جِسْم is a shared part of human, cow and goat, but it is not the complete common, since it leaves out growing, sensitive and voluntary movement.^[Tashil p.25, footnote 4.]
 - The answer for a group is not the most general term that fits: it is the one that contains every shared part.^[Tashil p.25, footnote 3.]
 

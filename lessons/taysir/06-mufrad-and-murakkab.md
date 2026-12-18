@@ -18,7 +18,7 @@ Lesson 05 asked how far a word reaches into its meaning. This lesson classifies 
 
 ### Why "intended" matters
 
-The key word is "intended" (مَقْصُود). A part may be meaningful, and may even signify a part of the meaning, but if the speaker does not intend that part to signify, the expression is still مُفْرَد.
+The key word is "intended" (مَقْصُود). A part may be meaningful, and may even signify a part of the meaning, but if the speaker does not intend that part to signify, the expression is still مُفْرَد.^[Taiseer p.15, kinds 3-4.]
 
 ### The four kinds of مُفْرَد
 
@@ -28,7 +28,7 @@ There are four kinds of مُفْرَد:^[Taiseer p.15. Tamreen p.21 gives the sa
 3. The word has meaningful parts, but they do not signify parts of the intended meaning. Example: عَبْد اللَّه as a person's name. "ʿAbd" and "Allāh" are meaningful, but they do not signify parts of the person named.^[Taiseer p.15, footnote 3; Tamreen p.21, footnote 2.]
 4. The word has meaningful parts which signify parts of its meaning, but that signification is not intended. Example: حَيَوَان نَاطِق used as a person's name: once it is a name, the parts are not meant to signify.^[Taiseer p.15, footnote 4; Tashil p.19, footnote 3; Tamreen p.21, footnote 3.]
 
-So the same string of letters can be مُفْرَد as a name and مُرَكَّب as a description. "Intended" refers to the use of the expression, not to the letters alone.
+So the same string of letters can be مُفْرَد as a name and مُرَكَّب as a description. "Intended" refers to the use of the expression, not to the letters alone.^[Tashil p.19, footnote 3; Tamreen p.21, footnote 3. Drawn from the حَيَوَان نَاطِق example, not stated as such.]
 
 ## Worked examples
 1. أَحْمَد, a single name: مُفْرَد.^[Taiseer p.16, exercise 1; Tashil p.19, exercise 3.]
@@ -41,9 +41,9 @@ So the same string of letters can be مُفْرَد as a name and مُرَكَّ
 8. رَامِي الْحِجَارَة (one who throws stones): مُرَكَّب, since "thrower" is a part of the intended meaning and is intended.^[Tashil p.19, footnote 4.]
 
 ## Common confusions
-- مُفْرَد does not mean "one word". A name made of two words can be مُفْرَد.
-- مُرَكَّب does not require many words in a sentence. It requires that the signification of parts be intended.
-- Do not confuse this with كُلِّيّ/جُزْئِيّ (Lesson 07). That lesson classifies the meaning; this one classifies the expression.
+- مُفْرَد does not mean "one word". A name made of two words can be مُفْرَد.^[Taiseer p.15, footnote 3 (عَبْد اللَّه).]
+- مُرَكَّب does not require many words in a sentence. It requires that the signification of parts be intended.^[Taiseer p.15-16, the definition of مُرَكَّب.]
+- Do not confuse this with كُلِّيّ/جُزْئِيّ (Lesson 07). That lesson classifies the meaning; this one classifies the expression.^[Taiseer p.15 (مُفْرَد) and p.16 (كُلِّيّ); the contrast is drawn from the two definitions, not stated in the book.]
 
 ## Check yourself
 :::question

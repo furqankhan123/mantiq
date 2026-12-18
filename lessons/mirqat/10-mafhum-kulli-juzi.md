@@ -70,7 +70,7 @@ The حَقِيقَة (or مَاهِيَّة) is the parts that make a thing up; 
 - زَيْد: شَخْص, whose reality is حَيَوَان نَاطِق and whose تَشَخُّص is tallness.^[Notes p.53.]
 
 ## Common confusions
-- "Has many individuals" is not part of the definition of كُلِّيّ: the first four kinds have none or one, and are still كُلِّيّ.^[Mir p.31, ḥāshiyah 3; Notes p.50-51.]
+- "Has many individuals" is not part of the definition of كُلِّيّ: the first four kinds have none or one, and are still كُلِّيّ.^[Mir p.31, ḥāshiyah 3; Notes p.50.]
 - جُزْئِيّ here means a concept that blocks sharing; the name is explained by the universal being a part of the particular.^[Mir p.29, ḥāshiyah 5.]
 - عَوَارِض versus تَشَخُّص: تَشَخُّص is an accident that distinguishes individuals of one reality.^[Notes p.52.]
 
