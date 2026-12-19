@@ -37,7 +37,7 @@ A quick practical test: a تَصْدِيق ends in "hai" (is) or "nahin" (is not
 ## Common confusions
 - A تَصْدِيق need not be affirmative. Denying ("is not") is also a judgement: "Zayd is not the father of ʿAmr".^[Taiseer p.7, footnote 4.]
 - A doubtful statement looks like a sentence but lacks يَقِين, so it is تَصَوُّر.^[Tashil p.9, footnote 2; Tamreen p.8, footnote 1.]
-- تَصَوُّر does not mean "false" or "simple": "Zayd's slave" can be a rich phrase and is still تَصَوُّر because nothing is asserted.^[Taiseer p.8.]
+- تَصَوُّر is not limited to a single thing. "Zayd's slave" and "a good cap" join two things by a relation, but an incomplete one (نِسْبَة نَاقِصَة), so nothing is asserted and each is still تَصَوُّر.^[Taiseer p.8, footnote 1; Tashil p.9, footnote 2; Tamreen p.8, footnote 1.]
 
 ## Check yourself
 :::question
