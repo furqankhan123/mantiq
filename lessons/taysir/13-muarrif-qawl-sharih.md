@@ -41,8 +41,8 @@ The exercises give eleven expressions and ask for the kind of each. In items 10 
 ## Worked examples
 1. **Defining إِنْسَان.** حَيَوَان نَاطِق: proximate genus + proximate differentia = حَدّ تَامّ. جِسْم نَاطِق: remote genus + proximate differentia = حَدّ نَاقِص. نَاطِق alone = حَدّ نَاقِص.^[Tashil p.30, footnotes 3-5.]
 2. **Proprium forms.** حَيَوَان ضَاحِك = رَسْم تَامّ. جِسْم ضَاحِك = رَسْم نَاقِص. ضَاحِك alone = رَسْم نَاقِص.^[Tashil p.31, footnotes 1-3.]
-3. **Exercise item 5: حَيَوَان صَاهِل (neighing animal).** صَاهِل is the proximate differentia of the horse under حَيَوَان, so this is حَدّ تَامّ.^[Taiseer p.25, exercise 5; the horse's differentia is from Tamreen p.30. The classification is derived from the rules above; the digests print no answer.]
-4. **Exercise item 7: جِسْم نَاهِق (braying body).** نَاهِق is the donkey's proximate differentia and جِسْم a remote genus, so this is حَدّ نَاقِص.^[Taiseer p.25, exercise 7; Tamreen p.30. Derived from the rules above; the digests print no answer.]
+3. **حَيَوَان صَاهِل (neighing animal).** صَاهِل is the proximate differentia of the horse under حَيَوَان, so this is حَدّ تَامّ.^[Taiseer p.25, exercise 5; the horse's differentia is from Tamreen p.30. The classification is derived from the rules above; the digests print no answer.]
+4. **جِسْم نَاهِق (braying body).** نَاهِق is the donkey's proximate differentia and جِسْم a remote genus, so this is حَدّ نَاقِص.^[Taiseer p.25, exercise 7; Tamreen p.30. Derived from the rules above; the digests print no answer.]
 
 ## Common confusions
 - حَدّ versus رَسْم is decided by differentia versus proprium, not by whether the expression "sounds" complete.^[Taiseer p.24-25; Tashil p.30-31.]

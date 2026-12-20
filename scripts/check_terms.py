@@ -6,6 +6,7 @@
 3. Source lead-ins ("the matn says", "the ḥāshiyah adds", "the English text gives"): state the point; the
    footnote or `ref` carries the source. Allowed in ## From the ḥāshiyah, and as "According to the ḥāshiyah"
    in a quiz item whose ref cites a ḥāshiyah. "The author prefers/holds" (his side in a dispute) is content.
+4. Exercise labels ("Exercise item 5:", "Exercise 3:", "Item 7:"): the footnote already names the exercise.
 Skips ## Matn, ## Khulāṣah, ## Sources and footnotes. Usage: python scripts/check_terms.py [files...]
 (reader JSON is scanned only when no files are given)."""
 import json, pathlib, re, sys
@@ -21,6 +22,7 @@ ATTRIB = re.compile(r"\bEnglish text"
                     r"(?:says|answers|adds|gives|explains|states|notes|lists|defines|mentions|counts|calls|uses|"
                     r"describes|prefers|holds|points out|stresses|insists|warns|remarks|clarifies|offers|cites|quotes)\b"
                     r"|\b[Aa]ccording to the (?:matn|ḥāshiyah|book|author|notes?)\b")
+EXLABEL = re.compile(r"\b(?:(?:Tamreen |Taiseer )?(?:Exercise|Ex\.)(?: item)?|Item) ?[A-Z]?\d+[a-z]?\s*:", re.I)
 POSITION = re.compile(r"[Tt]he author(?:'s)? (?:prefers|holds)")  # the author's side in a dispute is content, not a lead-in
 SKIP = {"## Matn", "## Khulāṣah", "## Sources"}
 SOURCE_SECTIONS = {"## From the ḥāshiyah"}
@@ -40,6 +42,7 @@ def check(where, text, lead_ok=None):
     for ar, rx in bans:
         for m in rx.finditer(allow.sub("", text)): report(where, m, ar)
     for m in BOOKS.finditer(text): report(where, m, "source named in prose; cite it in a footnote")
+    for m in EXLABEL.finditer(text): report(where, m, "exercise label in prose; the footnote names the exercise")
     if lead_ok != "all":
         for m in ATTRIB.finditer(text):
             if POSITION.fullmatch(m.group(0)): continue
